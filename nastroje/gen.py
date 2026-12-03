@@ -36,61 +36,66 @@ def page(inner, foot_right=""):
 
 e = html.escape
 POSTS = {
-  # 1) Vzdelavaci kolotoc: 3 chyby pri drepe
-  "01-drep": [
-    page(f'<div><div class="tag">TECHNIKA</div><h1>3 chyby pri drepe</h1>'
-         f'<div class="sub">Ktoré ti berú výsledky a zaťažujú kolená a chrbát.</div></div><div></div>', "Potiahni ➜"),
-    page(f'<div><div class="num">1</div><h2>Kolená padajú dnu</h2></div>'
-         f'<div class="body">Pri vstávaní sa kolená zbiehajú k sebe.<br><br><b>Oprava:</b> tlač kolená von, '
-         f'nad špičky. Predstav si, že „roztrhávaš“ podlahu chodidlami.</div>', "2 / 5"),
-    page(f'<div><div class="num">2</div><h2>Dvíhajú sa päty</h2></div>'
-         f'<div class="body">Váha ide na špičky a stráca sa stabilita.<br><br><b>Oprava:</b> váhu drž na strede '
-         f'chodidla a pätách. Pomôže aj práca na pohyblivosti členkov.</div>', "3 / 5"),
-    page(f'<div><div class="num">3</div><h2>Guľatý chrbát</h2></div>'
-         f'<div class="body">Dole sa chrbát zaokrúhli a panva „podsadí“.<br><br><b>Oprava:</b> spevni brucho, '
-         f'hruď drž hore a choď len tak hlboko, kým udržíš rovný chrbát.</div>', "4 / 5"),
-    page(f'<div><div class="tag">ULOŽ SI TO</div><h2>Skús to na ďalšom tréningu</h2>'
+  # 1) Vzdelavaci kolotoc: 3 chyby pri klukoch
+  "01-kluky": [
+    page(f'<div><div class="tag">TECHNIKA</div><h1>3 chyby pri kľukoch</h1>'
+         f'<div class="sub">Najčastejšie chyby pri cviku, ktorý pozná každý.</div></div><div></div>', "Potiahni ➜"),
+    page(f'<div><div class="num">1</div><h2>Padajú boky</h2></div>'
+         f'<div class="body">Boky sa prehýbajú k zemi a záťaž ide do driekov.<br><br><b>Oprava:</b> spevni brucho '
+         f'aj zadok. Telo drž rovno ako dosku od hlavy po päty.</div>', "2 / 5"),
+    page(f'<div><div class="num">2</div><h2>Lakte do strán</h2></div>'
+         f'<div class="body">Lakte trčia kolmo od tela do tvaru „T“ a trpia ramená.<br><br><b>Oprava:</b> drž lakte '
+         f'približne 45° od tela, ruky na šírku o niečo väčšiu ako ramená.</div>', "3 / 5"),
+    page(f'<div><div class="num">3</div><h2>Polovičný pohyb</h2></div>'
+         f'<div class="body">Pár centimetrov hore a dole sa ešte nepočíta.<br><br><b>Oprava:</b> choď hrudníkom '
+         f'takmer k zemi. Ak to ešte nejde, rob kľuky o lavičku alebo z kolien.</div>', "4 / 5"),
+    page(f'<div><div class="tag">ULOŽ SI TO</div><h2>Menej opakovaní, ale poriadne</h2>'
          f'<div class="sub">Sleduj ma pre ďalšie tipy na techniku, jedlo aj zábavu z gymu.</div></div>'
          f'<div><span class="pill">Sleduj pre viac tipov</span></div>', "Ulož si ➜"),
   ],
-  # 2) Zabavny kolotoc: typy ludi v gyme
-  "02-typy-ludi": [
-    page(f'<div><div class="tag">ZÁBAVA</div><h1>Typy ľudí v gyme</h1>'
-         f'<div class="sub">Označ kamoša, ktorý je číslo 3.</div></div><div></div>', "Potiahni ➜"),
-    page(f'<div><div class="num">1</div><h2>Fotograf</h2></div>'
-         f'<div class="body">Séria trvá 20 sekúnd. Fotenie po nej 10 minút. Svetlo musí sedieť.</div>', "2 / 6"),
-    page(f'<div><div class="num">2</div><h2>Majiteľ stroja</h2></div>'
-         f'<div class="body">Sedí na ňom 40 minút. Z toho 38 minút scrolluje mobil.</div>', "3 / 6"),
-    page(f'<div><div class="num">3</div><h2>Ten, čo vynecháva nohy</h2></div>'
-         f'<div class="body">„Nohy mám z futbalu.“ Hrával ho naposledy na základnej škole.</div>', "4 / 6"),
-    page(f'<div><div class="num">4</div><h2>Rozprávač</h2></div>'
-         f'<div class="body">Prišiel na tréning. Odchádza s 0 sériami a 15 novými kamarátmi.</div>', "5 / 6"),
-    page(f'<div><div class="tag">PRIZNAJ SA</div><h1>Ktorý si ty?</h1>'
-         f'<div class="sub">Napíš číslo do komentára.</div></div><div></div>', "6 / 6"),
+  # 2) Zabavna anketa: toto alebo toto
+  "02-toto-alebo-toto": [
+    page(f'<div><div class="tag">ANKETA</div><h1>Toto alebo toto?</h1>'
+         f'<div class="sub">Gym edícia. Vyber si A alebo B na každej strane.</div></div><div></div>', "Potiahni ➜"),
+    page(f'<div><div class="tag">OTÁZKA 1</div><h2>Kedy trénuješ?</h2></div>'
+         f'<div class="cols"><div class="col"><h3 class="acc">A</h3><p>Ráno pred prácou, keď je gym prázdny.</p></div>'
+         f'<div class="col"><h3>B</h3><p>Večer, keď zo seba potrebuješ dostať celý deň.</p></div></div>', "2 / 6"),
+    page(f'<div><div class="tag">OTÁZKA 2</div><h2>Čo uprednostníš?</h2></div>'
+         f'<div class="cols"><div class="col"><h3 class="acc">A</h3><p>Voľné váhy: činky a osa.</p></div>'
+         f'<div class="col"><h3>B</h3><p>Stroje: sadneš si a ideš.</p></div></div>', "3 / 6"),
+    page(f'<div><div class="tag">OTÁZKA 3</div><h2>Čo máš v slúchadlách?</h2></div>'
+         f'<div class="cols"><div class="col"><h3 class="acc">A</h3><p>Hudbu, čím hlasnejšie, tým lepšie.</p></div>'
+         f'<div class="col"><h3>B</h3><p>Podcast. Za tréning stihneš celú epizódu.</p></div></div>', "4 / 6"),
+    page(f'<div><div class="tag">OTÁZKA 4</div><h2>Čo je horšie?</h2></div>'
+         f'<div class="cols"><div class="col"><h3 class="acc">A</h3><p>Deň nôh s ťažkými drepmi.</p></div>'
+         f'<div class="col"><h3>B</h3><p>Hodina kardia na bežiacom páse.</p></div></div>', "5 / 6"),
+    page(f'<div><div class="tag">TVOJ VÝSLEDOK</div><h1>Napíš svoje 4 písmená</h1>'
+         f'<div class="sub">Napríklad A B A B do komentára. Uvidíme, kto má rovnaké.</div></div><div></div>', "6 / 6"),
   ],
-  # 3) Mytus vs fakt
-  "03-mytus-brusaky": [
-    page(f'<div><div class="tag">MÝTUS VS. FAKT</div><h1>Brušáky spaľujú tuk na bruchu</h1>'
-         f'<div class="myth">Stovky brušákov denne = ploché brucho</div></div>'
-         f'<div class="body"><b>Fakt:</b> tuk sa nedá spáliť z jedného miesta. Ubúda z celého tela, keď si '
-         f'v kalorickom deficite. Brušáky posilnia svaly, no ukáže ich až nižšie % tuku.</div>', "Ulož si ➜"),
+  # 3) Mytus vs fakt: jedlo po 18:00
+  "03-mytus-vecera": [
+    page(f'<div><div class="tag">MÝTUS VS. FAKT</div><h1>Po šiestej sa nemá jesť</h1>'
+         f'<div class="myth">Jedlo po 18:00 sa mení na tuk</div></div>'
+         f'<div class="body"><b>Fakt:</b> na hodine nezáleží. O chudnutí rozhoduje, koľko za celý deň zješ '
+         f'a koľko vydáš. Rovnaká večera o deviatej nepriberie viac než o šiestej. Problém je skôr večerné '
+         f'ujedanie z nudy.</div>', "Ulož si ➜"),
   ],
   # 4) Recept
-  "04-tvarohova-miska": [
-    page(f'<div><div class="tag">RECEPT · 3 MINÚTY</div><h2>Tvarohová miska plná bielkovín</h2></div>'
-         f'<div class="body"><ul><li>250 g polotučného tvarohu</li><li>1 banán</li>'
-         f'<li>hrsť lesného ovocia</li><li>15 g vlašských orechov</li><li>škorica podľa chuti</li></ul></div>'
-         f'<div class="body">Tvaroh rozmiešaj, pridaj nakrájaný banán, ovocie a orechy.<br>'
-         f'<b>Približne 35 g bielkovín</b> · cca 500 kcal</div>', "Ulož si ➜"),
+  "04-ovsene-palacinky": [
+    page(f'<div><div class="tag">RECEPT · 15 MINÚT</div><h2>Ovsené palacinky plné bielkovín</h2></div>'
+         f'<div class="body"><ul><li>50 g ovsených vločiek</li><li>1 vajce + 150 g bielkov</li>'
+         f'<li>1 zrelý banán</li><li>150 g skyru na plnku</li><li>škorica podľa chuti</li></ul></div>'
+         f'<div class="body">Vločky, vajce, bielky a banán rozmixuj, upeč na panvici bez oleja a plň skyrom.<br>'
+         f'<b>Približne 45 g bielkovín</b> · cca 540 kcal</div>', "Ulož si ➜"),
   ],
-  # 5) Zabavny: pondelok vs piatok
-  "05-pondelok-piatok": [
-    page(f'<div><div class="tag">KTO VIE, TEN VIE</div><h2>Gym v pondelok vs.&nbsp;v&nbsp;piatok</h2></div>'
-         f'<div class="cols"><div class="col"><h3 class="acc">Pondelok</h3><p>Všetky stroje obsadené. '
-         f'Rad na lavičku. Každý má nový plán a novú fľašu.</p></div>'
-         f'<div class="col"><h3>Piatok</h3><p>Ty, upratovačka a jeden chlapík na bicykli, ktorý tam '
-         f'býva odjakživa.</p></div></div>'
-         f'<div class="sub">Kedy chodíš ty?</div>', ""),
+  # 5) Zabavny: Vianoce plan vs realita
+  "05-vianoce-plan-realita": [
+    page(f'<div><div class="tag">SEZÓNA SVIATKOV</div><h2>Vianoce: plán vs.&nbsp;realita</h2></div>'
+         f'<div class="cols"><div class="col"><h3 class="acc">Plán</h3><p>Tréning každý deň. Kapustnica bez chleba. '
+         f'Koláče len ochutnám.</p></div>'
+         f'<div class="col"><h3>Realita</h3><p>Tretia porcia šalátu, koláče na raňajky a kardio je cesta '
+         f'ku chladničke.</p></div></div>'
+         f'<div class="sub">Ty si plán, alebo realita?</div>', ""),
   ],
 }
 
