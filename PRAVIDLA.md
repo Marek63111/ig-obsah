@@ -13,7 +13,7 @@ Cieľ: rast sledovateľov, neskôr klienti pre osobného trénera. Všetko ZADAR
 
 ## Grafika
 - Generátor: nastroje/gen.py (HTML → PNG cez Playwright + /usr/bin/google-chrome), 1080x1350 (4:5).
-- Tmavé pozadie #0f1115, akcent limetková #b8f34a. NIKDY červená.
+- Pri dizajne je voľná ruka (farby, rozloženie, štýl). Doterajší štýl – tmavé pozadie #0f1115 a limetkový akcent #b8f34a – sa Marekovi páči, dá sa ním pokračovať.
 - Písma: Anton (nadpisy), DM Sans (text), Archivo Black (štítky). line-height nadpisov 1.32 (kvôli diakritike).
 - Pred odoslaním vždy skontrolovať vykreslenie (diakritika, prekrývanie).
 
