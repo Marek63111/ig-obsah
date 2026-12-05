@@ -13,3 +13,7 @@
 3. Mýtus: po šiestej (18:00) sa nemá jesť
 4. Recept: ovsené palacinky so skyrom (~45 g bielkovín)
 5. Vianoce: plán vs. realita – zábava
+
+## Poznámka (5. 12. 2026)
+Týždeň 1 a 2 (okrem už zverejneného drepu) boli prerobené do nového dizajnu (2026-12-v2/, TikTok videá v tiktok/2026-12-v2/).
+Témy ostali rovnaké; mýtus o brušákoch bol opravený (spaľujú kalórie, ale nie tuk z brucha), anketa a humor už nevyzývajú na komentáre.

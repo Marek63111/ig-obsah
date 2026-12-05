@@ -1,20 +1,21 @@
 """Z grafík príspevku spraví krátke video pre TikTok (1080x1920, 30 fps, MP4 H.264).
 
-Použitie: python3 video.py PRIECINOK PREFIX VYSTUP.mp4
-  napr.   python3 video.py ../2026-12-tyzden2 01-kluky ../tiktok/2026-12-tyzden2/01-kluky.mp4
+Použitie: python3 video.py PRIECINOK PREFIX VYSTUP.mp4 [HUDBA]
+  napr.   python3 video.py ../2026-12-v2 05-kluky ../tiktok/2026-12-v2/05-kluky.mp4 energia
+  HUDBA = energia | chill | drive (súbory v nastroje/hudba, vlastná hudba z hudba.py); bez nej sa vyberie podľa názvu.
 
 - Kolotoč (viac snímok): každá snímka ~3,5 s, plynulé prelínanie, jemné priblíženie.
 - Jedna grafika: ~9 s (aby sa dal prečítať celý text), pomalé priblíženie.
 - Hore limetkový ukazovateľ priebehu (koľko snímok ešte ostáva).
-Video je bez zvuku – hudbu cez Buffer pridať nejde a cudziu hudbu nepoužívame.
+Hudba je vlastná (nastroje/hudba.py), cudziu nepoužívame – TikTok by ju mohol stlmiť.
 """
-import glob, os, subprocess, sys
+import glob, os, subprocess, sys, zlib
 from PIL import Image, ImageDraw
 
 W, H, FPS = 1080, 1920, 30
-BG = (15, 17, 21)
-ACC = (184, 243, 74)
-TRACK = (40, 44, 52)
+BG = (8, 8, 7)          # ako web (#080807)
+ACC = (242, 193, 78)    # zlatá (#f2c14e)
+TRACK = (42, 41, 37)
 FADE = 0.45          # s prelínania medzi snímkami
 ZOOM = 0.035         # o koľko sa snímka priblíži počas zobrazenia
 
@@ -34,13 +35,13 @@ def frame(img, t_local, dur):
     return im.crop((left, top, left + img.width, top + img.height))
 
 
-def main(folder, prefix, out):
-    files = sorted(glob.glob(os.path.join(folder, f"{prefix}-*.png")),
+def main(folder, prefix, out, hudba=None):
+    files = sorted(glob.glob(os.path.join(folder, f"{prefix}-[0-9]*.png")) + glob.glob(os.path.join(folder, f"{prefix}-[0-9]*.jpg")),
                    key=lambda p: int(p.rsplit("-", 1)[1].split(".")[0]))
     if not files:
         sys.exit(f"Žiadne grafiky {prefix}-*.png v {folder}")
     imgs = [Image.open(f).convert("RGB").resize((1080, 1350)) for f in files]
-    if len(imgs) > 1:   # „Potiahni →“ na titulnej snímke vo videu nedáva zmysel, video sa posúva samo
+    if len(imgs) > 1 and "tyzden" in folder:   # starý dizajn: skryť „Potiahni →“ (nový dizajn má na to samostatnú obálku bez šípky)
         ImageDraw.Draw(imgs[0]).rectangle((700, 1195, 1080, 1290), fill=BG)
     durs = slide_times(len(imgs))
     starts = [sum(durs[:i]) for i in range(len(durs))]
@@ -48,12 +49,18 @@ def main(folder, prefix, out):
     y0 = (H - 1350) // 2
 
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
+    stopy = ["energia", "chill", "drive"]
+    if not hudba:
+        hudba = stopy[zlib.crc32(prefix.encode()) % 3]
+    track = os.path.join(os.path.dirname(os.path.abspath(__file__)), "hudba", f"{hudba}.m4a")
+    audio_in = ["-stream_loop", "-1", "-i", track] if os.path.exists(track) else \
+               ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-         "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-         "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
-         "-shortest", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
-         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", out],
+         "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", *audio_in,
+         "-map", "0:v", "-map", "1:a", "-af", f"afade=t=in:d=0.3,afade=t=out:st={max(0, total - 1.6):.2f}:d=1.6",
+         "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out],
         stdin=subprocess.PIPE)
 
     for k in range(int(total * FPS)):
@@ -88,8 +95,8 @@ def main(folder, prefix, out):
         ff.stdin.write(canvas.tobytes())
     ff.stdin.close()
     ff.wait()
-    print(f"{out}: {len(imgs)} snímok, {total:.1f} s")
+    print(f"{out}: {len(imgs)} snímok, {total:.1f} s, hudba: {hudba}")
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])

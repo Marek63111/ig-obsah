@@ -1,0 +1,691 @@
+"""Vlastné ilustrácie (SVG) pre príspevky – postavičky, cviky, ikony.
+
+Všetko je nakreslené tu v kóde, takže nie sú potrebné žiadne cudzie obrázky ani licencie.
+Farby sú rovnaké ako na Marekovom webe (tmavé pozadie, krémová, zlatá).
+"""
+import math
+
+INK = "#f3efe4"
+INK2 = "rgba(243,239,228,.72)"
+INK3 = "rgba(243,239,228,.38)"
+DIM = "#6b675d"          # postava „zle“
+GOLD = "#f2c14e"
+GOLD2 = "#ffd36e"
+GOLDINK = "#17130a"
+BG = "#080807"
+CARD = "#121210"
+CARD2 = "#1f1e1a"
+
+
+def svg(vb, inner, extra=""):
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" {extra}>{inner}</svg>'
+
+
+def ln(x1, y1, x2, y2, c=INK, w=20, dash=None, op=1):
+    d = f' stroke-dasharray="{dash}"' if dash else ""
+    return (f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{c}" '
+            f'stroke-width="{w}" stroke-linecap="round" opacity="{op}"{d}/>')
+
+
+def pl(pts, c=INK, w=20, fill="none", close=False):
+    p = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+    tag = "polygon" if close else "polyline"
+    return (f'<{tag} points="{p}" stroke="{c}" stroke-width="{w}" stroke-linecap="round" '
+            f'stroke-linejoin="round" fill="{fill}"/>')
+
+
+def ci(cx, cy, r, fill=INK, stroke="none", w=0, op=1):
+    return f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="{fill}" stroke="{stroke}" stroke-width="{w}" opacity="{op}"/>'
+
+
+def rr(x, y, w, h, r, fill=INK, stroke="none", sw=0, extra=""):
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{r}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}" {extra}/>'
+
+
+def tx(x, y, s, size=40, c=INK, weight=800, anchor="middle", stretch=75, ls=0):
+    return (f'<text x="{x}" y="{y}" font-family="Archivo" font-size="{size}" font-weight="{weight}" '
+            f'fill="{c}" text-anchor="{anchor}" style="font-stretch:{stretch}%;letter-spacing:{ls}em">{s}</text>')
+
+
+# ---------------------------------------------------------------- odznaky
+def badge_ok(cx, cy, r=38):
+    return (ci(cx, cy, r, GOLD) +
+            pl([(cx - r * .42, cy + r * .02), (cx - r * .1, cy + r * .34), (cx + r * .45, cy - r * .3)], GOLDINK, r * .2))
+
+
+def badge_x(cx, cy, r=38):
+    k = r * .32
+    return (ci(cx, cy, r, CARD2, INK3, 4) + ln(cx - k, cy - k, cx + k, cy + k, INK, r * .17) +
+            ln(cx + k, cy - k, cx - k, cy + k, INK, r * .17))
+
+
+# ---------------------------------------------------------------- tvár
+def face(cx, cy, r, mood="smile", look=0):
+    e = r * .3
+    ex = cx + look * r * .25
+    out = ""
+    if mood == "down":       # pozerá do mobilu
+        out += ln(ex - e, cy + r * .12, ex - e * .45, cy + r * .12, BG, r * .1)
+        out += ln(ex + e * .45, cy + r * .12, ex + e, cy + r * .12, BG, r * .1)
+        return out
+    out += ci(ex - e, cy - r * .08, r * .1, BG) + ci(ex + e, cy - r * .08, r * .1, BG)
+    if mood == "smile":
+        out += f'<path d="M{ex - e*.8:.1f},{cy + r*.28:.1f} Q{ex:.1f},{cy + r*.58:.1f} {ex + e*.8:.1f},{cy + r*.28:.1f}" stroke="{BG}" stroke-width="{r*.1:.1f}" fill="none" stroke-linecap="round"/>'
+    elif mood == "flat":
+        out += ln(ex - e * .7, cy + r * .38, ex + e * .7, cy + r * .38, BG, r * .1)
+    elif mood == "talk":
+        out += f'<ellipse cx="{ex:.1f}" cy="{cy + r*.4:.1f}" rx="{r*.2:.1f}" ry="{r*.15:.1f}" fill="{BG}"/>'
+    elif mood == "proud":
+        out += f'<path d="M{ex - e*.9:.1f},{cy + r*.25:.1f} Q{ex:.1f},{cy + r*.7:.1f} {ex + e*.9:.1f},{cy + r*.25:.1f} Z" fill="{BG}"/>'
+    return out
+
+
+# ---------------------------------------------------------------- postavičky (spredu)
+def _legs(hx, hy, spread, length, w=30, shoe=GOLD):
+    out = ""
+    for s in (-1, 1):
+        x0 = hx + s * spread * .45
+        x1 = hx + s * spread
+        out += ln(x0, hy, x1, hy + length, INK, w)
+        out += rr(x1 - 30 + s * 8, hy + length - 6, 60, 26, 13, shoe)
+    return out
+
+
+def postava_fotograf():
+    """Fotí sa v zrkadle, blesk z mobilu."""
+    o = rr(120, 40, 360, 520, 36, "none", INK3, 4, 'stroke-dasharray="14 12"')          # zrkadlo
+    o += _legs(300, 380, 70, 140)
+    o += rr(232, 222, 136, 175, 44, GOLD)                                                # tričko
+    o += pl([(244, 246), (212, 318), (226, 384)], INK, 24)                              # ľavá ruka dole
+    o += ci(226, 390, 15, INK)
+    o += ci(300, 168, 50, INK) + face(300, 168, 50, "smile", -1)                        # hlava
+    o += pl([(356, 246), (424, 238), (392, 168)], INK, 24)                              # pravá ruka hore
+    o += f'<g transform="rotate(-12 384 150)">{rr(360, 104, 50, 88, 11, CARD2, INK, 5)}{ci(385, 122, 7, GOLD2)}</g>'
+    for a in range(-60, 61, 30):                                                         # blesk
+        r1, r2 = 64, 98
+        ang = math.radians(a - 40)
+        cx, cy = 388, 124
+        o += ln(cx + r1 * math.cos(ang), cy + r1 * math.sin(ang), cx + r2 * math.cos(ang), cy + r2 * math.sin(ang), GOLD2, 9)
+    for (sx, sy, s) in ((170, 110, 16), (445, 470, 12), (160, 470, 10)):                # iskričky
+        o += f'<path d="M{sx},{sy-s} L{sx+s*.3},{sy-s*.3} L{sx+s},{sy} L{sx+s*.3},{sy+s*.3} L{sx},{sy+s} L{sx-s*.3},{sy+s*.3} L{sx-s},{sy} L{sx-s*.3},{sy-s*.3} Z" fill="{GOLD}"/>'
+    return svg("0 0 600 600", o)
+
+
+def postava_majitel():
+    """Sedí na stroji s mobilom, hodiny 45 min."""
+    o = ""
+    # stroj: rám, sedadlo, operadlo, závažia
+    o += rr(130, 150, 26, 390, 8, CARD2, INK3, 3)
+    o += rr(130, 150, 120, 24, 8, CARD2, INK3, 3)
+    for i in range(7):
+        o += rr(150, 300 + i * 30, 70, 24, 6, GOLD if i < 5 else CARD2, "none")
+    o += rr(232, 300, 26, 160, 10, CARD2, INK3, 3)                                        # operadlo
+    o += rr(232, 430, 210, 34, 14, CARD2, INK3, 3)                                       # sedadlo
+    o += rr(300, 464, 20, 76, 6, CARD2, INK3, 3)
+    o += ln(120, 545, 480, 545, INK3, 4)
+    # postava
+    o += ln(300, 432, 400, 436, INK, 30) + ln(400, 436, 408, 528, INK, 28)              # stehno + lýtko
+    o += rr(380, 520, 64, 26, 13, GOLD)
+    o += rr(258, 270, 120, 170, 42, CARD2, INK, 6)                                      # tričko
+    o += f'<path d="M282,272 Q318,300 354,272" stroke="{GOLD}" stroke-width="20" fill="none" stroke-linecap="round"/>'  # uterák okolo krku
+    o += ln(284, 276, 290, 338, GOLD, 20) + ln(352, 276, 348, 322, GOLD, 20)
+    o += pl([(368, 292), (404, 352), (352, 378)], INK, 22)
+    o += pl([(270, 292), (290, 360), (340, 380)], INK, 22)
+    o += f'<g transform="rotate(-18 350 372)">{rr(326, 344, 52, 34, 8, CARD, INK, 5)}</g>'  # mobil
+    o += ci(318, 220, 48, INK) + face(318, 220, 48, "down", .6)
+    # hodiny
+    o += ci(470, 150, 62, CARD, GOLD, 8) + ln(470, 150, 470, 112, GOLD, 8) + ln(470, 150, 498, 160, GOLD, 8)
+    o += tx(470, 250, "45 MIN", 40, GOLD, 900)
+    return svg("0 0 600 600", o)
+
+
+def postava_nohy():
+    """Obrovský hrudník a ruky, tenké nôžky."""
+    o = ""
+    for s in (-1, 1):                                                                     # tenké nohy
+        o += ln(300 + s * 22, 395, 300 + s * 30, 520, INK, 9)
+        o += rr(300 + s * 30 - 20 + s * 6, 514, 40, 16, 8, GOLD)
+    o += f'<path d="M150,190 L450,190 Q470,200 455,240 L348,400 L252,400 L145,240 Q130,200 150,190 Z" fill="{GOLD}"/>'
+    o += ln(300, 230, 300, 300, GOLDINK, 5, op=.35)
+    o += f'<path d="M232,250 Q265,270 298,250" stroke="{GOLDINK}" stroke-width="5" fill="none" opacity=".35"/>'
+    o += f'<path d="M302,250 Q335,270 368,250" stroke="{GOLDINK}" stroke-width="5" fill="none" opacity=".35"/>'
+    for s in (-1, 1):                                                                     # ruky v póze
+        sx, sy = 300 + s * 150, 205
+        ex, ey = 300 + s * 228, 245
+        hx, hy = 300 + s * 222, 128
+        o += ln(sx, sy, ex, ey, INK, 52) + ln(ex, ey, hx, hy, INK, 46)
+        o += ci(300 + s * 205, 186, 38, INK)                                               # biceps
+        o += ci(hx, hy - 6, 28, INK)
+    o += rr(278, 150, 44, 40, 12, INK)                                                     # krk
+    o += ci(300, 118, 44, INK) + face(300, 118, 44, "proud")
+    return svg("0 0 600 600", o)
+
+
+def postava_rozpravac():
+    """Rozpráva, kým druhý čaká na stojan."""
+    o = ""
+    # bublina
+    o += rr(70, 40, 300, 150, 34, CARD2, INK3, 4)
+    o += f'<path d="M150,186 L140,236 L196,188 Z" fill="{CARD2}" stroke="{INK3}" stroke-width="4" stroke-linejoin="round"/>'
+    o += rr(146, 186, 54, 8, 2, CARD2)
+    o += tx(220, 108, "BLA BLA", 50, INK, 900) + tx(220, 160, "BLA…", 50, GOLD, 900)
+    # rozprávač (vľavo)
+    o += _legs(190, 420, 60, 110)
+    o += rr(130, 270, 120, 160, 40, GOLD)
+    o += pl([(140, 292), (100, 350), (112, 410)], INK, 22)
+    o += pl([(240, 292), (300, 300), (330, 258)], INK, 22) + ci(334, 250, 14, INK)
+    o += ci(190, 220, 46, INK) + face(190, 220, 46, "talk", .5)
+    # čakajúci (vpravo) s jednoručkou
+    o += _legs(440, 430, 56, 100, shoe=INK3)
+    o += rr(384, 290, 112, 150, 38, CARD2, INK, 6)
+    o += pl([(492, 312), (520, 380), (514, 430)], INK, 22)
+    o += rr(486, 420, 60, 18, 6, INK) + rr(478, 408, 18, 42, 5, GOLD) + rr(536, 408, 18, 42, 5, GOLD)
+    o += pl([(390, 312), (370, 380), (380, 432)], INK, 22)
+    o += ci(440, 240, 44, INK) + face(440, 240, 44, "flat", -.6)
+    o += tx(510, 190, "z", 34, INK3, 800) + tx(535, 160, "z", 44, INK3, 800) + tx(565, 124, "z", 54, INK3, 800)
+    return svg("0 0 600 600", o)
+
+
+# ---------------------------------------------------------------- kľuk zboku
+def _rot(px, py, ox, oy, deg):
+    a = math.radians(deg)
+    dx, dy = px - ox, py - oy
+    return ox + dx * math.cos(a) - dy * math.sin(a), oy + dx * math.sin(a) + dy * math.cos(a)
+
+
+def kluk(sag=0, down=0.0, color=INK, guide=False, floor=True, angle=0, support=None, vb_w=800, vb_h=380,
+         ox=0, oy=0, scale=1.0):
+    """Postava v polohe kľuku zboku (hlava vpravo).
+    sag – o koľko px prepadnú boky, down – 0 hore, 1 dole (hrudník pri zemi),
+    angle – sklon celej postavy (pre kľuk o lavičku/stenu), support – 'bench'/'wall'."""
+    fy = 330
+    toe = (110, fy)
+    ankle = (140, fy - 22)
+    top_sh = (610, fy - 165)
+    bot_sh = (612, fy - 58)
+    sh = (top_sh[0] + (bot_sh[0] - top_sh[0]) * down, top_sh[1] + (bot_sh[1] - top_sh[1]) * down)
+    # boky ležia na priamke členok–rameno, sag ich stiahne nadol
+    t = 0.42
+    hip = (ankle[0] + (sh[0] - ankle[0]) * t, ankle[1] + (sh[1] - ankle[1]) * t + sag)
+    hand = (622, fy - 6)
+    if down > .5:
+        elbow = (sh[0] - 70, sh[1] - 34 * down)
+    else:
+        elbow = ((sh[0] + hand[0]) / 2 - 4 - 40 * down, (sh[1] + hand[1]) / 2 - 20 * down)
+    d = math.hypot(sh[0] - hip[0], sh[1] - hip[1])
+    ux, uy = (sh[0] - hip[0]) / d, (sh[1] - hip[1]) / d
+    head = (sh[0] + ux * 62 + uy * 4, sh[1] + uy * 62 - ux * 30 * 0 - 8)
+
+    pts = dict(toe=toe, ankle=ankle, hip=hip, sh=sh, elbow=elbow, hand=hand, head=head)
+    if angle:
+        pts = {k: _rot(v[0], v[1], toe[0], toe[1], angle) for k, v in pts.items()}
+
+    def P(k):
+        x, y = pts[k]
+        return x * scale + ox, y * scale + oy
+
+    o = ""
+    if guide:
+        a, b = P("ankle"), P("sh")
+        dx, dy = b[0] - a[0], b[1] - a[1]
+        o += ln(a[0] - dx * .12, a[1] - dy * .12, b[0] + dx * .35, b[1] + dy * .35, GOLD, 6 * scale, "4 16")
+    if support == "bench":
+        hx, hy = P("hand")
+        o += rr(hx - 70 * scale, hy + 6 * scale, 160 * scale, 24 * scale, 8 * scale, CARD2, INK3, 3)
+        o += rr(hx - 50 * scale, hy + 30 * scale, 18 * scale, (fy * scale + oy) - (hy + 30 * scale), 4, CARD2, INK3, 3)
+        o += rr(hx + 50 * scale, hy + 30 * scale, 18 * scale, (fy * scale + oy) - (hy + 30 * scale), 4, CARD2, INK3, 3)
+    if support == "wall":
+        hx, hy = P("hand")
+        top = hy - 120 * scale
+        o += rr(hx + 2 * scale, top, 30 * scale, (fy * scale + oy) - top + 4, 6, CARD2, INK3, 3)
+    if floor:
+        o += ln(ox + 40 * scale, fy * scale + oy + 4, ox + 760 * scale, fy * scale + oy + 4, INK3, 4)
+    w = scale
+    o += ln(*P("ankle"), *P("toe"), color, 20 * w)
+    o += ln(*P("hip"), *P("ankle"), color, 34 * w)
+    o += ln(*P("sh"), *P("hip"), color, 50 * w)
+    o += pl([P("sh"), P("elbow"), P("hand")], color, 26 * w)
+    hx, hy = P("head")
+    o += ci(hx, hy, 36 * w, color)
+    return o
+
+
+def kluk_svg(**kw):
+    return svg("0 0 800 380", kluk(**kw))
+
+
+def lakte_zhora(spravne=True):
+    """Pohľad zhora: lakte 90° do strán (zle) alebo ~45° (dobre)."""
+    c = INK if spravne else DIM
+    o = rr(140, 150, 120, 200, 40, c)                         # trup zhora
+    o += ci(200, 108, 44, c)                                   # hlava
+    for s in (-1, 1):
+        sx, sy = 200 + s * 62, 172
+        if spravne:
+            ex, ey = 200 + s * 120, 252
+        else:
+            ex, ey = 200 + s * 150, 172
+        hx, hy = 200 + s * 132, 312 if spravne else 270
+        o += ln(sx, sy, ex, ey, c, 28) + ln(ex, ey, hx, hy, c, 24)
+        o += ci(hx, hy, 15, c)
+    # oblúk uhla (vpravo)
+    if spravne:
+        o += f'<path d="M262,250 A80,80 0 0 0 304,224" stroke="{GOLD}" stroke-width="7" fill="none"/>'
+        o += tx(330, 300, "45°", 48, GOLD, 900, "start")
+    else:
+        o += f'<path d="M262,240 A68,68 0 0 0 330,172" stroke="{INK3}" stroke-width="7" fill="none"/>'
+        o += tx(300, 120, "90°", 48, INK2, 900, "start")
+    return svg("0 0 420 400", o)
+
+
+# ---------------------------------------------------------------- brušáky a postava
+def brusak():
+    """Postava robí brušák na zemi."""
+    fy = 420
+    o = ln(40, fy + 6, 560, fy + 6, INK3, 4)
+    hip = (300, fy - 30)
+    knee = (400, fy - 140)
+    foot = (480, fy - 16)
+    sh = (165, fy - 105)
+    o += ln(*hip, *knee, INK, 34) + ln(*knee, *foot, INK, 30) + rr(458, fy - 32, 60, 24, 12, GOLD)
+    o += ln(*sh, *hip, INK, 50)
+    o += pl([(178, fy - 120), (230, fy - 190), (178, fy - 176)], INK, 22)      # ruky za hlavou
+    o += ci(140, fy - 160, 38, INK) + face(140, fy - 160, 38, "flat", .8)
+    # pot
+    o += f'<path d="M95,{fy-215} q-12,20 0,28 q12,-8 0,-28 Z" fill="{GOLD2}" opacity=".9"/>'
+    o += tx(470, 160, "?", 230, GOLD, 900, stretch=70)
+    o += tx(395, 120, "100×", 56, INK2, 900)
+    return svg("0 0 600 460", o)
+
+
+def telo_tuk():
+    """Silueta – tuk ubúda z celého tela (vonkajšia čiarkovaná = predtým)."""
+    def body(k, stroke, fill, dash=None, w=5):
+        # jednoduchá silueta spredu, k = šírka
+        d = (f"M300,{70} m-{40},0 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0 "
+             f"M{300-70*k},150 Q300,{130} {300+70*k},150 L{300+92*k},{190} L{300+120*k},{330} L{300+96*k},{336} "
+             f"L{300+76*k},{240} L{300+70*k},{330} Q{300+76*k},{380} {300+64*k},{420} L{300+56*k},{560} L{300+16*k},{560} "
+             f"L300,{430} L{300-16*k},{560} L{300-56*k},{560} L{300-64*k},{420} Q{300-76*k},{380} {300-70*k},{330} "
+             f"L{300-76*k},{240} L{300-96*k},{336} L{300-120*k},{330} L{300-92*k},{190} Z")
+        da = f' stroke-dasharray="{dash}"' if dash else ""
+        return f'<path d="{d}" stroke="{stroke}" stroke-width="{w}" fill="{fill}" stroke-linejoin="round"{da}/>'
+    o = body(1.32, INK3, "none", "10 12", 5)
+    o += body(1.0, INK, CARD2, None, 6)
+    for (x, y, a) in ((150, 250, 0), (450, 250, 180), (180, 420, 0), (420, 420, 180), (300, 40, 90)):
+        dx, dy = math.cos(math.radians(a)), math.sin(math.radians(a))
+        x2, y2 = x + dx * 46, y + dy * 46
+        o += ln(x, y, x2, y2, GOLD, 8)
+        px, py = -dy, dx
+        o += pl([(x2 - dx * 16 + px * 14, y2 - dy * 16 + py * 14), (x2, y2), (x2 - dx * 16 - px * 14, y2 - dy * 16 - py * 14)], GOLD, 8)
+    return svg("0 0 600 600", o)
+
+
+# ---------------------------------------------------------------- ikony
+def ikona(nazov, c=GOLD, w=9):
+    o = ""
+    if nazov == "tanier":
+        o += ci(60, 64, 40, "none", c, w) + ci(60, 64, 22, "none", c, w * .7)
+        o += ln(10, 30, 10, 98, c, w * .8) + ln(110, 30, 110, 98, c, w * .8)
+    elif nazov == "vajce":
+        o += f'<path d="M60,14 C30,14 20,62 22,78 C24,100 42,110 60,110 C78,110 96,100 98,78 C100,62 90,14 60,14 Z" fill="none" stroke="{c}" stroke-width="{w}"/>'
+    elif nazov == "cinka":
+        o += ln(26, 60, 94, 60, c, w) + rr(14, 34, 16, 52, 5, c) + rr(90, 34, 16, 52, 5, c) + rr(2, 44, 12, 32, 4, c) + rr(106, 44, 12, 32, 4, c)
+    elif nazov == "kroky":
+        o += f'<ellipse cx="40" cy="70" rx="16" ry="26" fill="{c}"/><ellipse cx="80" cy="44" rx="16" ry="26" fill="{c}"/>'
+        o += ci(40, 104, 9, c) + ci(80, 78, 9, c) + ci(40 - 10, 40, 5, c) + ci(80 + 10, 14, 5, c)
+    elif nazov == "ulozit":
+        o += f'<path d="M34,16 H86 V106 L60,84 L34,106 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
+    elif nazov == "poslat":
+        o += f'<path d="M12,56 L108,14 L74,108 L56,66 Z M56,66 L108,14" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"/>'
+    elif nazov == "sledovat":
+        o += ci(48, 40, 22, "none", c, w) + f'<path d="M10,104 C10,80 26,68 48,68 C70,68 86,80 86,104" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round"/>'
+        o += ln(98, 30, 98, 66, c, w) + ln(80, 48, 116, 48, c, w)
+    elif nazov == "komentar":
+        o += f'<path d="M60,14 C30,14 12,32 12,56 C12,70 18,80 28,88 L22,108 L46,96 C50,97 55,98 60,98 C90,98 108,80 108,56 C108,32 90,14 60,14 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
+    return svg("0 0 120 120", o)
+
+
+# ---------------------------------------------------------------- v2 kresby (lepšie čitateľné)
+def lakte_zhora2(spravne=True):
+    """Pohľad zhora na kľuk: celé telo (hlava, trup, nohy), lakte v tvare T (zle) alebo šípky (dobre)."""
+    c = INK if spravne else DIM
+    o = rr(60, 26, 280, 556, 34, CARD2, INK3, 3)                                  # podložka (pohľad zhora)
+    for yy in range(70, 560, 60):
+        o += ln(80, yy, 320, yy, INK3, 2, op=.35)
+    o += ln(182, 330, 188, 560, c, 30) + ln(218, 330, 212, 560, c, 30)          # nohy
+    o += rr(138, 112, 124, 236, 46, c)                                           # trup
+    o += ci(200, 70, 38, c)                                                      # hlava
+    for s_ in (-1, 1):
+        sx, sy = 200 + s_ * 58, 140
+        if spravne:
+            ex, ey = 200 + s_ * 128, 212
+            hx, hy = 200 + s_ * 120, 178
+        else:
+            ex, ey = 200 + s_ * 160, 142
+            hx, hy = 200 + s_ * 160, 176
+        o += ln(sx, sy, ex, ey, c, 30) + ln(ex, ey, hx, hy, c, 24) + ci(hx, hy, 17, c)
+    # uhol na pravej strane: medzi bokom trupu (zvislo nadol) a ramenom
+    if spravne:
+        o += f'<path d="M258,226 A86,86 0 0 0 312,190" stroke="{GOLD}" stroke-width="8" fill="none" stroke-linecap="round"/>'
+        o += tx(300, 290, "45°", 54, GOLD, 900, "start")
+    else:
+        o += f'<path d="M258,232 A92,92 0 0 0 350,142" stroke="{INK3}" stroke-width="8" fill="none" stroke-linecap="round"/>'
+        o += tx(300, 290, "90°", 54, INK2, 900, "start")
+    return svg("40 20 340 560", o)
+
+
+def kluk2(**kw):
+    """Kľuk zboku s orezaným viewBoxom (postava vyplní priestor)."""
+    return svg("30 78 760 272", kluk(**kw))
+
+
+def plank_bok(color=INK, guide=True):
+    """Plank na predlaktiach zboku."""
+    fy = 330
+    toe, ankle = (110, fy), (140, fy - 22)
+    sh = (560, fy - 92)
+    hip = (ankle[0] + (sh[0] - ankle[0]) * .42, ankle[1] + (sh[1] - ankle[1]) * .42)
+    elbow, hand = (566, fy - 8), (668, fy - 8)
+    head = (622, sh[1] - 20)
+    o = ln(40, fy + 4, 760, fy + 4, INK3, 4)
+    if guide:
+        dx, dy = sh[0] - ankle[0], sh[1] - ankle[1]
+        o += ln(ankle[0] - dx * .1, ankle[1] - dy * .1, sh[0] + dx * .3, sh[1] + dy * .3, GOLD, 6, "4 16")
+    o += ln(*ankle, *toe, color, 20) + ln(*hip, *ankle, color, 34) + ln(*sh, *hip, color, 50)
+    o += pl([sh, elbow, hand], color, 26) + ci(*head, 36, color)
+    return svg("30 140 760 210", o)
+
+
+def telo_tuk2():
+    """Postava spredu, okolo nej obrys „tuku“ – šípky ukazujú, že ubúda všade."""
+    parts = [  # (x1, y1, x2, y2, šírka)
+        (300, 175, 300, 330, 150), (300, 330, 300, 372, 142),
+        (226, 180, 196, 336, 46), (374, 180, 404, 336, 46),
+        (274, 390, 266, 566, 58), (326, 390, 334, 566, 58),
+        (300, 120, 300, 150, 40)]
+    head = (300, 84, 44)
+
+    def layer(extra, col):
+        o = ci(head[0], head[1], head[2] + extra / 2, col)
+        for x1, y1, x2, y2, w in parts:
+            o += ln(x1, y1, x2, y2, col, w + extra)
+        return o
+    o = layer(70, INK3) + layer(62, BG) + layer(0, INK)
+    for (x, y, a) in ((88, 250, 0), (512, 250, 180), (150, 470, 0), (450, 470, 180), (300, -6, 90), (210, 34, 45), (390, 34, 135)):
+        dx, dy = math.cos(math.radians(a)), math.sin(math.radians(a))
+        x2, y2 = x + dx * 40, y + dy * 40
+        o += ln(x, y, x2, y2, GOLD, 9)
+        px, py = -dy, dx
+        o += pl([(x2 - dx * 16 + px * 14, y2 - dy * 16 + py * 14), (x2, y2), (x2 - dx * 16 - px * 14, y2 - dy * 16 - py * 14)], GOLD, 9)
+    return svg("40 -30 520 640", o)
+
+
+def brusak2():
+    """Brušák na zemi + veľký otáznik."""
+    fy = 420
+    o = ln(40, fy + 6, 760, fy + 6, INK3, 4)
+    hip, knee, foot, sh = (320, fy - 30), (420, fy - 150), (510, fy - 16), (180, fy - 112)
+    o += ln(*hip, *knee, INK, 36) + ln(*knee, *foot, INK, 32) + rr(488, fy - 32, 64, 26, 13, GOLD)
+    o += ln(*sh, *hip, INK, 54)
+    o += pl([(194, fy - 128), (250, fy - 200), (196, fy - 186)], INK, 24)
+    o += ci(152, fy - 170, 40, INK) + face(152, fy - 170, 40, "flat", .8)
+    o += f'<path d="M104,{fy-232} q-13,22 0,30 q13,-8 0,-30 Z" fill="{GOLD2}"/>'
+    o += f'<path d="M86,{fy-190} q-9,15 0,21 q9,-6 0,-21 Z" fill="{GOLD2}" opacity=".8"/>'
+    o += tx(660, 330, "?", 330, GOLD, 900, stretch=70)
+    o += tx(560, 110, "100×", 64, INK2, 900)
+    return svg("30 40 740 400", o)
+
+
+ORez = ["110 30 380 540", "110 80 440 475", "50 60 500 480", "60 30 520 520"]
+
+
+def postavy_rad(orez=False):
+    """Všetky 4 typy (na obálku / záver). orez=True – tesný viewBox, postavy vyplnia bunku."""
+    items = [postava_fotograf(), postava_majitel(), postava_nohy(), postava_rozpravac()]
+    if orez:
+        items = [x.replace('viewBox="0 0 600 600"', f'viewBox="{vb}"', 1) for x, vb in zip(items, ORez)]
+    return items
+
+
+# ---------------------------------------------------------------- jedlo
+BANAN = "#f7dc8a"
+CUC = "#7a4a78"      # lesné ovocie (tmavofialová)
+CUC2 = "#4f5f9e"     # čučoriedky
+ORECH = "#b58652"
+
+
+def miska():
+    """Tvarohová miska s banánom, lesným ovocím a orechmi."""
+    o = f'<ellipse cx="300" cy="470" rx="230" ry="26" fill="#000" opacity=".35"/>'
+    o += f'<path d="M80,300 Q90,470 300,470 Q510,470 520,300 Z" fill="{CARD2}" stroke="{INK}" stroke-width="8" stroke-linejoin="round"/>'
+    o += f'<ellipse cx="300" cy="300" rx="220" ry="58" fill="{INK}"/>'
+    o += f'<path d="M110,330 Q300,372 490,330" stroke="{GOLD}" stroke-width="7" fill="none" opacity=".8"/>'
+    for (x, y) in ((210, 290), (262, 312), (318, 286), (372, 306), (420, 288)):          # banán
+        o += f'<ellipse cx="{x}" cy="{y}" rx="30" ry="15" fill="{BANAN}" stroke="#e2c26a" stroke-width="3"/>'
+        o += ci(x, y, 4, "#c9a85a")
+    for (x, y, r, c) in ((176, 312, 15, CUC), (236, 272, 13, CUC2), (296, 318, 15, CUC), (346, 270, 13, CUC2),
+                         (396, 322, 14, CUC), (446, 306, 13, CUC2), (150, 292, 12, CUC2), (470, 280, 12, CUC)):
+        o += ci(x, y, r, c) + ci(x - r * .3, y - r * .35, r * .25, "#fff", op=.35)
+    for (x, y, a) in ((285, 262, 20), (340, 330, -15), (230, 330, 40), (410, 266, -30)):  # orechy
+        o += f'<g transform="rotate({a} {x} {y})"><path d="M{x-16},{y} q4,-14 16,-12 q12,-2 16,12 q-4,12 -16,10 q-12,2 -16,-10 Z" fill="{ORECH}"/>{ln(x, y-11, x, y+9, "#7f5a32", 3)}</g>'
+    for (x, y) in ((200, 255), (380, 252), (300, 248)):                                   # škorica
+        o += ci(x, y, 3, "#9b6a3c") + ci(x + 9, y + 6, 2.5, "#9b6a3c")
+    return svg("40 180 520 320", o)
+
+
+def palacinky():
+    """Kôpka ovsených palaciniek so skyrom a banánom."""
+    o = f'<ellipse cx="300" cy="500" rx="250" ry="30" fill="#000" opacity=".35"/>'
+    o += f'<ellipse cx="300" cy="480" rx="250" ry="44" fill="{CARD2}" stroke="{INK3}" stroke-width="5"/>'       # tanier
+    for i, y in enumerate((440, 400, 360, 320)):
+        o += f'<ellipse cx="300" cy="{y + 12}" rx="190" ry="40" fill="#b9874a"/>'
+        o += f'<ellipse cx="300" cy="{y}" rx="190" ry="40" fill="#d9a865"/>'
+        o += f'<ellipse cx="300" cy="{y - 4}" rx="150" ry="26" fill="#e6bb7a" opacity=".6"/>'
+    o += f'<path d="M190,300 Q200,250 260,262 Q290,232 330,256 Q390,244 404,296 Q380,320 300,318 Q220,320 190,300 Z" fill="{INK}"/>'  # skyr
+    o += f'<path d="M222,312 Q214,350 226,372" stroke="{INK}" stroke-width="16" stroke-linecap="round" fill="none"/>'
+    for (x, y) in ((250, 270), (318, 262), (366, 286)):
+        o += f'<ellipse cx="{x}" cy="{y}" rx="26" ry="13" fill="{BANAN}" stroke="#e2c26a" stroke-width="3"/>' + ci(x, y, 4, "#c9a85a")
+    for (x, y) in ((286, 290), (340, 300), (232, 296)):
+        o += ci(x, y, 3, "#9b6a3c")
+    return svg("30 200 540 340", o)
+
+
+# ---------------------------------------------------------------- malé postavičky (scény)
+def panak(cx, base, s=1.0, tricko=GOLD, mood="smile", look=0, ruky="dole", obrys=False):
+    """Malá postavička spredu. base = y chodidiel."""
+    o = ""
+    hy = base - 300 * s
+    ty, tb = base - 245 * s, base - 120 * s
+    for k in (-1, 1):
+        o += ln(cx + k * 18 * s, tb - 6 * s, cx + k * 28 * s, base - 12 * s, INK, 22 * s)
+        o += rr(cx + k * 28 * s - 20 * s + k * 5 * s, base - 18 * s, 40 * s, 18 * s, 9 * s, GOLD if tricko != GOLD else INK)
+    if ruky == "hore":
+        o += ln(cx - 48 * s, ty + 20 * s, cx - 80 * s, ty - 50 * s, INK, 18 * s) + ln(cx + 48 * s, ty + 20 * s, cx + 80 * s, ty - 50 * s, INK, 18 * s)
+    elif ruky == "bok":
+        o += pl([(cx - 46 * s, ty + 22 * s), (cx - 74 * s, ty + 70 * s), (cx - 44 * s, ty + 100 * s)], INK, 18 * s)
+        o += pl([(cx + 46 * s, ty + 22 * s), (cx + 74 * s, ty + 70 * s), (cx + 44 * s, ty + 100 * s)], INK, 18 * s)
+    else:
+        o += ln(cx - 48 * s, ty + 20 * s, cx - 60 * s, ty + 112 * s, INK, 18 * s) + ln(cx + 48 * s, ty + 20 * s, cx + 60 * s, ty + 112 * s, INK, 18 * s)
+    if obrys:
+        o += rr(cx - 52 * s, ty, 104 * s, tb - ty, 34 * s, CARD2, INK, 5 * s)
+    else:
+        o += rr(cx - 52 * s, ty, 104 * s, tb - ty, 34 * s, tricko)
+    o += ci(cx, hy, 40 * s, INK) + face(cx, hy, 40 * s, mood, look)
+    return o
+
+
+def panak_sedi(cx, sedadlo, zem, s=1.0, tricko=GOLD, mood="proud", look=0):
+    """Postavička sediaca spredu: trup končí na úrovni sedadla, kolená od seba, lýtka k zemi."""
+    o = ""
+    tb = sedadlo
+    ty = tb - 125 * s
+    hy = ty - 55 * s
+    for k in (-1, 1):
+        kx, ky = cx + k * 44 * s, tb + 6 * s
+        o += ln(cx + k * 18 * s, tb - 8 * s, kx, ky, INK, 24 * s) + ln(kx, ky, kx + k * 4 * s, zem - 12 * s, INK, 22 * s)
+        o += rr(kx + k * 4 * s - 20 * s + k * 5 * s, zem - 18 * s, 40 * s, 18 * s, 9 * s, INK if tricko == GOLD else GOLD)
+    o += pl([(cx - 46 * s, ty + 22 * s), (cx - 70 * s, ty + 80 * s), (cx - 30 * s, ty + 112 * s)], INK, 18 * s)
+    o += pl([(cx + 46 * s, ty + 22 * s), (cx + 70 * s, ty + 80 * s), (cx + 30 * s, ty + 112 * s)], INK, 18 * s)
+    o += rr(cx - 52 * s, ty, 104 * s, tb - ty, 34 * s, tricko)
+    o += ci(cx, hy, 40 * s, INK) + face(cx, hy, 40 * s, mood, look)
+    return o
+
+
+def lavicka(x, y, w=200):
+    return rr(x, y, w, 22, 8, CARD2, INK3, 3) + rr(x + 16, y + 22, 14, 60, 4, CARD2, INK3, 3) + rr(x + w - 30, y + 22, 14, 60, 4, CARD2, INK3, 3)
+
+
+def gym_pondelok():
+    """Plný gym – rad na lavičku."""
+    o = ln(20, 520, 780, 520, INK3, 4)
+    o += lavicka(560, 440, 190) + rr(540, 300, 14, 220, 5, CARD2, INK3, 3) + rr(756, 300, 14, 220, 5, CARD2, INK3, 3)
+    o += rr(520, 330, 270, 14, 5, INK3) + rr(526, 310, 22, 54, 6, GOLD) + rr(762, 310, 22, 54, 6, GOLD)
+    cols = [GOLD, None, GOLD, None, GOLD, None, GOLD]
+    xs = [470, 395, 320, 245, 170, 95]
+    for i, x in enumerate(xs):
+        o += panak(x, 520 - (i % 2) * 6, .78, GOLD if i % 2 == 0 else CARD2, "flat" if i < 4 else "smile", .5, obrys=(i % 2 == 1))
+    o += rr(170, 150, 240, 66, 33, CARD2, GOLD, 3) + tx(290, 195, "RAD: 6 ĽUDÍ", 34, GOLD, 850)
+    return svg("20 130 770 410", o)
+
+
+def gym_piatok():
+    """Prázdny gym – ty, upratovačka a chlapík na bicykli."""
+    o = ln(20, 520, 780, 520, INK3, 4)
+    # ty – pri lavičke, ruky hore od radosti
+    o += lavicka(70, 440, 190) + panak(165, 520, .8, GOLD, "proud", 0, "hore")
+    # upratovačka s mopom
+    o += panak(420, 520, .78, CARD2, "smile", -.4, "bok", obrys=True)
+    o += ln(470, 300, 500, 516, INK2, 8) + rr(470, 506, 70, 16, 6, INK2)
+    o += f'<path d="M520,522 q30,-6 60,0" stroke="{INK3}" stroke-width="4" fill="none"/>'
+    # chlapík na bicykli
+    o += rr(640, 470, 110, 14, 6, CARD2, INK3, 3) + ln(668, 484, 650, 520, INK3, 10) + ln(730, 484, 750, 520, INK3, 10)
+    o += ci(700, 470, 34, CARD2, INK3, 4) + ln(700, 436, 690, 360, INK3, 8) + rr(672, 352, 40, 12, 5, INK3)
+    o += ln(744, 400, 770, 330, INK3, 8) + rr(754, 322, 36, 12, 5, INK3)
+    o += panak(712, 470, .62, CARD2, "flat", .5, "dole", obrys=True)
+    return svg("0 120 800 420", o)
+
+
+def hodiny18():
+    """Hodiny na 18:00 a tanier."""
+    o = ci(300, 230, 170, CARD2, INK, 10)
+    for i in range(12):
+        a = math.radians(i * 30)
+        o += ln(300 + 140 * math.sin(a), 230 - 140 * math.cos(a), 300 + 156 * math.sin(a), 230 - 156 * math.cos(a), INK3 if i % 3 else INK, 8)
+    o += ln(300, 230, 300, 108, INK, 12) + ln(300, 230, 300, 312, GOLD, 18) + ci(300, 230, 16, GOLD)
+    o += tx(300, 470, "18:00", 90, GOLD, 900)
+    return svg("90 40 420 460", o)
+
+
+def kalendar(vsetko=True):
+    """Kalendár s odfajknutými tréningami (plán)."""
+    o = rr(60, 60, 480, 440, 34, CARD2, INK, 6) + rr(60, 60, 480, 90, 34, GOLD) + rr(60, 110, 480, 40, 0, GOLD)
+    o += tx(300, 124, "DECEMBER", 46, GOLDINK, 900)
+    o += ci(150, 60, 14, INK) + ci(450, 60, 14, INK)
+    n = 0
+    for r in range(4):
+        for c in range(6):
+            x, y = 100 + c * 72, 180 + r * 76
+            n += 1
+            o += rr(x, y, 58, 58, 12, BG, INK3, 2)
+            if vsetko:
+                o += pl([(x + 14, y + 30), (x + 26, y + 42), (x + 46, y + 16)], GOLD, 7)
+    return svg("40 30 520 490", o)
+
+
+def realita():
+    """Gauč, koláče a chladnička."""
+    o = ln(20, 520, 780, 520, INK3, 4)
+    # chladnička
+    o += rr(600, 160, 150, 360, 22, CARD2, INK, 6) + ln(600, 290, 750, 290, INK, 6) + rr(616, 200, 10, 60, 4, INK) + rr(616, 310, 10, 80, 4, INK)
+    # gauč
+    o += rr(60, 380, 380, 110, 30, CARD2, INK3, 4) + rr(40, 340, 60, 160, 26, CARD2, INK3, 4) + rr(400, 340, 60, 160, 26, CARD2, INK3, 4)
+    o += rr(90, 330, 320, 70, 26, CARD2, INK3, 4)
+    # postavička sedí na gauči
+    o += panak_sedi(250, 420, 520, .8, GOLD, "proud", .3)
+    # tanier s koláčmi
+    o += f'<ellipse cx="250" cy="300" rx="0" ry="0"/>'
+    o += f'<ellipse cx="520" cy="470" rx="70" ry="16" fill="{INK}"/>'
+    for (x, y) in ((498, 452), (540, 450), (520, 434)):
+        o += ci(x, y, 22, "#c48a4a") + ci(x - 6, y - 4, 4, "#6b4226") + ci(x + 7, y + 3, 4, "#6b4226")
+    # šípka ku chladničke
+    o += f'<path d="M330,250 Q470,140 590,220" stroke="{GOLD}" stroke-width="8" fill="none" stroke-dasharray="4 16" stroke-linecap="round"/>'
+    o += pl([(568, 196), (592, 222), (560, 230)], GOLD, 8)
+    o += tx(450, 140, "KARDIO", 40, GOLD, 900)
+    return svg("0 100 800 440", o)
+
+
+# ---------------------------------------------------------------- ikony pre ankety / zoznamy
+def ikona2(nazov, c=GOLD, w=10):
+    o = ""
+    if nazov == "slnko":
+        o += ci(100, 100, 36, "none", c, w)
+        for i in range(8):
+            a = math.radians(i * 45)
+            o += ln(100 + 54 * math.cos(a), 100 + 54 * math.sin(a), 100 + 76 * math.cos(a), 100 + 76 * math.sin(a), c, w)
+    elif nazov == "mesiac":
+        o += f'<path d="M126,40 A64,64 0 1,0 160,128 A50,50 0 1,1 126,40 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
+        o += ci(64, 56, 5, c) + ci(150, 60, 4, c)
+    elif nazov == "cinka":
+        o += ln(46, 100, 154, 100, c, w) + rr(30, 62, 22, 76, 6, c) + rr(148, 62, 22, 76, 6, c) + rr(12, 76, 18, 48, 5, c) + rr(170, 76, 18, 48, 5, c)
+    elif nazov == "stroj":
+        o += rr(40, 30, 16, 150, 4, c) + rr(40, 30, 80, 14, 4, c)
+        for i in range(5):
+            o += rr(64, 80 + i * 18, 46, 13, 3, c)
+        o += rr(124, 120, 54, 16, 6, c) + rr(140, 60, 14, 76, 5, c) + ln(30, 182, 186, 182, c, w * .7)
+    elif nazov == "nota":
+        o += ci(72, 140, 24, c) + ci(144, 124, 24, c) + ln(94, 140, 94, 46, c, w) + ln(166, 124, 166, 30, c, w) + ln(94, 50, 166, 34, c, w * 1.6)
+    elif nazov == "mikrofon":
+        o += rr(76, 24, 48, 92, 24, "none", c, w) + f'<path d="M56,92 Q56,142 100,142 Q144,142 144,92" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round"/>'
+        o += ln(100, 142, 100, 176, c, w) + ln(72, 178, 128, 178, c, w)
+    elif nazov == "drep":
+        o += ci(110, 34, 18, c) + ln(104, 54, 92, 110, c, w * 1.4) + ln(92, 110, 140, 118, c, w * 1.2) + ln(140, 118, 132, 172, c, w * 1.1)
+        o += ln(56, 64, 156, 64, c, w) + rr(40, 46, 16, 36, 4, c) + rr(156, 46, 16, 36, 4, c) + ln(104, 64, 100, 60, c, w)
+    elif nazov == "beh":
+        o += ci(118, 34, 18, c) + ln(110, 56, 94, 108, c, w * 1.3) + pl([(108, 66), (138, 84), (154, 70)], c, w) + pl([(104, 70), (78, 88), (66, 76)], c, w)
+        o += pl([(94, 108), (124, 134), (112, 168)], c, w * 1.1) + pl([(94, 108), (72, 140), (44, 150)], c, w * 1.1)
+        o += ln(20, 182, 180, 182, c, w * .7)
+    elif nazov == "tv":
+        o += rr(24, 40, 152, 104, 14, "none", c, w) + ln(70, 176, 130, 176, c, w) + ln(100, 146, 100, 174, c, w)
+    elif nazov == "cips":
+        o += f'<path d="M50,30 L150,30 L140,176 L60,176 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
+        o += ln(50, 56, 150, 56, c, w * .7) + ci(100, 112, 24, "none", c, w * .8)
+    elif nazov == "hodiny":
+        o += ci(100, 104, 70, "none", c, w) + ln(100, 104, 100, 62, c, w) + ln(100, 104, 132, 120, c, w)
+    elif nazov == "tanier":
+        o += ci(100, 104, 62, "none", c, w) + ci(100, 104, 36, "none", c, w * .7) + ln(18, 50, 18, 160, c, w * .8) + ln(182, 50, 182, 160, c, w * .8)
+    elif nazov == "spanok":
+        o += f'<path d="M126,40 A64,64 0 1,0 160,128 A50,50 0 1,1 126,40 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
+        o += tx(150, 70, "z", 40, c, 900) + tx(176, 40, "z", 30, c, 900)
+    elif nazov == "prechadzka":
+        o += ci(110, 34, 18, c) + ln(106, 56, 98, 116, c, w * 1.3) + pl([(98, 116), (118, 146), (116, 176)], c, w * 1.1) + pl([(98, 116), (80, 148), (70, 176)], c, w * 1.1)
+        o += pl([(104, 70), (124, 96), (130, 120)], c, w) + pl([(104, 70), (86, 98), (80, 118)], c, w)
+    elif nazov == "darcek":
+        o += rr(36, 82, 128, 96, 10, "none", c, w) + rr(28, 56, 144, 30, 8, "none", c, w) + ln(100, 56, 100, 178, c, w)
+        o += f'<path d="M100,56 Q70,16 56,40 Q50,58 100,56 Q130,16 144,40 Q150,58 100,56" fill="none" stroke="{c}" stroke-width="{w*.8}"/>'
+    return svg("0 0 200 200", o)
+
+
+def vahy():
+    """Rovnováha: príjem (tanier) vs. výdaj (beh)."""
+    o = ln(300, 120, 300, 470, INK, 14) + rr(210, 466, 180, 24, 10, INK)
+    o += f'<g transform="rotate(-6 300 130)">' + ln(80, 130, 520, 130, INK, 14)
+    for x in (110, 490):
+        o += ln(x, 130, x - 60, 250, INK3, 4) + ln(x, 130, x + 60, 250, INK3, 4)
+        o += f'<path d="M{x-80},250 Q{x},300 {x+80},250 Z" fill="{CARD2}" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>'
+    o += '</g>'
+    o += ci(300, 122, 18, GOLD)
+    o += f'<svg x="40" y="140" width="140" height="140" viewBox="0 0 200 200">{ikona2("tanier")[ikona2("tanier").index(">")+1:-6]}</svg>'
+    o += f'<svg x="420" y="100" width="140" height="140" viewBox="0 0 200 200">{ikona2("beh")[ikona2("beh").index(">")+1:-6]}</svg>'
+    o += tx(110, 360, "ZJEŠ", 46, INK, 900) + tx(490, 330, "VYDÁŠ", 46, INK, 900)
+    return svg("0 60 600 450", o)
+
+
+def ikony_rad(nazvy, gap=40):
+    """Ikony (ikona2) vedľa seba v jednom SVG."""
+    o = ""
+    for i, n in enumerate(nazvy):
+        inner = ikona2(n)
+        inner = inner[inner.index(">") + 1:-6]
+        o += f'<svg x="{i * (200 + gap)}" y="0" width="200" height="200" viewBox="0 0 200 200">{inner}</svg>'
+    w = len(nazvy) * 200 + (len(nazvy) - 1) * gap
+    return svg(f"0 0 {w} 200", o)
