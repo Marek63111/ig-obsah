@@ -55,5 +55,5 @@ V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 - Meno: „Osobný tréner | Fitness tipy“, kategória Fitness tréner.
 - Profilovka: profil/profilovka.jpg – zlatý kruh s tmavou jednoručkou (farby webu, zmenená 5. 12. 2026). Pri zmene štýlu webu/príspevkov ju zladiť.
 - Bio: „Za lepším ja 💪 / Cviky • strava • mindset / Tipy, ktoré fungujú. Ulož si a skús 👇“. Keď bude web online, dať ho do odkazu v bio.
-- Highlighty (Cviky, Strava, Mindset …) až keď bude dosť obsahu. Darčeky za sledovanie (napr. plán zadarmo) až pri 30–50 príspevkoch.
+- Príbehy (stories) zatiaľ NEPRIDÁVAŤ – Marek ich chce až neskôr (rozhodnutie 5. 12. 2026). Highlighty (Cviky, Strava, Mindset …) až keď bude dosť obsahu. Darčeky za sledovanie (napr. plán zadarmo) až pri 30–50 príspevkoch.
 - Plán nemeniť: 5 príspevkov týždenne, mix zábavné/vzdelávacie. Január = témy k novoročným predsavzatiam, formát rovnaký.
