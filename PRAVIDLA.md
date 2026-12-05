@@ -19,6 +19,16 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týžde�
 - Žiadne cudzie memy/obrázky ani postavy chránené autorským právom – len vlastné grafiky a ilustrácie.
 - Neopakovať témy – pozri ZOZNAM_TEM.md.
 
+## Povinná kontrola faktov (pred odoslaním Marekovi) – omyl si nemôžeme dovoliť
+Úloha beží často bez Mareka a nevieme zaručiť najvyššiu úroveň rozmýšľania, preto je táto kontrola povinná pri KAŽDOM príspevku:
+1. Vypíš si každé faktické tvrdenie zo snímok aj popisku zvlášť a pri každom si polož otázku: „Platí to vždy a pre každého?“
+   Ak nie úplne, preformuluj opatrnejšie („väčšinou“, „pomáha“, „približne“) alebo tvrdenie vyhoď.
+2. Výživu, zdravie a techniku cvikov over cez webové vyhľadávanie (dôveryhodné zdroje). Ak sa zdroje nezhodujú, tému vynechaj.
+3. Žiadne sľuby výsledkov, čísla bez zdroja, zdravotné rady ani tvrdenia typu „spaľuje tuk“, „lieči“, „za X dní“.
+4. Výživové hodnoty receptov prepočítaj zo surovín (bežné hodnoty na 100 g) a zaokrúhli s „približne“.
+5. Na koniec si prečítaj celý príspevok ešte raz ako prísny tréner a hľadaj chybu. Pri akejkoľvek pochybnosti radšej jednoduchšia, istá téma.
+V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
+
 ## Grafika (od 5. 12. 2026 – dizajn podľa Marekovho webu)
 - Generátor: `nastroje/gen.py` (HTML → PNG cez Playwright + /usr/bin/google-chrome), 1080x1350 (4:5). Príspevky sú v slovníku POSTS,
   typy snímok: cover, recipe_cover, item, compare, compare_side, listok, ingredients, steps, values, versus, split, statement, cta.
