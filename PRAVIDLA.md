@@ -19,7 +19,14 @@ Cieľ: rast sledovateľov, neskôr klienti pre osobného trénera. Všetko ZADAR
 
 ## Postup každý týždeň
 1. Pripraviť 5 príspevkov, nahrať obrázky do priečinka RRRR-MM-tyzdenN/ v tomto repozitári (verejné URL raw.githubusercontent.com/Marek63111/ig-obsah/main/...).
-2. V Bufferi (organizácia „My organization“ 6b1158f3accf0650ff8b4bc5) ich vytvoriť ako KONCEPTY (saveToDraft) pre Instagram (kanál 6b11766d8541f09ecb302dc4, metadata instagram type post, shouldShareToFeed true) aj TikTok (kanál 6b117e418541f09ecb309fba, metadata tiktok title).
-3. Poslať Marekovi náhľady a popisky na schválenie. Bez jeho jasného súhlasu NIČ nezverejňovať.
-4. Po schválení koncepty naplánovať do frontu (addToQueue, schedulingType automatic). Bezplatný Buffer: max 10 naplánovaných na kanál.
-5. Doplniť témy do ZOZNAM_TEM.md.
+2. TikTok dostáva VIDEÁ, nie obrázky (obrázky tam takmer nikto nevidí). Z grafík každého príspevku sprav video: `python3 nastroje/video.py RRRR-MM-tyzdenN PREFIX tiktok/RRRR-MM-tyzdenN/PREFIX.mp4` a nahraj ich do repozitára. Instagram zostáva pri obrázkoch (Marekovo rozhodnutie, dec 2026).
+3. V Bufferi (organizácia „My organization“ 6b1158f3accf0650ff8b4bc5) ich vytvoriť ako KONCEPTY (saveToDraft) pre Instagram (kanál 6b11766d8541f09ecb302dc4, metadata instagram type post, shouldShareToFeed true, obrázky) aj TikTok (kanál 6b117e418541f09ecb309fba, metadata tiktok title, jeden asset typu video s url na .mp4 a thumbnailOffset 1000).
+4. Poslať Marekovi náhľady a popisky na schválenie. Bez jeho jasného súhlasu NIČ nezverejňovať.
+5. Po schválení koncepty naplánovať do frontu (addToQueue, schedulingType automatic). Bezplatný Buffer: max 10 naplánovaných na kanál.
+6. Doplniť témy do ZOZNAM_TEM.md.
+
+## Profil Instagram (nastavený 5. 12. 2026)
+- Meno: „Osobný tréner | Fitness tipy“, kategória Fitness tréner, profilovka profil/profilovka.jpg (limetkový kruh s jednoručkou).
+- Bio: „Za lepším ja 💪 / Cviky • strava • mindset / Tipy, ktoré fungujú. Ulož si a skús 👇“.
+- Highlighty (Cviky, Strava, Mindset …) až keď bude dosť obsahu. Darčeky za sledovanie (napr. plán zadarmo) až pri 30–50 príspevkoch.
+- Plán nemeniť: 5 príspevkov týždenne, mix zábavné/vzdelávacie. Január = témy k novoročným predsavzatiam, formát rovnaký.
