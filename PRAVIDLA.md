@@ -4,7 +4,8 @@ Cieľ: rast sledovateľov, neskôr klienti pre osobného trénera. Všetko ZADAR
 
 ## Obsah
 - Jazyk: slovenčina, bez gramatických chýb.
-- Zatiaľ ANONYMNE: žiadne meno, mesto, gym, ponuka konzultácie ani kontakt. Pätička grafiky len „Osobný tréner“.
+- Príspevky sú anonymné: žiadne meno, mesto, gym, ponuka konzultácie ani kontakt. Pätička grafiky len „Osobný tréner“.
+- Účet ako celok nie je tajný: Marekov súkromný účet @marek6311 odkazuje v bio na @marek63111 (dec 2026). Prepojenie s Marekom len cez profil, nie v jednotlivých príspevkoch.
 - Žiadne hashtagy s mestom (#zlatemoravce, #nitra ...).
 - 5 príspevkov týždenne, mix ~polovica zábavné (situácie z gymu, ankety) a polovica vzdelávacie (technika cvikov, mýty, recepty s bielkovinami).
 - Fakty musia byť správne; pri výživových hodnotách písať „približne“.
