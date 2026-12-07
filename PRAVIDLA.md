@@ -67,7 +67,8 @@ V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 - Profilovka: profil/profilovka.jpg – zlatý kruh s tmavou jednoručkou (farby webu, zmenená 5. 12. 2026). Pri zmene štýlu webu/príspevkov ju zladiť.
 - Bio (finálne od 7. 12. 2026, nemeniť): „Za lepším ja 💪 / Cviky • strava • fitness mýty / Overené tipy, jednoducho vysvetlené 👇“.
   „Overené“ platí len vďaka povinnej kontrole faktov – nikdy ju nevynechať. Keď bude web online, dať ho do odkazu v bio.
-- 7. 12. 2026: archivované „3 chyby pri drepe“ (starý limetkový dizajn) a „4 typy ľudí v gyme“ (čistý humor). Drep zverejnený
+- 7. 12. 2026: zmazané (web nemá archivovanie; obnoviteľné v aplikácii v „Nedávno odstránené“ do ~6. 1. 2027) „3 chyby pri drepe“
+  (starý limetkový dizajn) a „4 typy ľudí v gyme“ (čistý humor). Drep zverejnený
   znova v novom dizajne. „Pondelok vs. piatok“ a „Toto alebo toto?“ na IG nahradené príspevkami o bielkovinách a pre začiatočníkov.
 - Prístup: Instagram ide spravovať vo vstavanom prehliadači aplikácie Claude (Chrome „Claude test“ Instagram nenačíta).
 - Príbehy (stories) zatiaľ NEPRIDÁVAŤ – Marek ich chce až neskôr (rozhodnutie 5. 12. 2026). Highlighty (Cviky, Strava, Mindset …) až keď bude dosť obsahu. Darčeky za sledovanie (napr. plán zadarmo) až pri 30–50 príspevkoch.

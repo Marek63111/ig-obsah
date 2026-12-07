@@ -19,7 +19,7 @@ Týždeň 1 a 2 (okrem už zverejneného drepu) boli prerobené do nového dizaj
 Témy ostali rovnaké; mýtus o brušákoch bol opravený (spaľujú kalórie, ale nie tuk z brucha), anketa a humor už nevyzývajú na komentáre.
 
 ## 7. 12. 2026 – nový smer (4 vzdelávacie + 1 ľahší)
-Archivované na IG: 3 chyby pri drepe (starý dizajn), 4 typy ľudí v gyme. Nové (2026-12-v3/):
+Zmazané z IG: 3 chyby pri drepe (starý dizajn), 4 typy ľudí v gyme. Nové (2026-12-v3/):
 - 10-drep – „Robíš drep takto?“ (kolená dnu, päty hore, guľatý chrbát + zhrnutie v 3 bodoch), zverejnené 7. 12.
 - 11-bielkoviny – Koľko bielkovín potrebuješ (1,4 – 2 g/kg, príklad 70 kg, 20 – 40 g na jedlo, potraviny), IG 10. 12.
 - 12-ako-zacat – Začínaš v gyme? 5 rád (2 – 3 tréningy, technika, progresia, spánok a strava, trpezlivosť), IG 14. 12.
