@@ -75,7 +75,9 @@ Preto týždenná úloha príspevky po povinnej kontrole faktov rovno naplánuje
 - Rozšírenie Claude v Chrome má prístup len na vybrané weby (127.0.0.1, www.instagram.com, www.tiktok.com) – ďalší web pridáva Marek.
 - Instagram na webe nemá „Archivovať“ (len v mobilnej aplikácii) – na webe sa dá iba zmazať.
 - TikTok profil: meno „Marek“ (zmena mena možná od 10. 12. 2026), profilovka a bio rovnaké ako na IG (bio max 80 znakov:
-  „Za lepším ja💪 / Cviky • strava • fitness mýty / Overené tipy, jednoducho vysvetlené“). Starý drep (fotky, starý dizajn) na TikToku ostal.
+  „Za lepším ja💪 / Cviky • strava • fitness mýty / Overené tipy, jednoducho vysvetlené“). Starý drep (fotky, starý dizajn) je na TikToku skrytý („Len ja“, 7. 12.)
+  a nahrádza ho video tiktok/2026-12-v3/10-drep.mp4 (naplánované na str 9. 12. o 20:12, mimo bežných časov).
+  Zmazať ho môže Marek sám, Claude len na jeho výslovný pokyn „zmaž ho“.
 
 ## Profil Instagram
 - Meno: „Osobný tréner | Fitness tipy“, kategória Fitness tréner.

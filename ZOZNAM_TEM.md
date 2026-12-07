@@ -20,7 +20,7 @@ Témy ostali rovnaké; mýtus o brušákoch bol opravený (spaľujú kalórie, a
 
 ## 7. 12. 2026 – nový smer (4 vzdelávacie + 1 ľahší)
 Zmazané z IG: 3 chyby pri drepe (starý dizajn), 4 typy ľudí v gyme. Nové (2026-12-v3/):
-- 10-drep – „Robíš drep takto?“ (kolená dnu, päty hore, guľatý chrbát + zhrnutie v 3 bodoch), zverejnené 7. 12.
+- 10-drep – „Robíš drep takto?“ (kolená dnu, päty hore, guľatý chrbát + zhrnutie v 3 bodoch), zverejnené 7. 12. (TikTok: video 9. 12., starý fotopríspevok skrytý)
 - 11-bielkoviny – Koľko bielkovín potrebuješ (1,4 – 2 g/kg, príklad 70 kg, 20 – 40 g na jedlo, potraviny), IG 10. 12.
 - 12-ako-zacat – Začínaš v gyme? 5 rád (2 – 3 tréningy, technika, progresia, spánok a strava, trpezlivosť), IG 14. 12.
 - 03-tvarohova-miska – opravené hodnoty (~30 g bielkovín, ~460 kcal), IG 9. 12.
