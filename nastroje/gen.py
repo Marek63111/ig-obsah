@@ -465,7 +465,7 @@ def P_palacinky():
 
 def P_vianoce():
     I = K.ikona2
-    return dict(tag="Gym humor", slides=[
+    return dict(tag="Sviatky", slides=[
         cover('Vianoce:<br><span class="g">plán</span> vs. realita', 'Každý rok ten istý scenár 🎄',
               split("Plán", K.kalendar(), "Realita", K.realita(), 430), title_size=150, illus_h=430),
         statement("Plán", 'Tréning<br><span class="g">každý deň</span>',
@@ -478,7 +478,8 @@ def P_vianoce():
             (I("darcek"), "Užívaj si", "Pár dní sviatkov ti výsledky nezničí. Rozhoduje celý rok.")], title_size=104),
         cta('Pošli to<br><span class="g">kamošovi,</span> ktorý<br>už plánuje tréning<br>na Vianoce', [
             ("poslat", "Pošli mu to, nech vie, čo ho čaká 😅"),
-            ("sledovat", "Sleduj ma pre ďalší gym humor")], title_size=118),
+            ("ulozit", "Ulož si tipy na sviatky"),
+            ("sledovat", "Sleduj pre ďalšie tipy, ako to zvládnuť")], title_size=118),
     ])
 
 
