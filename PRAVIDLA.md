@@ -55,12 +55,27 @@ V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 - TikTok „Tvarohová miska“ zo 7. 12. má staré nesprávne hodnoty (35 g). Opravené video: tiktok/2026-12-v3/03-tvarohova-miska.mp4
   – zverejniť, až keď Marek staré video zmaže.
 
-## Postup každý týždeň
-1. Pripraviť 5 príspevkov (gen.py), nahrať obrázky aj TikTok videá do repozitára.
-2. V Bufferi (organizácia „My organization“ 6b1158f3accf0650ff8b4bc5) ich vytvoriť ako KONCEPTY (saveToDraft) pre Instagram (kanál 6b11766d8541f09ecb302dc4, metadata instagram type post, shouldShareToFeed true, obrázky s altText) aj TikTok (kanál 6b117e418541f09ecb309fba, metadata tiktok title, jeden asset typu video s url na .mp4 a thumbnailOffset 1000).
-3. Poslať Marekovi náhľady a popisky na schválenie. Bez jeho jasného súhlasu NIČ nezverejňovať.
-4. Po schválení koncepty naplánovať do frontu (addToQueue, schedulingType automatic). Bezplatný Buffer: max 10 naplánovaných na kanál.
-5. Doplniť témy do ZOZNAM_TEM.md.
+## Postup každý týždeň (od 7. 12. 2026 – samostatný chod, Marek kontroluje dodatočne)
+Marek dal na účet voľnú ruku („celý IG je na tebe“) a chce ho nechať bežať aj 10+ dní bez otvárania.
+Preto týždenná úloha príspevky po povinnej kontrole faktov rovno naplánuje a Marekovi pošle náhľady na dodatočnú kontrolu.
+1. Najprv v Bufferi skontrolovať KONCEPTY (status draft) z minulých týždňov, ktoré sa nezmestili – naplánovať ich ako prvé (addToQueue).
+2. Pripraviť 5 nových príspevkov (gen.py), prejsť povinnú kontrolu faktov, pozrieť každé vykreslenie, nahrať obrázky aj TikTok videá do repozitára
+   a overiť verejné URL.
+3. V Bufferi (organizácia „My organization“ 6b1158f3accf0650ff8b4bc5) ich naplánovať do frontu (addToQueue, schedulingType automatic)
+   pre Instagram (kanál 6b11766d8541f09ecb302dc4, metadata instagram type post, shouldShareToFeed true, obrázky s altText) aj TikTok
+   (kanál 6b117e418541f09ecb309fba, metadata tiktok title, jeden asset typu video s url na .mp4 a thumbnailOffset 1000).
+   Bezplatný Buffer: max 10 naplánovaných na kanál – čo sa nezmestí, uložiť ako koncept (saveToDraft) a naplánovať pri ďalšom behu.
+4. Poslať Marekovi náhľady, popisky, termíny a pri každom príspevku jednou vetou, čo bolo overené. Ak napíše zmenu, upraviť ešte pred zverejnením.
+5. Doplniť témy do ZOZNAM_TEM.md a pushnúť.
+
+## Prístupy (7. 12. 2026)
+- Buffer (mcerveny.projects@gmail.com) – plánovanie IG aj TikTok, funguje aj pri vypnutom notebooku.
+- Instagram marek63111 je prihlásený vo vstavanom prehliadači aplikácie Claude aj v Chrome (profil „Claude bez účtu“).
+  TikTok marek631111 je prihlásený v Chrome (profil „Claude bez účtu“). Oba fungujú len pri zapnutom notebooku.
+- Rozšírenie Claude v Chrome má prístup len na vybrané weby (127.0.0.1, www.instagram.com, www.tiktok.com) – ďalší web pridáva Marek.
+- Instagram na webe nemá „Archivovať“ (len v mobilnej aplikácii) – na webe sa dá iba zmazať.
+- TikTok profil: meno „Marek“ (zmena mena možná od 10. 12. 2026), profilovka a bio rovnaké ako na IG (bio max 80 znakov:
+  „Za lepším ja💪 / Cviky • strava • fitness mýty / Overené tipy, jednoducho vysvetlené“). Starý drep (fotky, starý dizajn) na TikToku ostal.
 
 ## Profil Instagram
 - Meno: „Osobný tréner | Fitness tipy“, kategória Fitness tréner.
