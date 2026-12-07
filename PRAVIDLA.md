@@ -12,7 +12,13 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týžde�
 - Účet ako celok nie je tajný: Marekov súkromný účet @marek6311 odkazuje v bio na @marek63111 (dec 2026). Prepojenie s Marekom len cez profil, nie v jednotlivých príspevkoch.
 - Účet je LEN o fitness (tvorbu webov sem nemiešať – tú Marek propaguje cez svoj web a iné kanály).
 - Žiadne hashtagy s mestom (#zlatemoravce, #nitra ...). **Najviac 5 hashtagov** (limit Instagramu od 12/2025).
-- 5 príspevkov týždenne, mix ~polovica zábavné (situácie z gymu, ankety) a polovica vzdelávacie (technika cvikov, mýty, recepty s bielkovinami).
+- **5 príspevkov týždenne (po – pi): 4 vzdelávacie + 1 ľahší.** Platí od 7. 12. 2026 (Marekovo rozhodnutie, plán nemeniť podľa pocitu,
+  upravovať len podľa štatistík, najskôr po 4 – 6 týždňoch).
+  - Vzdelávacie: technika cvikov (séria „Robíš X takto?“ / chyby a opravy), mýty vs. fakty, strava a recepty s bielkovinami,
+    rady pre začiatočníkov. Orientačný mix týždňa: 2× technika/tréning, 1× mýtus, 1× strava/recept + 1 ľahší.
+  - Ľahší príspevok musí mať aj konkrétnu, užitočnú radu (napr. „Vianoce: plán vs. realita“ + tipy na sviatky).
+  - **Žiadne čisté vtipy o ľuďoch v gyme** (typy ľudí, memy bez rady) – na trénerskom profile pôsobia ako humorná stránka
+    a neoslovujú budúcich klientov (začiatočníkov). Cieľová skupina: ľudia, ktorí chcú začať alebo sa zlepšiť.
 - Formát: kolotoč 4–6 snímok – obálka s otázkou/háčikom → obsah (jedna myšlienka na snímku) → záverečná výzva.
 - **Výzvy:** hlavne „Ulož si“, „Pošli kamošovi, ktorý…“ a „Sleduj“. Výzvu „napíš do komentára“ používať len výnimočne
   (približne každý 10. príspevok), kým účet nemá viac sledovateľov – prázdne komentáre pôsobia zle (Marekova požiadavka).
@@ -26,6 +32,8 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týžde�
 2. Výživu, zdravie a techniku cvikov over cez webové vyhľadávanie (dôveryhodné zdroje). Ak sa zdroje nezhodujú, tému vynechaj.
 3. Žiadne sľuby výsledkov, čísla bez zdroja, zdravotné rady ani tvrdenia typu „spaľuje tuk“, „lieči“, „za X dní“.
 4. Výživové hodnoty receptov prepočítaj zo surovín (bežné hodnoty na 100 g) a zaokrúhli s „približne“.
+   Ber hodnoty slovenských/českých výrobkov (napr. polotučný tvaroh ≈ 10 g bielkovín a ≈ 90 kcal na 100 g, skyr ≈ 11 g,
+   vajce ≈ 6,5 g/ks, kuracie prsia surové ≈ 23 g/100 g, šošovica uvarená ≈ 9 g/100 g). Chyba z 12/2026: miska mala 35 g namiesto ~30 g.
 5. Na koniec si prečítaj celý príspevok ešte raz ako prísny tréner a hľadaj chybu. Pri akejkoľvek pochybnosti radšej jednoduchšia, istá téma.
 V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 
@@ -43,6 +51,9 @@ V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
   k nim ostatné snímky, potom `python3 nastroje/video.py PRIECINOK PREFIX tiktok/RRRR-MM-…/PREFIX.mp4 HUDBA`.
 - Hudba je vlastná (`nastroje/hudba.py` → nastroje/hudba/energia|chill|drive.m4a). Humor: drive/energia, technika: energia, mýty a recepty: chill.
 - Instagram zostáva pri obrázkoch (Marekovo rozhodnutie, dec 2026).
+- Od dávky 18. 12. dostáva TikTok tie isté príspevky ako Instagram (rovnaký pomer 4 + 1). Už naplánované humorné videá na TikToku ostali.
+- TikTok „Tvarohová miska“ zo 7. 12. má staré nesprávne hodnoty (35 g). Opravené video: tiktok/2026-12-v3/03-tvarohova-miska.mp4
+  – zverejniť, až keď Marek staré video zmaže.
 
 ## Postup každý týždeň
 1. Pripraviť 5 príspevkov (gen.py), nahrať obrázky aj TikTok videá do repozitára.
@@ -54,6 +65,10 @@ V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 ## Profil Instagram
 - Meno: „Osobný tréner | Fitness tipy“, kategória Fitness tréner.
 - Profilovka: profil/profilovka.jpg – zlatý kruh s tmavou jednoručkou (farby webu, zmenená 5. 12. 2026). Pri zmene štýlu webu/príspevkov ju zladiť.
-- Bio: „Za lepším ja 💪 / Cviky • strava • mindset / Tipy, ktoré fungujú. Ulož si a skús 👇“. Keď bude web online, dať ho do odkazu v bio.
+- Bio (finálne od 7. 12. 2026, nemeniť): „Za lepším ja 💪 / Cviky • strava • fitness mýty / Overené tipy, jednoducho vysvetlené 👇“.
+  „Overené“ platí len vďaka povinnej kontrole faktov – nikdy ju nevynechať. Keď bude web online, dať ho do odkazu v bio.
+- 7. 12. 2026: archivované „3 chyby pri drepe“ (starý limetkový dizajn) a „4 typy ľudí v gyme“ (čistý humor). Drep zverejnený
+  znova v novom dizajne. „Pondelok vs. piatok“ a „Toto alebo toto?“ na IG nahradené príspevkami o bielkovinách a pre začiatočníkov.
+- Prístup: Instagram ide spravovať vo vstavanom prehliadači aplikácie Claude (Chrome „Claude test“ Instagram nenačíta).
 - Príbehy (stories) zatiaľ NEPRIDÁVAŤ – Marek ich chce až neskôr (rozhodnutie 5. 12. 2026). Highlighty (Cviky, Strava, Mindset …) až keď bude dosť obsahu. Darčeky za sledovanie (napr. plán zadarmo) až pri 30–50 príspevkoch.
-- Plán nemeniť: 5 príspevkov týždenne, mix zábavné/vzdelávacie. Január = témy k novoročným predsavzatiam, formát rovnaký.
+- Plán nemeniť: 5 príspevkov týždenne, 4 vzdelávacie + 1 ľahší s radou. Január = témy k novoročným predsavzatiam, formát rovnaký.
