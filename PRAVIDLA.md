@@ -13,6 +13,8 @@ nezávislých dôveryhodných zdrojov** – nikdy nie z jedného zdroja ani z pa
 - Každé číslo prepočítať (recepty zo surovín, príklady, gramy na jedlo vs. denná dávka) a skontrolovať, že čísla na snímkach,
   v popiskoch aj v alt textoch sú navzájom v súlade.
 - Žiadne skratky ani „stačí to približne“: radšej o hodinu dlhšia kontrola ako jedna chyba.
+- Kontrola obrázkov: pri každej ilustrácii over, že všetky pomocné prvky (zlaté čiary, šípky, značky) sú viditeľné a dávajú
+  zmysel – nie schované pod postavou (chyba z 8. 12.: čiara pri planku bola pod telom, videť boli len kúsky pri hlave a nohách).
 
 Cieľ: rast sledovateľov, neskôr klienti pre osobného trénera. Všetko ZADARMO (nič plateného).
 Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týždeň však posiela náhľady na schválenie (postup nižšie).
