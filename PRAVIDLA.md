@@ -75,7 +75,7 @@ Preto týždenná úloha príspevky po povinnej kontrole faktov rovno naplánuje
 - Rozšírenie Claude v Chrome má prístup len na vybrané weby (127.0.0.1, www.instagram.com, www.tiktok.com) – ďalší web pridáva Marek.
 - Instagram na webe nemá „Archivovať“ (len v mobilnej aplikácii) – na webe sa dá iba zmazať.
 - TikTok profil: meno „Marek“ (zmena mena možná od 10. 12. 2026), profilovka a bio rovnaké ako na IG (bio max 80 znakov:
-  „Za lepším ja💪 / Cviky • strava • fitness mýty / Overené tipy, jednoducho vysvetlené“). Starý drep (fotky, starý dizajn) je na TikToku skrytý („Len ja“, 7. 12.)
+  „Za lepším ja💪 / Cviky • strava • fitness mýty“, od 8. 12. 2026). Starý drep (fotky, starý dizajn) je na TikToku skrytý („Len ja“, 7. 12.)
   a nahrádza ho video tiktok/2026-12-v3/10-drep.mp4 (naplánované na str 9. 12. o 20:12, mimo bežných časov).
   Zmazať ho môže Marek sám, Claude len na jeho výslovný pokyn „zmaž ho“.
 
@@ -85,8 +85,8 @@ Preto týždenná úloha príspevky po povinnej kontrole faktov rovno naplánuje
   (web: img/logo.svg; zdroj profil/logo-b3.svg, veľká verzia profil/logo-b3-1080.png). Pri zmene loga webu alebo štýlu príspevkov ju zladiť (IG aj TikTok).
   Pôvodná profilovka (zlatý kruh s tmavou jednoručkou, 5.–8. 12. 2026) je odložená pre prípad núdze: profil/profilovka-povodna-zlaty-kruh.jpg
   a veľká verzia profil/logo-zlata.png. Pôvodná ikonka webu (zlaté M na tmavom štvorci) zostala vo verzii webu „10. trener-web-tmava“.
-- Bio (finálne od 7. 12. 2026, nemeniť): „Za lepším ja 💪 / Cviky • strava • fitness mýty / Overené tipy, jednoducho vysvetlené 👇“.
-  „Overené“ platí len vďaka povinnej kontrole faktov – nikdy ju nevynechať. Keď bude web online, dať ho do odkazu v bio.
+- Bio (od 8. 12. 2026, nemeniť): „Za lepším ja 💪 / Cviky • strava • fitness mýty“. Riadok „Overené tipy, jednoducho vysvetlené 👇“
+  dal Marek odstrániť (8. 12. 2026), nevracať ho. Kontrolu faktov v príspevkoch nikdy nevynechať. Keď bude web online, dať ho do odkazu v bio.
 - 7. 12. 2026: zmazané (web nemá archivovanie; obnoviteľné v aplikácii v „Nedávno odstránené“ do ~6. 1. 2027) „3 chyby pri drepe“
   (starý limetkový dizajn) a „4 typy ľudí v gyme“ (čistý humor). Drep zverejnený
   znova v novom dizajne. „Pondelok vs. piatok“ a „Toto alebo toto?“ na IG nahradené príspevkami o bielkovinách a pre začiatočníkov.
