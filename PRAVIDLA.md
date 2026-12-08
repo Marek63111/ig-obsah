@@ -16,7 +16,7 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týžde�
 ## Obsah
 - Jazyk: slovenčina, bez gramatických chýb.
 - **Fakty musia byť 100 % správne a opatrne formulované.** Nič nezveličovať ani nezjednodušovať tak, že to prestane platiť
-  (príklad: brušáky SPAĽUJÚ kalórie ako každý pohyb, len nespaľujú tuk „z brucha“). Nesľubovať výsledky („o 2 týždne…“).
+  (príklad: brušáky SPAĽUJÚ kalórie ako každý pohyb, ale tuk neubúda len z brucha – ubúda z celého tela). Nesľubovať výsledky („o 2 týždne…“).
   Pri výživových hodnotách písať „približne“ a „hodnoty sú orientačné“. Pri receptoch hodnoty prepočítať zo surovín.
 - Príspevky sú anonymné: žiadne meno, mesto, gym, ponuka konzultácie ani kontakt. Pätička: vľavo „Osobný tréner“, vpravo @marek63111.
 - Účet ako celok nie je tajný: Marekov súkromný účet @marek6311 odkazuje v bio na @marek63111 (dec 2026). Prepojenie s Marekom len cez profil, nie v jednotlivých príspevkoch.
@@ -43,11 +43,24 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týžde�
    zdroje na každé tvrdenie, hľadať aj protichodné). Ak sa zdroje nezhodujú, napíš len to, čo platí naisto, alebo tému vynechaj.
 3. Žiadne sľuby výsledkov, čísla bez zdroja, zdravotné rady ani tvrdenia typu „spaľuje tuk“, „lieči“, „za X dní“.
 4. Výživové hodnoty receptov prepočítaj zo surovín (bežné hodnoty na 100 g) a zaokrúhli s „približne“.
-   Ber hodnoty slovenských/českých výrobkov (napr. polotučný tvaroh ≈ 10 g bielkovín a ≈ 90 kcal na 100 g, skyr ≈ 11 g,
-   vajce ≈ 6,5 g/ks, kuracie prsia surové ≈ 23 g/100 g, šošovica uvarená ≈ 9 g/100 g). Chyba z 12/2026: miska mala 35 g namiesto ~30 g.
+   Ber hodnoty slovenských/českých výrobkov (overené 8. 12. 2026 z etikiet viacerých výrobkov a USDA, na 100 g): polotučný tvaroh
+   85 – 95 kcal a 9,8 – 10,2 g bielkovín (počítaj ≈ 90 kcal, 10 g), skyr 58 – 64 kcal a 10 – 12 g, tekuté vaječné bielky 45 – 52 kcal
+   a 10,2 – 10,9 g, ovsené vločky 350 – 380 kcal a 12 – 14 g, vlašské orechy 654 kcal a 15,2 g, mrazené lesné ovocie 35 – 50 kcal a ≈ 1 g,
+   kuracie prsia surové 22,5 g, šošovica uvarená 9 g, chipsy ≈ 536 kcal (28 g ≈ 150 kcal); vajce (≈ 50 g) ≈ 72 kcal a 6,3 g,
+   stredný banán (118 g bez šupky) ≈ 105 kcal a 1,3 g. Chyba z 12/2026: miska mala 35 g namiesto ~30 g.
    Bielkoviny pri cvičení (overené 8. 12. 2026): na naberanie svalov aj pri chudnutí ≈ 1,6 – 2,2 g/kg denne (Morton 2018, Schoenfeld a Aragon 2018),
    rozdelené do 3 – 5 jedál (ISSN: každé 3 – 4 h), rovnaké pre mužov aj ženy (rozdiely podľa pohlavia minimálne); 0,8 g/kg = bežné odporúčanie pre dospelých.
    Brušáky: netvrdiť, že posilňovanie brucha „zvýrazní tuk“ – nie je to podložené. Platí: svaly na bruchu uvidíš, až keď ubudne tuk.
+   Lokálne spaľovanie tuku: metaanalýza 2022 (13 štúdií) bez efektu, ale menšie štúdie (2021, 2023) našli malý lokálny efekt → nepísať
+   absolútne „tuk sa neberie z miesta, ktoré cvičíš“, ale „nie LEN z miesta, ktoré cvičíš – ubúda z celého tela“. Kde ubudne najskôr,
+   ovplyvňujú hlavne gény, pohlavie a vek (nie „len genetika“).
+   Načasovanie jedla: pri rovnakých kalóriách rovnaké chudnutie pri veľkých raňajkách aj večeri (Ruddick-Collins 2022), neskoré jedenie
+   však zvyšuje hlad (Vujović 2022) → „rozhoduje hlavne denný príjem a výdaj, čas je druhoradý“ je správne; netvrdiť, že čas nehrá rolu.
+   Hlad a prejedanie: dôkazy sú zmiešané (hlad len mierne predpovedá, koľko zješ) → písať „ľahšie sa prejedáš“, nie „prejedáš sa viac“.
+   Tréning: ACSM (2009, 2026) – každú veľkú svalovú skupinu aspoň 2× týždenne; začiatočník 2 – 3 tréningy celého tela, medzi nimi deň
+   voľna. Spánok: dospelí 7 a viac hodín (AASM/SRS 2015). Viditeľné zmeny z tréningu: zvyčajne týždne až mesiace (6 – 12 týždňov).
+   Sviatky: priemerne +0,4 až 0,9 kg (Yanovski 2000, prehľad 2017) – „pár dní výsledky nezničí“ platí.
+   Slová „ideálne“, „najlepšie“, „vždy“ len s dôkazom (napr. nie „ideálne po tréningu“ pri bežnom jedle – rozhoduje hlavne denný príjem).
 5. Na koniec si prečítaj celý príspevok ešte raz ako prísny tréner a hľadaj chybu. Pri akejkoľvek pochybnosti radšej jednoduchšia, istá téma.
 V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 

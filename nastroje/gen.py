@@ -307,9 +307,9 @@ def P_brusaky():
     return dict(tag="Mýtus alebo fakt?", slides=[
         cover('Spaľujú brušáky<br><span class="g">tuk na bruchu?</span>',
               'Častý omyl – a čo na ploché brucho naozaj pomáha.', K.brusak2(), title_size=136, illus_h=470),
-        statement("Odpoveď", 'Kalórie áno.<br><span class="g">Tuk z brucha</span> nie.',
-                  'Ako každý pohyb, aj brušáky spália nejaké kalórie. Tuk sa však neberie z miesta, ktoré cvičíš – pri kalorickom deficite ubúda <b>z celého tela</b>. Kde zmizne najskôr, rozhoduje hlavne genetika.',
-                  K.telo_tuk2(), illus_h=500, title_size=112),
+        statement("Odpoveď", 'Kalórie áno.<br><span class="g">Tuk len z brucha</span> nie.',
+                  'Ako každý pohyb, aj brušáky spália nejaké kalórie. Tuk sa však neberie len z miesta, ktoré cvičíš – pri kalorickom deficite ubúda <b>z celého tela</b>. Kde ubudne najskôr, rozhodujú hlavne gény, pohlavie&nbsp;a&nbsp;vek.',
+                  K.telo_tuk2(), illus_h=500, title_size=100),
         listok("Čo naozaj funguje", 'Ploché brucho<br>robia <span class="g">tieto 4 veci</span>', [
             ("tanier", "Mierny kalorický deficit", "Zjedz o niečo menej, ako spáliš. Bez hladovky."),
             ("vajce", "Bielkoviny v každom jedle", "Pomáhajú udržať svaly a dlhšie zasýtia."),
@@ -428,7 +428,7 @@ def P_vecera():
         listok("Kde je skutočný problém", 'Večer ťa<br><span class="g">zradí skôr toto</span>', [
             (I("tv"), "Ujedanie pri telke", "Jedlo z nudy, nie z hladu."),
             (I("cips"), "Sladkosti a chipsy", "Pár hrstí a máš kalórie ako za celú večeru."),
-            (I("hodiny"), "Hladovka cez deň", "Večer ťa potom hlad prevalcuje.")], title_size=112),
+            (I("hodiny"), "Hladovka cez deň", "Večer ťa potom hlad ľahko prevalcuje.")], title_size=112),
         statement("Čo s tým", 'Večer pokojne<br><span class="g">jedz</span>',
                   'Daj si normálnu porciu s bielkovinami a zeleninou. Ak ti neskoré jedlo zhoršuje spánok, posuň večeru skôr.',
                   "", title_size=150,
@@ -473,9 +473,9 @@ def P_vianoce():
         statement("Realita", 'Koláče<br><span class="g">na raňajky</span>',
                   'A jediné kardio je cesta ku chladničke. Opakovane.', K.realita(), illus_h=430, title_size=150),
         listok("Bez výčitiek", 'Ako prežiť sviatky<br><span class="g">v pohode</span>', [
-            (I("tanier"), "Nehladuj pred večerou", "Hladný sa prejedáš viac."),
+            (I("tanier"), "Nehladuj pred večerou", "Keď prídeš hladný, ľahšie sa prejedáš."),
             (I("prechadzka"), "Choď na prechádzku", "Aj krátka vianočná prechádzka sa počíta."),
-            (I("darcek"), "Užívaj si", "Pár dní sviatkov ti výsledky nezničí. Rozhoduje celý rok.")], title_size=104),
+            (I("darcek"), "Užívaj si", "Pár dní sviatkov ti výsledky nezničí. Rozhoduje celý&nbsp;rok.")], title_size=104),
         cta('Pošli to<br><span class="g">kamošovi,</span> ktorý<br>už plánuje tréning<br>na Vianoce', [
             ("poslat", "Pošli mu to, nech vie, čo ho čaká 😅"),
             ("ulozit", "Ulož si tipy na sviatky"),
@@ -516,7 +516,7 @@ def P_bielkoviny():
         cover('Koľko bielkovín<br><span class="g">potrebuješ?</span>', 'Jednoduchý výpočet pre každého, kto cvičí.',
               K.tanier_bielkoviny(), title_size=140, illus_h=500),
         statement("Ak cvičíš a chceš svaly", 'Približne<br><span class="g">1,6 – 2,2 g na kg</span>',
-                  'telesnej hmotnosti denne – pri naberaní svalov aj pri chudnutí. Platí pre mužov aj ženy. Bežné odporúčanie pre dospelých je 0,8 g na kg.',
+                  'telesnej hmotnosti denne – pri naberaní svalov aj pri chudnutí. Platí pre mužov aj ženy. Bežné odporúčanie pre dospelých je 0,8 g na kg – toľko stačí, aby telu bielkoviny nechýbali.',
                   "", title_size=150,
                   extra=f'<div class="illus" style="height:280px;margin-bottom:26px">{K.skala_bielkoviny()}</div>'
                         '<div class="fix" style="margin-bottom:22px"><b>Pozor:</b> ak máš ochorenie obličiek alebo iný zdravotný problém, '
