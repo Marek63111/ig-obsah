@@ -430,9 +430,9 @@ def P_vecera():
             (I("cips"), "Sladkosti a chipsy", "Pár hrstí a máš kalórie ako za celú večeru."),
             (I("hodiny"), "Hladovka cez deň", "Večer ťa potom hlad ľahko prevalcuje.")], title_size=112),
         statement("Čo s tým", 'Večer pokojne<br><span class="g">jedz</span>',
-                  'Daj si normálnu porciu s bielkovinami a zeleninou. Ak ti neskoré jedlo zhoršuje spánok, posuň večeru skôr.',
+                  'Daj si normálnu porciu s bielkovinami a zeleninou. Ak ti neskoré jedlo zhoršuje spánok, posuň večeru&nbsp;skôr.',
                   "", title_size=150,
-                  extra=f'<div class="illus" style="height:250px">{K.ikony_rad(["tanier", "spanok", "prechadzka"], 90)}</div><div style="height:60px"></div>'),
+                  extra=f'<div class="illus" style="height:250px">{K.ikony_rad(["tanier", "spanok", "hodiny"], 90)}</div><div style="height:60px"></div>'),
         cta('Pošli to<br><span class="g">tomu, kto</span><br>večer hladuje', [
             ("poslat", "Pošli mu to, nech sa nemusí trápiť"),
             ("ulozit", "Ulož si to na neskôr"),

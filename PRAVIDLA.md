@@ -15,6 +15,14 @@ nezávislých dôveryhodných zdrojov** – nikdy nie z jedného zdroja ani z pa
 - Žiadne skratky ani „stačí to približne“: radšej o hodinu dlhšia kontrola ako jedna chyba.
 - Kontrola obrázkov: pri každej ilustrácii over, že všetky pomocné prvky (zlaté čiary, šípky, značky) sú viditeľné a dávajú
   zmysel – nie schované pod postavou (chyba z 8. 12.: čiara pri planku bola pod telom, videť boli len kúsky pri hlave a nohách).
+- **Celý príspevok musí dávať zmysel – a byť dobrý NA PRVÝKRÁT** (Marek, 8. 12.: „mali byť hneď na prvýkrát dobré“).
+  Ešte PRED prvým nahraním do Buffera prejdi každý príspevok snímku po snímke pri plnej veľkosti a pri každej snímke odpovedz:
+  1. Ilustrácia a ikony zobrazujú presne to, čo hovorí text tej snímky? (chyba 8. 12.: pri „Večer pokojne jedz“ bola ikona
+     chôdze, hoci text o pohybe nehovorí – nahradená hodinami = „posuň večeru skôr“.)
+  2. Pomocné čiary/šípky sú viditeľné a ukazujú to, čo majú?
+  3. Žiadne osamotené slovo na poslednom riadku (sirota) – použiť &nbsp; (chyba 8. 12.: „skôr.“, „rok.“, „vek.“).
+  4. Názov, text a ilustrácia spolu tvoria jednu myšlienku; snímky idú logicky po sebe.
+  Až keď všetko sedí, nahrávať. Kontrola po zverejnení je len poistka, nie náhrada.
 
 Cieľ: rast sledovateľov, neskôr klienti pre osobného trénera. Všetko ZADARMO (nič plateného).
 Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týždeň však posiela náhľady na schválenie (postup nižšie).
