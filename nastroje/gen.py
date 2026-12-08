@@ -316,7 +316,7 @@ def P_brusaky():
             ("cinka", "Silový tréning celého tela", "Pomôže ti udržať svaly, kým chudneš."),
             ("kroky", "Viac krokov počas dňa", "Každá prechádzka sa počíta.")], title_size=108),
         statement("Takže brušáky vyhodiť?", 'Nie, majú<br><span class="g">zmysel</span>',
-                  'Posilňujú stred tela, ktorý ti pomáha pri držaní tela aj pri ťažších cvikoch. Len od nich nečakaj ploché brucho. Svaly na bruchu uvidíš, až keď ubudne tuk – a to robí najmä strava a celkový pohyb.',
+                  'Posilňujú stred tela, ktorý ti pomáha pri držaní tela aj pri ťažších cvikoch. Len od nich nečakaj ploché brucho. Svaly na bruchu uvidíš, až keď ubudne tuk&nbsp;– a to robí najmä strava a celkový pohyb.',
                   K.plank_bok(), illus_h=280, title_size=134,
                   extra='<div class="fix" style="margin-bottom:22px"><b>Tip:</b> brucho posilňuj 2 – 3× týždenne (napr. plank, brušáky). Tuk znižuj deficitom a pohybom.</div>'),
         cta('Pošli to<br><span class="g">kamošovi,</span> ktorý<br>chce ploché brucho', [

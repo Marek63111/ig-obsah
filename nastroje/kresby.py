@@ -388,11 +388,13 @@ def plank_bok(color=INK, guide=True):
     elbow, hand = (566, fy - 8), (668, fy - 8)
     head = (622, sh[1] - 20)
     o = ln(40, fy + 4, 760, fy + 4, INK3, 4)
-    if guide:
-        dx, dy = sh[0] - ankle[0], sh[1] - ankle[1]
-        o += ln(ankle[0] - dx * .1, ankle[1] - dy * .1, sh[0] + dx * .3, sh[1] + dy * .3, GOLD, 6, "4 16")
     o += ln(*ankle, *toe, color, 20) + ln(*hip, *ankle, color, 34) + ln(*sh, *hip, color, 50)
     o += pl([sh, elbow, hand], color, 26) + ci(*head, 36, color)
+    if guide:  # zlatá prerušovaná čiara NAD telom (rovnobežne): telo drž rovno ako dosku
+        dx, dy = sh[0] - ankle[0], sh[1] - ankle[1]
+        n = (dx * dx + dy * dy) ** .5
+        ox, oy = dy / n * 52, -dx / n * 52
+        o += ln(ankle[0] + ox, ankle[1] + oy, sh[0] + ox, sh[1] + oy, GOLD, 6, "4 16")
     return svg("30 140 760 210", o)
 
 
