@@ -316,7 +316,7 @@ def P_brusaky():
             ("cinka", "Silový tréning celého tela", "Pomôže ti udržať svaly, kým chudneš."),
             ("kroky", "Viac krokov počas dňa", "Každá prechádzka sa počíta.")], title_size=108),
         statement("Takže brušáky vyhodiť?", 'Nie, majú<br><span class="g">zmysel</span>',
-                  'Posilňujú stred tela, ktorý ti pomáha pri držaní tela aj pri ťažších cvikoch. Len od nich nečakaj ploché brucho – to robí najmä strava a celkový pohyb.',
+                  'Posilňujú stred tela, ktorý ti pomáha pri držaní tela aj pri ťažších cvikoch. Len od nich nečakaj ploché brucho. Svaly na bruchu uvidíš, až keď ubudne tuk – a to robí najmä strava a celkový pohyb.',
                   K.plank_bok(), illus_h=280, title_size=134,
                   extra='<div class="fix" style="margin-bottom:22px"><b>Tip:</b> brucho posilňuj 2 – 3× týždenne (napr. plank, brušáky). Tuk znižuj deficitom a pohybom.</div>'),
         cta('Pošli to<br><span class="g">kamošovi,</span> ktorý<br>chce ploché brucho', [
@@ -515,18 +515,18 @@ def P_bielkoviny():
     return dict(tag="Strava", slides=[
         cover('Koľko bielkovín<br><span class="g">potrebuješ?</span>', 'Jednoduchý výpočet pre každého, kto cvičí.',
               K.tanier_bielkoviny(), title_size=140, illus_h=500),
-        statement("Ak pravidelne cvičíš", 'Približne<br><span class="g">1,4 – 2 g na kg</span>',
-                  'telesnej hmotnosti denne. To stačí väčšine ľudí, ktorí cvičia. Bežné odporúčanie pre dospelých je 0,8 g na kg.',
+        statement("Ak cvičíš a chceš svaly", 'Približne<br><span class="g">1,6 – 2,2 g na kg</span>',
+                  'telesnej hmotnosti denne – pri naberaní svalov aj pri chudnutí. Platí pre mužov aj ženy. Bežné odporúčanie pre dospelých je 0,8 g na kg.',
                   "", title_size=150,
                   extra=f'<div class="illus" style="height:280px;margin-bottom:26px">{K.skala_bielkoviny()}</div>'
                         '<div class="fix" style="margin-bottom:22px"><b>Pozor:</b> ak máš ochorenie obličiek alebo iný zdravotný problém, '
-                        'množstvo bielkovín prebraj s lekárom.</div>'),
-        values("Príklad", 'Vážiš <span class="g">70 kg?</span>', [("100 g", "pri 1,4 g na kg"), ("140 g", "pri 2 g na kg")],
-               note="70 kg × 1,4 až 2 g = približne 100 až 140 g bielkovín denne.",
+                        'množstvo bielkovín prebraj s&nbsp;lekárom.</div>'),
+        values("Príklad", 'Vážiš <span class="g">70 kg?</span>', [("112 g", "pri 1,6 g na kg"), ("154 g", "pri 2,2 g na kg")],
+               note="70 kg × 1,6 až 2,2 g = približne 112 až 154 g bielkovín denne.",
                tip="<b>Tip:</b> ak máš výraznú nadváhu, rátaj radšej so svojou cieľovou váhou.",
                illus=K.ikony_rad(["maso", "vajcia", "tvaroh", "fazula"], 60)),
-        statement("Ako na to", 'Rozdeľ ich<br><span class="g">do 3 – 4 jedál</span>',
-                  'V každom jedle približne 20 – 40 g. Na dennú dávku sa tak dostaneš oveľa ľahšie.',
+        statement("Ako na to", 'Rozdeľ ich<br><span class="g">do 3 – 5 jedál</span>',
+                  'Rovnomerne počas dňa. Napríklad pri 70&nbsp;kg a&nbsp;4&nbsp;jedlách je to približne 30&nbsp;–&nbsp;40&nbsp;g v&nbsp;každom jedle.',
                   K.ikony_rad(["slnko", "tanier", "mesiac"], 70), illus_h=300, title_size=134),
         listok("Kde ich nájdeš", 'Bielkoviny<br><span class="g">v bežnom jedle</span>', [
             (I("maso"), "Kuracie prsia, 100 g", "približne 23 g (surové mäso)"),
