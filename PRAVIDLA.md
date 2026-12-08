@@ -79,8 +79,12 @@ V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 - Hudba je vlastná (`nastroje/hudba.py` → nastroje/hudba/energia|chill|drive.m4a). Humor: drive/energia, technika: energia, mýty a recepty: chill.
 - Instagram zostáva pri obrázkoch (Marekovo rozhodnutie, dec 2026).
 - Od dávky 18. 12. dostáva TikTok tie isté príspevky ako Instagram (rovnaký pomer 4 + 1). Už naplánované humorné videá na TikToku ostali.
-- TikTok „Tvarohová miska“ zo 7. 12. má staré nesprávne hodnoty (35 g). Opravené video: tiktok/2026-12-v3/03-tvarohova-miska.mp4
-  – zverejniť, až keď Marek staré video zmaže.
+- Stará TikTok „Tvarohová miska“ zo 7. 12. (nesprávnych 35 g) už na TikToku nie je (8. 12. ju TikTok Studio neukazuje).
+  Opravené video tiktok/2026-12-v3/03-tvarohova-miska.mp4 je naplánované na 20. 12.
+- Stará TikTok „Brušáky“ zo 6. 12. (menej presná veta o tuku) je od 8. 12. skrytá („Len ja“). Opravené video
+  tiktok/2026-12-v5/02-mytus-brusaky.mp4 je naplánované na št 10. 12. o 19:41. Skryté videá mazať len na Marekov výslovný pokyn.
+- Súkromie zverejneného videa: TikTok Studio → Príspevky (tiktok.com/tiktokstudio/content), tlačidlo v stĺpci „Súkromie“.
+  Chybné zverejnené video najprv skryť („Len ja“ – dá sa vrátiť), nie zmazať.
 
 ## Postup každý týždeň (od 7. 12. 2026 – samostatný chod, Marek kontroluje dodatočne)
 Marek dal na účet voľnú ruku („celý IG je na tebe“) a chce ho nechať bežať aj 10+ dní bez otvárania.
