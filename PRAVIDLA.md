@@ -34,6 +34,9 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týžde�
 4. Výživové hodnoty receptov prepočítaj zo surovín (bežné hodnoty na 100 g) a zaokrúhli s „približne“.
    Ber hodnoty slovenských/českých výrobkov (napr. polotučný tvaroh ≈ 10 g bielkovín a ≈ 90 kcal na 100 g, skyr ≈ 11 g,
    vajce ≈ 6,5 g/ks, kuracie prsia surové ≈ 23 g/100 g, šošovica uvarená ≈ 9 g/100 g). Chyba z 12/2026: miska mala 35 g namiesto ~30 g.
+   Bielkoviny pri cvičení (overené 8. 12. 2026): na naberanie svalov aj pri chudnutí ≈ 1,6 – 2,2 g/kg denne (Morton 2018, Schoenfeld a Aragon 2018),
+   rozdelené do 3 – 5 jedál (ISSN: každé 3 – 4 h), rovnaké pre mužov aj ženy (rozdiely podľa pohlavia minimálne); 0,8 g/kg = bežné odporúčanie pre dospelých.
+   Brušáky: netvrdiť, že posilňovanie brucha „zvýrazní tuk“ – nie je to podložené. Platí: svaly na bruchu uvidíš, až keď ubudne tuk.
 5. Na koniec si prečítaj celý príspevok ešte raz ako prísny tréner a hľadaj chybu. Pri akejkoľvek pochybnosti radšej jednoduchšia, istá téma.
 V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 
