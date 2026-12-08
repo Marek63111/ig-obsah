@@ -1,5 +1,15 @@
 # Pravidlá pre príspevky (Instagram marek63111, TikTok marek631111)
 
+## ⚠️ VEĽKÉ PRAVIDLO (Marek, 8. 12. 2026) – platí VŽDY, pri každom príspevku, úprave aj kontrole
+Zakladáme si na správnych informáciách. Každý fakt, číslo aj rada sa overuje **čo najdôkladnejšie a z čo najviac
+nezávislých dôveryhodných zdrojov** – nikdy nie z jedného zdroja ani z pamäti.
+- Každé tvrdenie overiť aspoň z 3 nezávislých zdrojov: odborné stanoviská (ISSN, ACSM, NSCA, WHO, EFSA …), metaanalýzy
+  a štúdie, oficiálne databázy potravín, etikety slovenských výrobkov. Hľadať aj zdroje, ktoré tvrdeniu ODPORUJÚ.
+  Ak sa zdroje nezhodujú, napísať len to, čo platí naisto (opatrnejšia formulácia), alebo tvrdenie vynechať.
+- Každé číslo prepočítať (recepty zo surovín, príklady, gramy na jedlo vs. denná dávka) a skontrolovať, že čísla na snímkach,
+  v popiskoch aj v alt textoch sú navzájom v súlade.
+- Žiadne skratky ani „stačí to približne“: radšej o hodinu dlhšia kontrola ako jedna chyba.
+
 Cieľ: rast sledovateľov, neskôr klienti pre osobného trénera. Všetko ZADARMO (nič plateného).
 Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týždeň však posiela náhľady na schválenie (postup nižšie).
 
@@ -29,7 +39,8 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týžde�
 Úloha beží často bez Mareka a nevieme zaručiť najvyššiu úroveň rozmýšľania, preto je táto kontrola povinná pri KAŽDOM príspevku:
 1. Vypíš si každé faktické tvrdenie zo snímok aj popisku zvlášť a pri každom si polož otázku: „Platí to vždy a pre každého?“
    Ak nie úplne, preformuluj opatrnejšie („väčšinou“, „pomáha“, „približne“) alebo tvrdenie vyhoď.
-2. Výživu, zdravie a techniku cvikov over cez webové vyhľadávanie (dôveryhodné zdroje). Ak sa zdroje nezhodujú, tému vynechaj.
+2. Výživu, zdravie a techniku cvikov over cez webové vyhľadávanie podľa VEĽKÉHO PRAVIDLA hore (aspoň 3 nezávislé dôveryhodné
+   zdroje na každé tvrdenie, hľadať aj protichodné). Ak sa zdroje nezhodujú, napíš len to, čo platí naisto, alebo tému vynechaj.
 3. Žiadne sľuby výsledkov, čísla bez zdroja, zdravotné rady ani tvrdenia typu „spaľuje tuk“, „lieči“, „za X dní“.
 4. Výživové hodnoty receptov prepočítaj zo surovín (bežné hodnoty na 100 g) a zaokrúhli s „približne“.
    Ber hodnoty slovenských/českých výrobkov (napr. polotučný tvaroh ≈ 10 g bielkovín a ≈ 90 kcal na 100 g, skyr ≈ 11 g,
