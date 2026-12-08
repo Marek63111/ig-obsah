@@ -81,7 +81,10 @@ Preto týždenná úloha príspevky po povinnej kontrole faktov rovno naplánuje
 
 ## Profil Instagram
 - Meno: „Osobný tréner | Fitness tipy“, kategória Fitness tréner.
-- Profilovka: profil/profilovka.jpg – zlatý kruh s tmavou jednoručkou (farby webu, zmenená 5. 12. 2026). Pri zmene štýlu webu/príspevkov ju zladiť.
+- Profilovka (od 8. 12. 2026): profil/profilovka.jpg – tmavý kruh so zlatým obrysom a zlatou jednoručkou, rovnaká značka ako logo na webe
+  (web: img/logo.svg; zdroj profil/logo-b3.svg, veľká verzia profil/logo-b3-1080.png). Pri zmene loga webu alebo štýlu príspevkov ju zladiť (IG aj TikTok).
+  Pôvodná profilovka (zlatý kruh s tmavou jednoručkou, 5.–8. 12. 2026) je odložená pre prípad núdze: profil/profilovka-povodna-zlaty-kruh.jpg
+  a veľká verzia profil/logo-zlata.png. Pôvodná ikonka webu (zlaté M na tmavom štvorci) zostala vo verzii webu „10. trener-web-tmava“.
 - Bio (finálne od 7. 12. 2026, nemeniť): „Za lepším ja 💪 / Cviky • strava • fitness mýty / Overené tipy, jednoducho vysvetlené 👇“.
   „Overené“ platí len vďaka povinnej kontrole faktov – nikdy ju nevynechať. Keď bude web online, dať ho do odkazu v bio.
 - 7. 12. 2026: zmazané (web nemá archivovanie; obnoviteľné v aplikácii v „Nedávno odstránené“ do ~6. 1. 2027) „3 chyby pri drepe“
