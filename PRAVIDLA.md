@@ -1,4 +1,8 @@
-# Pravidlá pre príspevky (Instagram marek63111, TikTok marek631111)
+# Pravidlá pre príspevky (Instagram trenujsrozumom – do 8. 12. 2026 marek63111, TikTok marek631111)
+
+## Meno účtu
+- 8. 12. 2026: Instagram premenovaný na @trenujsrozumom (kamarátka: „marek63111“ pôsobil ako nick). TikTok ostáva marek631111 –
+  TikTok dovolí zmenu až po 2. 1. 2027, potom ho premenovať tiež na trenujsrozumom. Pätička na grafikách = Instagram.
 
 ## ⚠️ VEĽKÉ PRAVIDLO (Marek, 8. 12. 2026) – platí VŽDY, pri každom príspevku, úprave aj kontrole
 Zakladáme si na správnych informáciách. Každý fakt, číslo aj rada sa overuje **čo najdôkladnejšie a z čo najviac
@@ -18,8 +22,8 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týžde�
 - **Fakty musia byť 100 % správne a opatrne formulované.** Nič nezveličovať ani nezjednodušovať tak, že to prestane platiť
   (príklad: brušáky SPAĽUJÚ kalórie ako každý pohyb, ale tuk neubúda len z brucha – ubúda z celého tela). Nesľubovať výsledky („o 2 týždne…“).
   Pri výživových hodnotách písať „približne“ a „hodnoty sú orientačné“. Pri receptoch hodnoty prepočítať zo surovín.
-- Príspevky sú anonymné: žiadne meno, mesto, gym, ponuka konzultácie ani kontakt. Pätička: vľavo „Osobný tréner“, vpravo @marek63111.
-- Účet ako celok nie je tajný: Marekov súkromný účet @marek6311 odkazuje v bio na @marek63111 (dec 2026). Prepojenie s Marekom len cez profil, nie v jednotlivých príspevkoch.
+- Príspevky sú anonymné: žiadne meno, mesto, gym, ponuka konzultácie ani kontakt. Pätička: vľavo „Osobný tréner“, vpravo @trenujsrozumom (HANDLE v nastroje/gen.py).
+- Účet ako celok nie je tajný: Marekov súkromný účet @marek6311 odkazoval v bio na @marek63111 (dec 2026) – po premenovaní treba odkaz zmeniť na @trenujsrozumom. Prepojenie s Marekom len cez profil, nie v jednotlivých príspevkoch.
 - Účet je LEN o fitness (tvorbu webov sem nemiešať – tú Marek propaguje cez svoj web a iné kanály).
 - Žiadne hashtagy s mestom (#zlatemoravce, #nitra ...). **Najviac 5 hashtagov** (limit Instagramu od 12/2025).
 - **5 príspevkov týždenne (po – pi): 4 vzdelávacie + 1 ľahší.** Platí od 7. 12. 2026 (Marekovo rozhodnutie, plán nemeniť podľa pocitu,
@@ -101,7 +105,7 @@ Preto týždenná úloha príspevky po povinnej kontrole faktov rovno naplánuje
 
 ## Prístupy (7. 12. 2026)
 - Buffer (mcerveny.projects@gmail.com) – plánovanie IG aj TikTok, funguje aj pri vypnutom notebooku.
-- Instagram marek63111 je prihlásený vo vstavanom prehliadači aplikácie Claude aj v Chrome (profil „Claude bez účtu“).
+- Instagram trenujsrozumom (predtým marek63111) je prihlásený vo vstavanom prehliadači aplikácie Claude aj v Chrome (profil „Claude bez účtu“).
   TikTok marek631111 je prihlásený v Chrome (profil „Claude bez účtu“). Oba fungujú len pri zapnutom notebooku.
 - Rozšírenie Claude v Chrome má prístup len na vybrané weby (127.0.0.1, www.instagram.com, www.tiktok.com) – ďalší web pridáva Marek.
 - Instagram na webe nemá „Archivovať“ (len v mobilnej aplikácii) – na webe sa dá iba zmazať.

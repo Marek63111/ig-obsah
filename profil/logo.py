@@ -1,4 +1,4 @@
-"""Profilovka pre marek63111: 1080x1080, dôležité je stredné kolo (Instagram orezáva do kruhu)."""
+"""Profilovka pre trenujsrozumom (predtým marek63111): 1080x1080, dôležité je stredné kolo (Instagram orezáva do kruhu)."""
 from playwright.sync_api import sync_playwright
 
 ACC = "#b8f34a"

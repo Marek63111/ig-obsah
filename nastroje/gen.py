@@ -10,7 +10,7 @@ import kresby as K
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(HERE, "fonts")
-HANDLE = "@marek63111"
+HANDLE = "@trenujsrozumom"
 FOOT = "Osobný tréner"
 
 THEMES = {
