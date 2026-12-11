@@ -24,6 +24,21 @@ nezávislých dôveryhodných zdrojov** – nikdy nie z jedného zdroja ani z pa
   4. Názov, text a ilustrácia spolu tvoria jednu myšlienku; snímky idú logicky po sebe.
   Až keď všetko sedí, nahrávať. Kontrola po zverejnení je len poistka, nie náhrada.
 
+### Postup overovania – sprísnené 11. 12. 2026 (Marek: „Vážne stačí 2 l vody?“ – „vždy to treba najdôkladnejšie“), platí pri KAŽDOM behu
+Chyba 11. 12.: príspevok o vode uvádzal len EFSA (2/2,5 l), hoci americké odporúčanie je 2,7/3,7 l – protichodné zdroje sa nehľadali.
+1. Ku každému číslu a odporúčaniu nájdi hodnoty od viacerých autorít: EFSA/WHO, USA (Národné akadémie, ODPHP, ACSM, NSCA), NHS, veľké kliniky
+   (Mayo, Cleveland), metaanalýzy. Ak sa líšia, uveď obe hodnoty aj s menom autority alebo rozpätie – nikdy len jednu.
+2. Ku každému tvrdeniu vedome hľadaj protichodné zdroje (dotazy typu „… myth“, „… not necessary“, „… vs“, iná krajina, novšia štúdia).
+3. Overuj v primárnom dokumente (stanovisko, štúdia, oficiálna stránka) a zapisuj DOSLOVNÉ citácie. Podcast, tlačová správa ani článok o článku nestačia.
+   Ak stránka nejde načítať, nepočíta sa ako overená.
+4. Kontext čísla: pre koho, za akých podmienok, či ide o celkový príjem (napr. voda aj z jedla). Napíš to tak, aby si to čitateľ nemohol vyložiť zle.
+5. Vynechaj tvrdenia, ktoré sa nedajú overiť alebo sú v rozpore (aj prvá osoba „vidím najčastejšie“ → „časté chyby“).
+6. Do kontrola/PRIECINOK.md zapíš ku každému príspevku: tvrdenie → zdroje (URL + citácia) → protichodné zdroje → výsledná formulácia. Commitni s grafikami.
+7. Nezávislá kontrola: keď sú texty hotové, spusti samostatného agenta, ktorý tvorbu nevidel, dostane len texty snímok a popisky a má ku každému
+   tvrdeniu hľadať chybu, protichodný zdroj a jazykové chyby. Nahrávať až po vyriešení všetkého, čo našiel.
+8. Slovenčina: spisovné tvary (preber/poraď sa, nie „prebraj“; zober, nie „zobraj“; „aby boli viditeľné“, nie „aby boli vidieť“;
+   prísudkové prídavné meno „je rovnobežné“). Jednopísmenové predložky (v, k, s, z, o, u, a, i) nesmú ostať na konci riadka – &nbsp;.
+
 Cieľ: rast sledovateľov, neskôr klienti pre osobného trénera. Všetko ZADARMO (nič plateného).
 Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týždeň však posiela náhľady na schválenie (postup nižšie).
 
@@ -74,13 +89,24 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týžde�
    Tréning: ACSM (2009, 2026) – každú veľkú svalovú skupinu aspoň 2× týždenne; začiatočník 2 – 3 tréningy celého tela, medzi nimi deň
    voľna. Spánok: dospelí 7 a viac hodín (AASM/SRS 2015). Viditeľné zmeny z tréningu: zvyčajne týždne až mesiace (6 – 12 týždňov).
    Sviatky: priemerne +0,4 až 0,9 kg (Yanovski 2000, prehľad 2017) – „pár dní výsledky nezničí“ platí.
-   Overené 11. 12. 2026: voda – EFSA pre dospelých ≈ 2,0 l (ženy) a 2,5 l (muži) celkovej vody denne z nápojov aj jedla, viac pri pohybe,
-   teple a chorobe; NHS: 6 – 8 pohárov tekutín, rátajú sa aj čaj a káva, cieľ svetložltý moč. Záťaž – svaly rastú podobne pri ľahkej aj ťažkej
-   váhe, ak je séria blízko k vyčerpaniu (Lasevicius 2019, McMaster štúdie); pri ľahkej váhe bez námahy rast slabý; max. sila rastie viac
-   s ťažšou váhou. Strečing – statický ≤ 60 s na sval výkon takmer neovplyvní (−1 až 2 %), > 60 s môže krátkodobo znížiť silu (−4 až 7,5 %,
-   Chaabene 2019, Behm 2016). Rozcvička: všeobecná 5 – 10 min + 1 – 2 série s ľahkou váhou (Ratamess/NSCA); dôkazy o výkone zmiešané a o prevencii
-   zranení slabé → netvrdiť, že rozcvička „chráni pred zranením“. Výpady: koleno v smere špičky, chodidlá na šírku bokov, obe kolená ≈ 90°;
-   zdroje sa nezhodujú na „koleno za špičku“ a uhol trupu → o tom nepísať.
+   Overené 11. 12. 2026 (s protichodnými zdrojmi, detail v kontrola/2026-12-v10.md):
+   - Voda: odporúčania sa LÍŠIA – EFSA 2010: 2,0 l ženy / 2,5 l muži, USA (Národné akadémie 2004): 2,7 l / 3,7 l; obe sú CELKOVÁ voda
+     (nápoje + jedlo, z jedla ≈ 20 %) a platia pri miernej teplote a bežnom pohybe. Nikdy neuvádzať len jedno číslo ani „vypi 2 l“.
+     Viac pri pohybe, teple, chorobe (horúčka, hnačka, vracanie); svetložltý moč = dobrý znak; ochorenie srdca, obličiek, pečene → lekár.
+     Káva a čaj: zdroje sa nezhodujú (EFSA, NHS, Mayo: rátajú sa; NYP, KCH: nie celkom) → písať len „mlieko, bylinkový čaj“.
+   - Záťaž: svaly rastú podobne pri ťažkej aj ľahkej váhe (zhruba do 30 opakovaní, ≥ ~30 % 1RM), ale pri ľahkej len pri sérii až do vyčerpania
+     (Schoenfeld 2021, Iversen 2021, Lasevicius 2019, Grgic a Schoenfeld 2018); 20 % 1RM nestačí (Lasevicius 2018). Max. sila: podľa väčšiny
+     štúdií viac s ťažšou váhou (jedna štúdia McMaster 2026 nenašla rozdiel). Začiatočník: 8 – 12 RM (ACSM 2009).
+   - Rysovanie = svaly + málo tuku (Healthline, LiveScience, WTOP); tuk ubúda pri kalorickom deficite – menej energie z jedla AJ nápojov,
+     ako vydáš (NHS, Harvard, Mayo).
+   - Strečing: statický < 60 s na sval ≈ −1 až 2 % (nevýznamné), ≥ 60 s −4 až 7,5 % sily krátko po ňom (Behm 2016, Kay a Blazevich 2012,
+     Chaabene 2019).
+   - Rozcvička: všeobecná 5 – 10 min (Ratamess/EuropeActive, AHA, Mayo) + 1 – 2 série s ľahšou váhou; Iversen 2021 radí pri nedostatku času len
+     rozcvičovacie série (dôkazy o výkone zmiešané) → „Málo času? Aspoň rozcvičovacie série nevynechaj.“ Netvrdiť, že rozcvička chráni pred zranením.
+   - Výpady: koleno nepadá dnu, väčší krok, celé predné chodidlo na zemi, predné stehno ≈ rovnobežné so zemou, chodidlá na šírku bokov.
+     NEPÍSAŤ uhol zadného kolena (Cleveland Clinic uvádza 45°, iní 90°), „koleno nesmie za špičku“ ani uhol trupu – zdroje sa nezhodujú.
+   - Pohyb: aj trochu pohybu je lepšie ako nič (WHO 2020, ODPHP); posilňovanie aspoň 2× týždenne (WHO, ODPHP, NHS), začiatočník 2 – 3× (ACSM 2009).
+     Sila rastie skôr (2 – 4 týždne), viditeľné zmeny zvyčajne týždne až mesiace (Harvard 8 – 12 týždňov, Cleveland pár mesiacov, Peloton 4 – 12 týždňov).
    Slová „ideálne“, „najlepšie“, „vždy“ len s dôkazom (napr. nie „ideálne po tréningu“ pri bežnom jedle – rozhoduje hlavne denný príjem).
 5. Na koniec si prečítaj celý príspevok ešte raz ako prísny tréner a hľadaj chybu. Pri akejkoľvek pochybnosti radšej jednoduchšia, istá téma.
 V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.

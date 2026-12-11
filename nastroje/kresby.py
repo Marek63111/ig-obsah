@@ -1070,7 +1070,7 @@ def voda_titul():
 
 def moc_skala():
     """Orientačná škála farby moču: svetlá = OK, tmavá = pi viac."""
-    cols = ["#fbf6d6", "#f6ec9c", "#efd96a", "#d9ad3c", "#b07a22"]
+    cols = ["#fbf6d6", "#f6ec9c", "#efd96a", "#e3bc3e", "#d3a024"]   # najtmavšia = tmavožltá, nie hnedá
     o = ""
     for i, c in enumerate(cols):
         o += rr(20 + i * 168, 40, 150, 150, 26, c)
