@@ -74,6 +74,13 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týžde�
    Tréning: ACSM (2009, 2026) – každú veľkú svalovú skupinu aspoň 2× týždenne; začiatočník 2 – 3 tréningy celého tela, medzi nimi deň
    voľna. Spánok: dospelí 7 a viac hodín (AASM/SRS 2015). Viditeľné zmeny z tréningu: zvyčajne týždne až mesiace (6 – 12 týždňov).
    Sviatky: priemerne +0,4 až 0,9 kg (Yanovski 2000, prehľad 2017) – „pár dní výsledky nezničí“ platí.
+   Overené 11. 12. 2026: voda – EFSA pre dospelých ≈ 2,0 l (ženy) a 2,5 l (muži) celkovej vody denne z nápojov aj jedla, viac pri pohybe,
+   teple a chorobe; NHS: 6 – 8 pohárov tekutín, rátajú sa aj čaj a káva, cieľ svetložltý moč. Záťaž – svaly rastú podobne pri ľahkej aj ťažkej
+   váhe, ak je séria blízko k vyčerpaniu (Lasevicius 2019, McMaster štúdie); pri ľahkej váhe bez námahy rast slabý; max. sila rastie viac
+   s ťažšou váhou. Strečing – statický ≤ 60 s na sval výkon takmer neovplyvní (−1 až 2 %), > 60 s môže krátkodobo znížiť silu (−4 až 7,5 %,
+   Chaabene 2019, Behm 2016). Rozcvička: všeobecná 5 – 10 min + 1 – 2 série s ľahkou váhou (Ratamess/NSCA); dôkazy o výkone zmiešané a o prevencii
+   zranení slabé → netvrdiť, že rozcvička „chráni pred zranením“. Výpady: koleno v smere špičky, chodidlá na šírku bokov, obe kolená ≈ 90°;
+   zdroje sa nezhodujú na „koleno za špičku“ a uhol trupu → o tom nepísať.
    Slová „ideálne“, „najlepšie“, „vždy“ len s dôkazom (napr. nie „ideálne po tréningu“ pri bežnom jedle – rozhoduje hlavne denný príjem).
 5. Na koniec si prečítaj celý príspevok ešte raz ako prísny tréner a hľadaj chybu. Pri akejkoľvek pochybnosti radšej jednoduchšia, istá téma.
 V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
