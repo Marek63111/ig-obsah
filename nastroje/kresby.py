@@ -885,3 +885,287 @@ def skala_bielkoviny():
     o += tx((X(1.6) + X(2.2)) / 2, y - 72, "AK CVIČÍŠ", 30, GOLD, 850)
     o += tx(x1, y + 136, "g bielkovín na kg váhy denne", 30, INK3, 700, "end")
     return svg("20 60 920 262", o)
+
+
+# ---------------------------------------------------------------- výpady (11. 12. 2026)
+def vypad_bok(chyba=None, color=INK, guide=True):
+    """Výpad zboku v spodnej polohe, postava pozerá doprava.
+    chyba=None – správne (dlhší krok, obe kolená ~90°, celé predné chodidlo na zemi),
+    'kratky' – príliš krátky krok: predná päta hore, koleno ďaleko vpredu."""
+    fy = 540
+    o = ln(40, fy + 4, 600, fy + 4, INK3, 4)
+    if chyba == "kratky":
+        hip = (300, 404)
+        fk = (446, 404)                                # predné koleno
+        fa = (402, fy - 60)                            # predný členok (päta hore)
+        fheel, ftoe = (392, fy - 48), (470, fy - 4)
+        bk = (262, 500)                                # zadné koleno (nedôjde dole)
+        ba, btoe = (214, fy - 30), (190, fy - 4)
+    else:
+        hip = (300, 404)
+        fk = (424, 410)
+        fa = (424, fy - 26)
+        fheel, ftoe = (412, fy - 6), (510, fy - 6)
+        bk = (292, 512)
+        ba, btoe = (176, fy - 34), (150, fy - 4)
+    sh = (hip[0] + 6, hip[1] - 176)
+    head = (sh[0] + 6, sh[1] - 60)
+    if guide and chyba is None:                        # dlhý krok – zlatá kóta medzi chodidlami
+        o += ln(158, fy + 40, 498, fy + 40, GOLD, 6)
+        o += pl([(176, fy + 26), (158, fy + 40), (176, fy + 54)], GOLD, 6)
+        o += pl([(480, fy + 26), (498, fy + 40), (480, fy + 54)], GOLD, 6)
+    # zadná noha
+    o += ln(*hip, *bk, color, 38) + ln(*bk, *ba, color, 30) + ln(*ba, *btoe, color, 20)
+    # predná noha
+    o += ln(*hip, *fk, color, 38) + ln(*fk, *fa, color, 32)
+    o += ln(*fheel, *ftoe, color, 22) + ln(*fa, fheel[0] + 6, fheel[1] - 4, color, 22)
+    if chyba == "kratky":                              # medzera pod pätou + šípka hore
+        hx = fheel[0] - 2
+        o += ln(hx, fy - 4, hx, fheel[1] + 20, INK2, 6)
+        o += pl([(hx - 13, fheel[1] + 34), (hx, fheel[1] + 18), (hx + 13, fheel[1] + 34)], INK2, 6)
+    # trup, ruky v bok, hlava
+    o += ln(*hip, *sh, color, 52)
+    el = (sh[0] - 40, sh[1] + 90)
+    o += pl([(sh[0], sh[1] + 14), el, (hip[0] + 4, hip[1] - 20)], color, 24)
+    o += ci(*head, 37, color)
+    return svg("100 110 520 500", o)
+
+
+def vypad_predu(koleno_dnu=False, color=INK, tricko=GOLD, guide=True, mood="smile"):
+    """Výpad spredu: predná noha (vľavo na obrázku) ohnutá, zadné koleno nízko pri zemi.
+    koleno_dnu=True – predné koleno padá dovnútra."""
+    fy, cx = 540, 300
+    o = ln(80, fy + 4, 520, fy + 4, INK3, 4)
+    shoe = GOLD if color == INK else color
+    # zadná noha (vpravo): stehno dole ku kolenu tesne nad zemou, lýtko a chodidlo sú vzadu (skryté za kolenom)
+    o += rr(338, fy - 50, 40, 20, 9, INK3)                  # špička zadnej nohy vzadu
+    o += ln(336, 384, 348, fy - 34, color, 40) + ci(348, fy - 30, 22, color)
+    # predná noha (vľavo)
+    hipf, ankf = (262, 384), (220, fy - 30)
+    kn = (268, 440) if koleno_dnu else (214, 438)
+    o += ln(*hipf, *kn, color, 40) + ln(*kn, *ankf, color, 34)
+    o += f'<g transform="rotate(-10 {ankf[0]} {fy - 10})">{rr(ankf[0] - 32, fy - 22, 64, 24, 12, shoe)}</g>'
+    if guide and not koleno_dnu:                      # koleno v smere špičky
+        o += ln(kn[0] - 2, kn[1] - 44, ankf[0] - 10, fy - 2, GOLD, 7, "2 14")
+    if koleno_dnu and guide:                          # šípka dovnútra pri kolene
+        x0 = kn[0] - 66
+        o += pl([(x0 - 14, kn[1] - 18), (x0, kn[1]), (x0 - 14, kn[1] + 18)], INK2, 6)
+        o += ln(x0 - 40, kn[1], x0 - 2, kn[1], INK2, 6)
+    o += rr(cx - 56, 246, 112, 150, 36, tricko)
+    o += pl([(cx - 50, 270), (cx - 66, 330), (cx - 30, 368)], color, 22)
+    o += pl([(cx + 50, 270), (cx + 66, 330), (cx + 30, 368)], color, 22)
+    o += ci(cx, 194, 42, color) + face(cx, 194, 42, mood)
+    return svg("110 130 380 430", o)
+
+
+def vypad_titul():
+    inner = vypad_predu(koleno_dnu=True, mood="flat")
+    inner = inner[inner.index(">") + 1:-6]
+    return svg("110 125 440 440", inner + badge_x(480, 190, 46))
+
+
+def _stopa(cx, cy, c, s=1.0):
+    """Odtlačok chodidla zhora (špička hore)."""
+    o = f'<ellipse cx="{cx:.1f}" cy="{cy:.1f}" rx="{30*s:.1f}" ry="{58*s:.1f}" fill="{c}"/>'
+    o += f'<ellipse cx="{cx:.1f}" cy="{cy + 72*s:.1f}" rx="{24*s:.1f}" ry="{24*s:.1f}" fill="{c}"/>'
+    for i, (dx, dy, r) in enumerate(((-22, -70, 9), (-8, -78, 10), (8, -78, 10), (22, -70, 9))):
+        o += ci(cx + dx * s, cy + dy * s, r * s, c)
+    return o
+
+
+def stopy(spravne=True):
+    """Pohľad zhora na chodidlá vo výpade: na jednej čiare (zle) alebo na šírku bokov (dobre)."""
+    c = INK if spravne else DIM
+    o = ""
+    if spravne:
+        for x in (140, 260):
+            o += ln(x, 20, x, 560, GOLD, 6, "4 16")
+        o += _stopa(140, 120, c) + _stopa(260, 400, c)
+    else:
+        o += ln(200, 20, 200, 560, INK3, 6, "4 16")
+        o += _stopa(200, 120, c) + _stopa(200, 400, c)
+    return svg("60 0 280 580", o)
+
+
+# ---------------------------------------------------------------- mýtus rysovanie (11. 12. 2026)
+def cinka_bok(cx, cy, s=1.0, c=GOLD, kotuc=1.0):
+    """Jednoručka zboku; kotuc = veľkosť kotúčov (1 = ťažká)."""
+    h, w = 120 * s * kotuc, 34 * s
+    o = ln(cx - 120 * s, cy, cx + 120 * s, cy, INK, 16 * s)
+    for k in (-1, 1):
+        o += rr(cx + k * 78 * s - w / 2, cy - h / 2, w, h, 10 * s, c)
+        if kotuc > .7:
+            o += rr(cx + k * 112 * s - w * .35, cy - h * .35, w * .7, h * .7, 8 * s, c)
+    return o
+
+
+def vahy_opakovania():
+    """Ľahká činka × veľa opakovaní vs. ťažká činka × málo opakovaní."""
+    o = cinka_bok(170, 160, .8, INK2, .55) + tx(170, 300, "ĽAHKÁ", 44, INK2, 900) + tx(170, 360, "veľa opakovaní", 32, INK3, 700)
+    o += cinka_bok(630, 160, .8, GOLD, 1.0) + tx(630, 300, "ŤAŽKÁ", 44, GOLD, 900) + tx(630, 360, "málo opakovaní", 32, INK3, 700)
+    o += tx(400, 190, "?", 130, INK, 900)
+    return svg("0 40 800 340", o)
+
+
+def ruka_sval(c=INK):
+    """Zatnutý biceps (silueta ruky)."""
+    o = (f'<path d="M60,330 L250,330 C300,330 330,300 336,250 L352,140 C356,110 340,92 316,96 '
+         f'C296,100 286,118 284,140 L276,210 C250,170 200,160 160,190 C130,212 110,250 60,262 Z" fill="{c}"/>')
+    o += (f'<path d="M300,96 C300,70 322,52 346,58 C372,64 384,90 376,114 C368,132 350,140 334,134 Z" fill="{c}"/>')
+    o += f'<path d="M168,236 C196,214 232,214 256,236" stroke="{BG}" stroke-width="8" fill="none" stroke-linecap="round" opacity=".6"/>'
+    return o
+
+
+def rovnako():
+    """Ľahká aj ťažká činka → rovnaký sval."""
+    o = cinka_bok(110, 110, .55, INK2, .55) + cinka_bok(110, 290, .55, GOLD, 1.0)
+    o += tx(300, 230, "=", 120, GOLD, 900)
+    o += f'<g transform="translate(390 20) scale(.95)">{ruka_sval(INK)}</g>'
+    return svg("0 0 760 360", o)
+
+
+def sila_graf():
+    """Stĺpce: sila pri ľahkej vs. ťažkej váhe."""
+    base = 430
+    o = ln(60, base, 640, base, INK3, 4)
+    o += rr(130, base - 150, 150, 150, 16, CARD2, INK3, 3) + tx(205, base - 175, "ĽAHKÁ", 36, INK2, 900)
+    o += rr(400, base - 300, 150, 300, 16, GOLD) + tx(475, base - 325, "ŤAŽKÁ", 36, GOLD, 900)
+    o += tx(350, base + 56, "nárast maximálnej sily", 30, INK3, 700)
+    return svg("50 70 600 430", o)
+
+
+# ---------------------------------------------------------------- voda (11. 12. 2026)
+def flasa(cx, base, s=1.0, c=GOLD, level=.65):
+    """Fľaša na vodu s hladinou."""
+    w, h = 150 * s, 330 * s
+    x, y = cx - w / 2, base - h
+    o = rr(cx - 34 * s, y - 50 * s, 68 * s, 44 * s, 10 * s, c)
+    o += rr(x, y, w, h, 40 * s, CARD2, INK, 7 * s)
+    lh = (h - 20 * s) * level
+    o += f'<clipPath id="fl{int(cx)}"><rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{40*s:.1f}"/></clipPath>'
+    o += f'<rect x="{x:.1f}" y="{base - lh - 10*s:.1f}" width="{w:.1f}" height="{lh + 10*s:.1f}" fill="{c}" opacity=".85" clip-path="url(#fl{int(cx)})"/>'
+    o += rr(x, y, w, h, 40 * s, "none", INK, 7 * s)
+    for i in range(1, 4):
+        yy = y + h * i / 4
+        o += ln(x + w - 34 * s, yy, x + w - 10 * s, yy, INK, 5 * s)
+    return o
+
+
+def kvapka(cx, cy, s=1.0, c=GOLD, fill=True):
+    d = (f'M{cx:.1f},{cy - 60*s:.1f} C{cx + 10*s:.1f},{cy - 30*s:.1f} {cx + 42*s:.1f},{cy - 4*s:.1f} {cx + 42*s:.1f},{cy + 22*s:.1f} '
+         f'C{cx + 42*s:.1f},{cy + 46*s:.1f} {cx + 22*s:.1f},{cy + 64*s:.1f} {cx:.1f},{cy + 64*s:.1f} '
+         f'C{cx - 22*s:.1f},{cy + 64*s:.1f} {cx - 42*s:.1f},{cy + 46*s:.1f} {cx - 42*s:.1f},{cy + 22*s:.1f} '
+         f'C{cx - 42*s:.1f},{cy - 4*s:.1f} {cx - 10*s:.1f},{cy - 30*s:.1f} {cx:.1f},{cy - 60*s:.1f} Z')
+    return f'<path d="{d}" fill="{c if fill else "none"}" stroke="{c}" stroke-width="{8*s:.1f}" stroke-linejoin="round"/>'
+
+
+def voda_titul():
+    o = ln(40, 470, 760, 470, INK3, 4)
+    o += flasa(300, 470, 1.15, GOLD, .7)
+    o += f'<path d="M470,470 L490,300 L610,300 L630,470 Z" fill="{CARD2}" stroke="{INK}" stroke-width="7" stroke-linejoin="round"/>'
+    o += f'<path d="M484,380 L616,380 L626,462 L474,462 Z" fill="{GOLD}" opacity=".85"/>'
+    o += kvapka(560, 170, .9, GOLD) + kvapka(660, 230, .55, INK2) + kvapka(150, 210, .6, INK2)
+    return svg("60 70 680 420", o)
+
+
+def moc_skala():
+    """Orientačná škála farby moču: svetlá = OK, tmavá = pi viac."""
+    cols = ["#fbf6d6", "#f6ec9c", "#efd96a", "#d9ad3c", "#b07a22"]
+    o = ""
+    for i, c in enumerate(cols):
+        o += rr(20 + i * 168, 40, 150, 150, 26, c)
+    o += pl([(60, 230), (20 + 2 * 168 + 150 - 40, 230)], GOLD, 7)
+    o += tx(20 + (2 * 168 + 150) / 2, 290, "V PORIADKU", 36, GOLD, 900)
+    o += pl([(20 + 3 * 168 + 40, 230), (20 + 4 * 168 + 110, 230)], INK2, 7)
+    o += tx(20 + 3 * 168 + 159, 290, "PI VIAC", 36, INK2, 900)
+    return svg("0 20 880 290", o)
+
+
+# ---------------------------------------------------------------- rozcvička (11. 12. 2026)
+def ikona3(nazov, c=GOLD, w=10):
+    o = ""
+    if nazov == "bicykel":
+        o += ci(52, 140, 34, "none", c, w) + ci(150, 140, 34, "none", c, w)
+        o += pl([(52, 140), (90, 84), (140, 84), (150, 140)], c, w) + pl([(90, 84), (104, 140), (140, 84)], c, w)
+        o += ln(80, 66, 104, 66, c, w) + ln(140, 84, 132, 56, c, w) + ln(122, 54, 146, 54, c, w)
+    elif nazov == "kruzenie":
+        o += ci(100, 46, 20, c) + ln(100, 70, 100, 130, c, w * 1.4) + ln(100, 130, 78, 182, c, w * 1.1) + ln(100, 130, 122, 182, c, w * 1.1)
+        o += ln(100, 82, 54, 52, c, w) + ln(100, 82, 146, 52, c, w)
+        o += f'<path d="M40,80 A30,30 0 1,1 64,30" fill="none" stroke="{c}" stroke-width="{w*.7}" stroke-linecap="round"/>'
+        o += f'<path d="M160,80 A30,30 0 1,0 136,30" fill="none" stroke="{c}" stroke-width="{w*.7}" stroke-linecap="round"/>'
+        o += pl([(56, 22), (66, 31), (54, 40)], c, w * .7) + pl([(144, 22), (134, 31), (146, 40)], c, w * .7)
+    elif nazov == "stopky":
+        o += ci(100, 112, 66, "none", c, w) + rr(84, 22, 32, 18, 5, c) + ln(100, 40, 100, 46, c, w)
+        o += ln(100, 112, 100, 72, c, w) + ln(150, 56, 160, 46, c, w)
+        o += tx(100, 140, "60 s", 30, c, 900)
+    elif nazov == "natahovanie":
+        o += ci(70, 40, 18, c) + ln(76, 60, 100, 112, c, w * 1.3) + ln(100, 112, 66, 182, c, w * 1.1)
+        o += pl([(100, 112), (148, 140), (178, 182)], c, w * 1.1) + pl([(84, 74), (130, 120), (172, 170)], c, w)
+        o += ln(20, 186, 190, 186, c, w * .6)
+    return svg("0 0 200 200", o)
+
+
+def rozcvicka_titul():
+    """Postavička krúži rukami, okolo nej pohybové oblúky; vedľa bicykel."""
+    o = ln(40, 520, 780, 520, INK3, 4)
+    o += panak(300, 520, 1.05, GOLD, "smile", 0, "hore")
+    for k in (-1, 1):
+        hx, hy = 300 + k * 84, 206
+        o += f'<path d="M{hx - k*52},{hy - 20} A56,56 0 1,{1 if k > 0 else 0} {hx + k*40},{hy + 44}" fill="none" stroke="{GOLD}" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 16"/>'
+    b = ikona3("bicykel", INK2, 9)
+    o += f'<svg x="490" y="270" width="250" height="250" viewBox="0 0 200 200">{b[b.index(">")+1:-6]}</svg>'
+    o += tx(615, 250, "5 – 10 MIN", 44, GOLD, 900)
+    return svg("120 70 660 470", o)
+
+
+def sery_rozcvicka():
+    """Rozcvičovacie série: ľahká → stredná → pracovná váha."""
+    base = 430
+    o = ln(40, base, 640, base, INK3, 4)
+    for i, (k, lbl, hl) in enumerate(((.45, "ĽAHKO", False), (.7, "STREDNE", False), (1.0, "TRÉNING", True))):
+        x = 120 + i * 210
+        o += cinka_bok(x, base - 90, .62, GOLD if hl else INK2, k)
+        o += tx(x, base + 56, lbl, 34, GOLD if hl else INK2, 900)
+    o += f'<path d="M150,250 Q330,150 520,230" stroke="{GOLD}" stroke-width="7" fill="none" stroke-dasharray="4 16" stroke-linecap="round"/>'
+    o += pl([(500, 206), (522, 232), (490, 240)], GOLD, 7)
+    return svg("20 130 640 360", o)
+
+
+# ---------------------------------------------------------------- výhovorky (11. 12. 2026)
+def vyhovorky_titul():
+    """Postavička na gauči s bublinou „Od pondelka!“"""
+    o = ln(20, 520, 780, 520, INK3, 4)
+    o += rr(160, 380, 380, 110, 30, CARD2, INK3, 4) + rr(140, 340, 60, 160, 26, CARD2, INK3, 4) + rr(500, 340, 60, 160, 26, CARD2, INK3, 4)
+    o += rr(190, 330, 320, 70, 26, CARD2, INK3, 4)
+    o += panak_sedi(350, 420, 520, .8, GOLD, "smile", .3)
+    o += rr(400, 70, 370, 120, 34, CARD2, GOLD, 4)
+    o += f'<path d="M450,186 L400,232 L486,188 Z" fill="{CARD2}" stroke="{GOLD}" stroke-width="4" stroke-linejoin="round"/>'
+    o += rr(446, 178, 44, 14, 2, CARD2)
+    o += tx(585, 145, "OD PONDELKA!", 42, GOLD, 900)
+    o += ikona_inner_cinka(620, 470)
+    return svg("120 50 670 480", o)
+
+
+def ikona_inner_cinka(cx, base):
+    """Jednoručka položená na zemi (zaprášená – nepoužívaná)."""
+    o = rr(cx - 60, base + 30, 120, 14, 6, INK3) + rr(cx - 76, base + 4, 26, 60, 8, INK3) + rr(cx + 50, base + 4, 26, 60, 8, INK3)
+    for (x, y) in ((cx - 30, base + 10), (cx + 6, base + 2), (cx + 30, base + 14)):
+        o += f'<path d="M{x},{y} q6,-10 12,0" stroke="{INK3}" stroke-width="4" fill="none" stroke-linecap="round"/>'
+    return o
+
+
+def domov():
+    """Domček – cvičenie doma."""
+    c = GOLD
+    o = pl([(30, 100), (100, 36), (170, 100)], c, 10) + rr(50, 94, 100, 84, 8, "none", c, 10) + rr(86, 124, 28, 54, 4, c)
+    return svg("0 0 200 200", o)
+
+
+def svaly_graf():
+    """Stĺpce: rast svalov pri ľahkej vs. ťažkej váhe – podobný (ak ideš blízko k vyčerpaniu)."""
+    base = 430
+    o = ln(60, base, 640, base, INK3, 4)
+    o += rr(130, base - 280, 150, 280, 16, INK2) + tx(205, base - 305, "ĽAHKÁ", 36, INK2, 900)
+    o += rr(400, base - 292, 150, 292, 16, GOLD) + tx(475, base - 317, "ŤAŽKÁ", 36, GOLD, 900)
+    o += tx(350, base + 56, "rast svalov", 30, INK3, 700)
+    return svg("50 70 600 430", o)
