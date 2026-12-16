@@ -208,7 +208,8 @@ V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 - Od dávky 18. 12. dostáva TikTok tie isté príspevky ako Instagram (rovnaký pomer 4 + 1). Už naplánované humorné videá na TikToku ostali.
 - Platné videá sú v tiktok/2026-12-v11/ (termíny v ZOZNAM_TEM.md). Staršie priečinky (v2 – v10) už nepoužívať, sú v nich chyby.
 - 16. 12. 2026 skryté („Len ja“) na TikToku: palacinky, kľuky, drep, Vianoce, Pondelok vs. piatok, 4 typy ľudí (chyby, starý názov účtu alebo čistý humor).
-  Verejné ostali „Koľko bielkovín“ a „Jedlo po 18:00“. Zobrazenia všetkých videí sú zatiaľ 0, príčina neznáma.
+  V ten istý večer skryté aj „Koľko bielkovín“ (bežné odporúčanie 0,8) a „Jedlo po 18:00“ (telo nepozerá na hodinky). Verejné teda nie je nič až do 17. 12. 19:32.
+  Zobrazenia všetkých videí boli 0, príčina neznáma.
 - Skryté videá mazať len na Marekov výslovný pokyn.
 - Súkromie zverejneného videa: TikTok Studio → Príspevky (tiktok.com/tiktokstudio/content), tlačidlo v stĺpci „Súkromie“.
   Chybné zverejnené video najprv skryť („Len ja“ – dá sa vrátiť), nie zmazať.
@@ -232,7 +233,7 @@ Preto týždenná úloha príspevky po povinnej kontrole faktov rovno naplánuje
   TikTok marek631111 je prihlásený v Chrome (profil „Claude bez účtu“). Oba fungujú len pri zapnutom notebooku.
 - Rozšírenie Claude v Chrome má prístup len na vybrané weby (127.0.0.1, www.instagram.com, www.tiktok.com) – ďalší web pridáva Marek.
 - Instagram na webe nemá „Archivovať“ (len v mobilnej aplikácii) – na webe sa dá iba zmazať.
-- TikTok profil: meno „Marek“ (zmena mena možná od 10. 12. 2026), profilovka a bio rovnaké ako na IG (bio max 80 znakov:
+- TikTok profil: meno „Osobný tréner | Fitness tipy“ (od 16. 12. 2026 na Marekov súhlas, predtým „Marek“; ďalšia zmena najskôr po 7 dňoch), profilovka a bio rovnaké ako na IG (bio max 80 znakov:
   „Za lepším ja💪 / Cviky • strava • fitness mýty“, od 8. 12. 2026).
 
 ## Profil Instagram
@@ -249,11 +250,12 @@ Preto týždenná úloha príspevky po povinnej kontrole faktov rovno naplánuje
 - Prístup: Instagram ide spravovať vo vstavanom prehliadači aplikácie Claude (Chrome „Claude test“ Instagram nenačíta).
 - Príbehy (stories) zatiaľ NEPRIDÁVAŤ – Marek ich chce až neskôr (rozhodnutie 5. 12. 2026). Highlighty (Cviky, Strava, Mindset …) až keď bude dosť obsahu. Darčeky za sledovanie (napr. plán zadarmo) až pri 30–50 príspevkoch.
 - Plán: 5 príspevkov týždenne (4 vzdelávacie + 1 ľahší s radou), kým nebude 50 – 100 príspevkov, potom 3. Január = témy k novoročným predsavzatiam, formát rovnaký.
-- 16. 12. 2026 (Marek: „Určite zmaž zlé príspevky“): z IG zmazaných 6 príspevkov. Obnoviteľné v aplikácii v „Nedávno odstránené“ do ~15. 1. 2027:
+- 16. 12. 2026 (Marek: „Určite zmaž zlé príspevky“): z IG zmazaných 7 príspevkov. Obnoviteľné v aplikácii v „Nedávno odstránené“ do ~15. 1. 2027:
   - Ovsené palacinky: nereálny čas 15 min, 150 g bielok. Nevracať ani neopravovať, nový recept len podľa pravidla o reálnom čase.
   - Tvarohová miska: sľubovala 3 minúty a radila mrazené ovocie bez prevarenia. Opravená.
   - Robíš drep takto?: starý názov @marek63111 na každej snímke, „vidím najčastejšie“. Opravený.
   - Spaľujú brušáky…: starý názov, čiara schovaná pod postavou. Opravený.
   - Koľko bielkovín: nespisovné „prebraj s lekárom“, jednotky veľkými písmenami. Opravený.
   - Robíš kľuky takto?: nereálne „každý týždeň o kúsok nižšie“, krížik cez hlavu. Opravený.
-  Opravené verzie sú v 2026-12-v11/, termíny v ZOZNAM_TEM.md. Na IG ostali „Začínaš v gyme?“ a „Jedlo po 18:00“.
+  Opravené verzie sú v 2026-12-v11/, termíny v ZOZNAM_TEM.md. Na IG ostal „Začínaš v gyme?“.
+  - Jedlo po 18:00: nepresný nadpis „Telo nepozerá na hodinky“, nedoložená veta o hladovke cez deň. Nová verzia je v gen.py.

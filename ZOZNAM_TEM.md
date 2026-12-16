@@ -53,5 +53,6 @@ Marek našiel nezmysel v palacinkách. Z IG zmazaných 6 príspevkov, 5 sa vraci
 
 Ďalší beh (pia 18. 12.): nové témy na 25. 12. – 31. 12. Prvý voľný termín je 25. 12. ráno, dať tam niečo sviatočné a ľahké. Výhovorky nechať na 3. 1.
 
-**Ostáva dokončiť (št 17. 12.):** 07-mytus-vecera – zverejniť novú verziu a starú na IG zmazať, na TikToku starú skryť a novú dať do konceptov.
-11-bielkoviny na TikToku – staré video („bežné odporúčanie 0,8“) skryť, nové (Buffer asset 6b22f35c80c94c2a626e0d3f) dať do konceptov. Kým staré nie sú skryté, koncepty nerobiť.
+**Ostáva dokončiť (št 17. 12.):** 07-mytus-vecera – nová verzia (gen.py, popisky v kontrola/2026-12-v11-popisky.py): pozrieť snímky, nezávislá kontrola, zverejniť na IG,
+spraviť TikTok video a dať ho do konceptov. Stará verzia je od 16. 12. na IG zmazaná a na TikToku skrytá, počítač teda netreba.
+TikTok koncepty v Bufferi čakajúce na voľné miesto: 05-kluky, 11-bielkoviny (staré video o bielkovinách je skryté). „Toto alebo toto?“ neplánovať.
