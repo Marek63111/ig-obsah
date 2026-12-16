@@ -399,6 +399,20 @@ def lakte_zhora2(spravne=True):
     return svg("20 20 360 568", o)
 
 
+def kluky_stupne():
+    """Štyri stupne kľuku od najľahšieho: stena, stôl, lavička, zem (vždy pevná opora)."""
+    k, zem = .46, 400
+    oy = zem - 330 * k
+    o = ln(10, zem + 4, 1190, zem + 4, INK3, 4)
+    o += kluk(angle=-60, support="wall", floor=False, scale=k, ox=0, oy=oy)
+    o += kluk(angle=-40, support="bench", floor=False, scale=k, ox=235, oy=oy)
+    o += kluk(angle=-19, support="bench", floor=False, scale=k, ox=520, oy=oy)
+    o += kluk(scale=k, floor=False, ox=856, oy=oy)
+    for x, t, c in ((110, "1. STENA", INK2), (390, "2. STÔL", INK2), (700, "3. LAVIČKA", INK2), (1035, "4. ZEM", GOLD)):
+        o += tx(x, zem + 72, t, 42, c, 850)
+    return svg("0 60 1200 430", o)
+
+
 def rozsah_kluku(cely=True):
     """Kľuk zboku so stupnicou pohybu vpravo: celý rozsah (zlatá šípka) alebo polovica (sivá šípka + zvyšok bodkovane)."""
     x, hore, dole = 752, 128, 312
@@ -932,15 +946,15 @@ def zaciatocnik():
 
 
 def skala_bielkoviny():
-    """Škála g bielkovín na kg: 0,8 = bežné odporúčanie, 1,6 – 2,2 = ak cvičíš a chceš svaly."""
+    """Škála g bielkovín na kg: 0,83 = základ pre dospelých podľa EFSA, 1,6 – 2,2 = ak cvičíš a chceš svaly."""
     x0, x1, y = 60, 900, 170
     X = lambda v: x0 + (x1 - x0) * v / 2.5
     o = rr(x0, y - 18, x1 - x0, 36, 18, CARD2, INK3, 3)
     o += rr(X(1.6), y - 18, X(2.2) - X(1.6), 36, 18, GOLD)
     for v in (0, 0.5, 1, 1.5, 2, 2.5):
         o += ln(X(v), y + 30, X(v), y + 44, INK3, 4) + tx(X(v), y + 86, f"{v:g}".replace(".", ","), 34, INK2, 800)
-    o += ln(X(0.8), y - 38, X(0.8), y + 18, INK, 6) + ci(X(0.8), y - 44, 10, INK)
-    o += tx(X(0.8), y - 72, "BEŽNÉ ODPORÚČANIE", 30, INK2, 850)
+    o += ln(X(0.83), y - 38, X(0.83), y + 18, INK, 6) + ci(X(0.83), y - 44, 10, INK)
+    o += tx(X(0.83), y - 72, "ZÁKLAD PRE DOSPELÝCH", 30, INK2, 850)
     o += tx((X(1.6) + X(2.2)) / 2, y - 72, "AK CVIČÍŠ", 30, GOLD, 850)
     o += tx(x1, y + 136, "g bielkovín na kg váhy denne", 30, INK3, 700, "end")
     return svg("20 60 920 262", o)
@@ -1186,8 +1200,7 @@ def rozcvicka_titul():
         hx, hy = 300 + k * 84, 206
         o += kruh_sipka(hx, hy, 54, *((95, -118) if k > 0 else (85, 298)), GOLD, 8, hrot=2.8)
     b = ikona3("bicykel", SIVA, 9)
-    o += f'<svg x="490" y="283" width="250" height="250" viewBox="0 0 200 200">{b[b.index(">")+1:-6]}</svg>'
-    o += tx(615, 262, "5 – 10 MIN", 44, GOLD, 900)
+    o += f'<svg x="480" y="208" width="330" height="330" viewBox="0 0 200 200">{b[b.index(">")+1:-6]}</svg>'
     return svg("120 70 660 470", o)
 
 
