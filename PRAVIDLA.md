@@ -1,5 +1,7 @@
 # Pravidlá pre príspevky (Instagram trenujsrozumom – do 8. 12. 2026 marek63111, TikTok marek631111)
 
+Najdôležitejšie tri časti: VEĽKÉ PRAVIDLO (fakty) · REÁLNY ČAS A USKUTOČNITEĽNOSŤ · PREVÁDZKA ÚČTU. Pred každým behom prečítať celé.
+
 ## Meno účtu
 - 8. 12. 2026: Instagram premenovaný na @trenujsrozumom (kamarátka: „marek63111“ pôsobil ako nick). TikTok ostáva marek631111 –
   TikTok dovolí zmenu až po 2. 1. 2027, potom ho premenovať tiež na trenujsrozumom. Pätička na grafikách = Instagram.
@@ -23,6 +25,18 @@ nezávislých dôveryhodných zdrojov** – nikdy nie z jedného zdroja ani z pa
   3. Žiadne osamotené slovo na poslednom riadku (sirota) – použiť &nbsp; (chyba 8. 12.: „skôr.“, „rok.“, „vek.“).
   4. Názov, text a ilustrácia spolu tvoria jednu myšlienku; snímky idú logicky po sebe.
   Až keď všetko sedí, nahrávať. Kontrola po zverejnení je len poistka, nie náhrada.
+- **Ďalšie body kontroly (z chýb nájdených 16. 12. 2026)** – pri každej snímke v plnej veľkosti:
+  1. Nič nie je orezané okrajom obrázka (viewBox), nič sa neprekrýva a neplává vo vzduchu (tanier bez stola, činka pod podlahou, bicykel nad zemou).
+  2. Pomocné čiary: pri rovnom tele viesť NAD telom (`guide="nad"`), pri pätách pod chodidlom (`guide="chodidlo"`), nie za postavou.
+  3. Grafy majú skutočné hodnoty zo štúdie, správny pomer dĺžok a zdroj pod grafom. Žiadne „ilustračné“ stĺpce (chyba: sila 2 : 1 namiesto 28 : 35 %).
+  4. Kalendár má 7 stĺpcov a správne dni (`K.kalendar(…, prvy=…, dni=…)`).
+  5. Voda je svetlomodrá (K.VODA), nikdy zlatá. Farby v kresby.py sú nepriehľadné, aby prekryté tvary nepresvitali.
+  6. Jednotky malými písmenami aj vo veľkom nadpise (g, kg, l) – obaliť `<span style="text-transform:none">`.
+  7. Najmenší text na snímke aspoň 22 px pri šírke 1080 px; malé ilustrácie na záverečnej snímke radšej vynechať.
+  8. **Dátum zverejnenia:** hodí sa téma na ten deň (sviatky, pondelok, január)? Vianočný príspevok nevychádza týždeň vopred a výhovorky nie na Štedrý deň.
+  9. Žiadne vymyslené skúsenosti v mene trénera („vidím najčastejšie“, „ktoré by som dal“) – písať „časté chyby“, „rady pre začiatočníkov“.
+     Žiadne „hneď“, „okamžite“, „zaručene“.
+- Pevné medzery (predložky, číslo + jednotka, posledné slovo odseku, pomlčka) rieši od 16. 12. `typografia()` v gen.py automaticky. Aj tak pozrieť, či niekde neostala sirota.
 
 ### Postup overovania – sprísnené 11. 12. 2026 (Marek: „Vážne stačí 2 l vody?“ – „vždy to treba najdôkladnejšie“), platí pri KAŽDOM behu
 Chyba 11. 12.: príspevok o vode uvádzal len EFSA (2/2,5 l), hoci americké odporúčanie je 2,7/3,7 l – protichodné zdroje sa nehľadali.
@@ -36,11 +50,38 @@ Chyba 11. 12.: príspevok o vode uvádzal len EFSA (2/2,5 l), hoci americké odp
 6. Do kontrola/PRIECINOK.md zapíš ku každému príspevku: tvrdenie → zdroje (URL + citácia) → protichodné zdroje → výsledná formulácia. Commitni s grafikami.
 7. Nezávislá kontrola: keď sú texty hotové, spusti samostatného agenta, ktorý tvorbu nevidel, dostane len texty snímok a popisky a má ku každému
    tvrdeniu hľadať chybu, protichodný zdroj a jazykové chyby. Nahrávať až po vyriešení všetkého, čo našiel.
-8. Slovenčina: spisovné tvary (preber/poraď sa, nie „prebraj“; zober, nie „zobraj“; „aby boli viditeľné“, nie „aby boli vidieť“;
+   Do zadania mu napíš, nech WebFetch používa len na adresy, ktoré mu vrátil WebSearch. Na adresy z pamäti žiada povolenie a bez Mareka zastane (16. 12.).
+8. Slovenčina: žiadne doslovné preklady z angličtiny („Sleduj pre ďalšie tipy“ → „Sleduj profil, pribudnú ďalšie tipy“), „tak hlboko, ako“ (nie „kým“),
+   „závisí od“ (nie „rozhodujú“ bez „o“). Spisovné tvary (preber/poraď sa, nie „prebraj“; zober, nie „zobraj“; „aby boli viditeľné“, nie „aby boli vidieť“;
    prísudkové prídavné meno „je rovnobežné“). Jednopísmenové predložky (v, k, s, z, o, u, a, i) nesmú ostať na konci riadka – &nbsp;.
 
+## ⚠️ REÁLNY ČAS A USKUTOČNITEĽNOSŤ (Marek, 16. 12. 2026) – pri KAŽDOM recepte, postupe aj tréningovej rade
+Chyba 16. 12.: „Ovsené palacinky, hotové za 15 minút“. 150 g bielok znamená oddeliť 4 – 5 vajec, spolu s prípravou to trvá 25 – 40 minút.
+Čas bol v grafike od prvej verzie a NIKDY sa neoveril, overovali sa len kalórie a bielkoviny. Marek recepty nevarí, neskúša ani nemeria a nič také
+od neho nežiadať: „Proste musíš vedieť koľko to trvá a počítať aj s ľudskou rýchlosťou resp. spomalením, premýšľaním atď.“
+1. **Čas = od prázdnej linky po hotové jedlo na stole.** Rátaj vybratie misiek, náradia a surovín, odváženie, umytie, lúpanie, krájanie, oddeľovanie
+   vajec, mixovanie, rozohriatie panvice, pečenie (počet kusov × minúty na kus), státie cesta aj servírovanie. Nie len „čisté“ varenie.
+2. **Rozpíš ho po krokoch v minútach** do kontrola/PRIECINOK.md pre bežného, skôr pomalšieho človeka, ktorý to robí prvýkrát: číta postup, rozmýšľa,
+   hľadá veci. K súčtu pridaj rezervu aspoň 25 – 30 % a zaokrúhli NAHOR (10, 15, 20, 30, 45 min).
+3. Porovnaj s aspoň 3 podobnými receptmi. Recepty zvyčajne nerátajú vybratie surovín a náradia, takže náš čas má vyjsť rovnaký alebo DLHŠÍ. Ak je kratší, je zle.
+4. Na snímke aj v popisku píš „≈ X min aj s prípravou“. Nikdy „hotovo za X minút“, „za 3 minúty“, „bleskovo“. Keď si časom nie si istý, neuvádzaj ho.
+5. **Dá sa to naozaj spraviť?** Každá surovina z bežného slovenského obchodu v bežnom balení; k gramom aj ľudská miera (kusy, hrsť, lyžica; napr. 15 g vlašských
+   orechov = asi 7 polovičiek); žiadne zvyšky bez využitia (5 žĺtkov); žiaden skrytý krok ani náradie, ktoré v postupe chýba.
+6. Bezpečnosť: mrazené bobuľové ovocie neodporúčať bez prevarenia (FSAI: 1 minútu variť kvôli hepatitíde A a norovírusom), žiadne surové vajcia.
+7. Obrázok ukazuje presne to, čo vznikne zo surovín a postupu v príspevku.
+8. Platí aj pre cvičenie: reálny čas (rozcvička spolu 10 – 20 min), pokrok podľa zvládnutia („keď zvládneš 3 × 12“), nie podľa kalendára („každý týždeň nižšie“).
+9. Na konci si polož otázku: „Spravil by to takto človek, ktorý príde unavený z práce, a povedal by, že sme mu neklamali?“ Ak nie, prepracuj.
+
+## ⚠️ PREVÁDZKA ÚČTU (Marek, 16. 12. 2026)
+- **Celý účet prevádzkuje Claude sám.** Marek nerobí nič: nevarí, nefotí, nenatáča, nemeria a nič neschvaľuje. Nič od neho nežiadať ani nenavrhovať.
+  Čo sa nedá overiť bez neho, to nepublikovať. Po behu mu stačí krátka správa, čo a kedy vyjde.
+- **„Náš IG musí byť čo najdokonalejší a nemáme priestor na chyby.“** Radšej o príspevok menej ako jeden s chybou.
+- **Meno, mesto ani gym na profil a do príspevkov nedávať** (Marek to zatiaľ nechce). Odkaz na tento profil má na svojom osobnom účte, to stačí.
+- **Počet príspevkov:** teraz viac, aspoň 5 týždenne, kým ich na profile nebude 50 – 100. Až potom 3 týždenne.
+- **Chybný zverejnený príspevok na IG čo najskôr zmazať** a dať opravenú verziu. Na TikToku ho skryť („Len ja“) a naplánovať opravené video.
+
 Cieľ: rast sledovateľov, neskôr klienti pre osobného trénera. Všetko ZADARMO (nič plateného).
-Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týždeň však posiela náhľady na schválenie (postup nižšie).
+Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026). Náhľady dostáva len na vedomie, nič neschvaľuje (16. 12. 2026).
 
 ## Obsah
 - Jazyk: slovenčina, bez gramatických chýb.
@@ -48,11 +89,11 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týžde�
   (príklad: brušáky SPAĽUJÚ kalórie ako každý pohyb, ale tuk neubúda len z brucha – ubúda z celého tela). Nesľubovať výsledky („o 2 týždne…“).
   Pri výživových hodnotách písať „približne“ a „hodnoty sú orientačné“. Pri receptoch hodnoty prepočítať zo surovín.
 - Príspevky sú anonymné: žiadne meno, mesto, gym, ponuka konzultácie ani kontakt. Pätička: vľavo „Osobný tréner“, vpravo @trenujsrozumom (HANDLE v nastroje/gen.py).
-- Účet ako celok nie je tajný: Marekov súkromný účet @marek6311 odkazoval v bio na @marek63111 (dec 2026) – po premenovaní treba odkaz zmeniť na @trenujsrozumom. Prepojenie s Marekom len cez profil, nie v jednotlivých príspevkoch.
+- Účet ako celok nie je tajný: Marek má odkaz na tento profil na svojom osobnom účte (potvrdil 16. 12. 2026). Na profile @trenujsrozumom ani v príspevkoch meno zatiaľ nechce.
 - Účet je LEN o fitness (tvorbu webov sem nemiešať – tú Marek propaguje cez svoj web a iné kanály).
 - Žiadne hashtagy s mestom (#zlatemoravce, #nitra ...). **Najviac 5 hashtagov** (limit Instagramu od 12/2025).
-- **5 príspevkov týždenne (po – pi): 4 vzdelávacie + 1 ľahší.** Platí od 7. 12. 2026 (Marekovo rozhodnutie, plán nemeniť podľa pocitu,
-  upravovať len podľa štatistík, najskôr po 4 – 6 týždňoch).
+- **5 príspevkov týždenne (po – pi): 4 vzdelávacie + 1 ľahší.** Platí od 7. 12. 2026, potvrdené 16. 12. 2026: viac príspevkov na začiatku,
+  3 týždenne až keď ich bude na profile 50 – 100.
   - Vzdelávacie: technika cvikov (séria „Robíš X takto?“ / chyby a opravy), mýty vs. fakty, strava a recepty s bielkovinami,
     rady pre začiatočníkov. Orientačný mix týždňa: 2× technika/tréning, 1× mýtus, 1× strava/recept + 1 ľahší.
   - Ľahší príspevok musí mať aj konkrétnu, užitočnú radu (napr. „Vianoce: plán vs. realita“ + tipy na sviatky).
@@ -64,7 +105,7 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týžde�
 - Žiadne cudzie memy/obrázky ani postavy chránené autorským právom – len vlastné grafiky a ilustrácie.
 - Neopakovať témy – pozri ZOZNAM_TEM.md.
 
-## Povinná kontrola faktov (pred odoslaním Marekovi) – omyl si nemôžeme dovoliť
+## Povinná kontrola faktov (pred nahraním) – omyl si nemôžeme dovoliť
 Úloha beží často bez Mareka a nevieme zaručiť najvyššiu úroveň rozmýšľania, preto je táto kontrola povinná pri KAŽDOM príspevku:
 1. Vypíš si každé faktické tvrdenie zo snímok aj popisku zvlášť a pri každom si polož otázku: „Platí to vždy a pre každého?“
    Ak nie úplne, preformuluj opatrnejšie („väčšinou“, „pomáha“, „približne“) alebo tvrdenie vyhoď.
@@ -107,6 +148,13 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026) – každý týžde�
      NEPÍSAŤ uhol zadného kolena (Cleveland Clinic uvádza 45°, iní 90°), „koleno nesmie za špičku“ ani uhol trupu – zdroje sa nezhodujú.
    - Pohyb: aj trochu pohybu je lepšie ako nič (WHO 2020, ODPHP); posilňovanie aspoň 2× týždenne (WHO, ODPHP, NHS), začiatočník 2 – 3× (ACSM 2009).
      Sila rastie skôr (2 – 4 týždne), viditeľné zmeny zvyčajne týždne až mesiace (Harvard 8 – 12 týždňov, Cleveland pár mesiacov, Peloton 4 – 12 týždňov).
+   Overené 16. 12. 2026 (detail v kontrola/2026-12-v11.md):
+   - Kľuky, prechod na nižšiu oporu: keď zvládneš 3 série po 12 čistých opakovaní (NASM 12 – 15, GetFitCraft 3 × 10 – 12, Well+Good 3 × 15). Nepísať termíny.
+   - Ľahšia vs. ťažšia váha v číslach (Schoenfeld a kol. 2017, metaanalýza 21 štúdií, série do vyčerpania): svaly +7,0 % vs. +8,3 % (rozdiel nevýznamný),
+     1RM +28,0 % vs. +35,4 % (významný).
+   - Rozcvička spolu asi 10 – 20 min (všeobecná 5 – 10 + špecifická 8 – 12 podľa Human Kinetics/EuropeActive; Breaking Muscle 10 – 20).
+   - Moč červený alebo tmavohnedý, ak nie je z jedla či liekov → k lekárovi (Harvard, Brown University Health, UCI Health, Mayo, Cleveland).
+   - Vlašské orechy: 28 g = 14 polovičiek (USDA). Jemný (roztierateľný) polotučný tvaroh 90 – 95 kcal a 10 – 10,2 g bielkovín na 100 g (Milko, Pilos, Madeta).
    Slová „ideálne“, „najlepšie“, „vždy“ len s dôkazom (napr. nie „ideálne po tréningu“ pri bežnom jedle – rozhoduje hlavne denný príjem).
 5. Na koniec si prečítaj celý príspevok ešte raz ako prísny tréner a hľadaj chybu. Pri akejkoľvek pochybnosti radšej jednoduchšia, istá téma.
 V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
@@ -116,6 +164,7 @@ V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
   typy snímok: cover, recipe_cover, item, compare, compare_side, listok, ingredients, steps, values, versus, split, statement, cta.
 - Ilustrácie (postavičky, cviky, jedlo, ikony) sú vlastné SVG v `nastroje/kresby.py` – pri nových témach dokresliť, čo treba.
 - Farby ako web: pozadie #080807, krémová #f3efe4, zlatá #f2c14e. NIKDY červená. Písmo Archivo (súbory v nastroje/fonts, OFL).
+- Po vykreslení spustiť `python3 nastroje/kontrola_riadkov.py PREFIX …` (hlási predložky na konci riadka a osamotené slová, má vyjsť „nálezy: 0“).
 - `render()` hlási „!! PRETEKÁ“, ak sa obsah nezmestí – vtedy zmenšiť text/ilustráciu. Vždy si pozrieť vykreslenie (diakritika, prekrývanie).
 - Na IG ukladať ako JPG (quality 93, subsampling 0) do priečinka RRRR-MM-…/ (verejné URL raw.githubusercontent.com/Marek63111/ig-obsah/main/...).
 - Starý dizajn (limetka) je v nastroje/gen_stary.py – už nepoužívať.
@@ -123,11 +172,15 @@ V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 ## TikTok
 - TikTok dostáva VIDEÁ, nie obrázky. Postup: obálky bez šípky „Potiahni“ cez `gen.render(VYSTUP, None, only_first=True, swipe=False)`,
   k nim ostatné snímky, potom `python3 nastroje/video.py PRIECINOK PREFIX tiktok/RRRR-MM-…/PREFIX.mp4 HUDBA`.
+- **Čas snímky podľa čítania (od 16. 12. 2026):** video.py ráta 18 znakov za sekundu + 1 s z PREFIX-znaky.json, ktorý vytvorí gen.py pri vykreslení. Ten súbor musí
+  byť v priečinku spolu s obrázkami. Predtým mala každá snímka 3,6 s a dlhší text sa nedal prečítať. Vychádza 40 – 70 s na video, neskracovať.
 - Hudba je vlastná (`nastroje/hudba.py` → nastroje/hudba/energia|chill|drive.m4a). Humor: drive/energia, technika: energia, mýty a recepty: chill.
 - Instagram zostáva pri obrázkoch (Marekovo rozhodnutie, dec 2026).
 - Od dávky 18. 12. dostáva TikTok tie isté príspevky ako Instagram (rovnaký pomer 4 + 1). Už naplánované humorné videá na TikToku ostali.
 - Stará TikTok „Tvarohová miska“ zo 7. 12. (nesprávnych 35 g) už na TikToku nie je (8. 12. ju TikTok Studio neukazuje).
   Opravené video tiktok/2026-12-v3/03-tvarohova-miska.mp4 je naplánované na 20. 12.
+- 16. 12. 2026 skryté („Len ja“) na TikToku: palacinky, kľuky, drep, Vianoce, Pondelok vs. piatok, 4 typy ľudí (chyby, starý názov účtu alebo čistý humor).
+  Verejné ostali „Koľko bielkovín“ a „Jedlo po 18:00“. Zobrazenia všetkých videí sú zatiaľ 0, príčina neznáma.
 - Stará TikTok „Brušáky“ zo 6. 12. (menej presná veta o tuku) je od 8. 12. skrytá („Len ja“). Opravené video
   tiktok/2026-12-v5/02-mytus-brusaky.mp4 je naplánované na št 10. 12. o 19:41. Skryté videá mazať len na Marekov výslovný pokyn.
 - Súkromie zverejneného videa: TikTok Studio → Príspevky (tiktok.com/tiktokstudio/content), tlačidlo v stĺpci „Súkromie“.
@@ -137,13 +190,13 @@ V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 Marek dal na účet voľnú ruku („celý IG je na tebe“) a chce ho nechať bežať aj 10+ dní bez otvárania.
 Preto týždenná úloha príspevky po povinnej kontrole faktov rovno naplánuje a Marekovi pošle náhľady na dodatočnú kontrolu.
 1. Najprv v Bufferi skontrolovať KONCEPTY (status draft) z minulých týždňov, ktoré sa nezmestili – naplánovať ich ako prvé (addToQueue).
-2. Pripraviť 5 nových príspevkov (gen.py), prejsť povinnú kontrolu faktov, pozrieť každé vykreslenie, nahrať obrázky aj TikTok videá do repozitára
+2. Pripraviť 5 nových príspevkov (gen.py), prejsť povinnú kontrolu faktov a pravidlo REÁLNY ČAS A USKUTOČNITEĽNOSŤ, pozrieť každé vykreslenie, nahrať obrázky aj TikTok videá do repozitára
    a overiť verejné URL.
 3. V Bufferi (organizácia „My organization“ 6b1158f3accf0650ff8b4bc5) ich naplánovať do frontu (addToQueue, schedulingType automatic)
    pre Instagram (kanál 6b11766d8541f09ecb302dc4, metadata instagram type post, shouldShareToFeed true, obrázky s altText) aj TikTok
    (kanál 6b117e418541f09ecb309fba, metadata tiktok title, jeden asset typu video s url na .mp4 a thumbnailOffset 1000).
    Bezplatný Buffer: max 10 naplánovaných na kanál – čo sa nezmestí, uložiť ako koncept (saveToDraft) a naplánovať pri ďalšom behu.
-4. Poslať Marekovi náhľady, popisky, termíny a pri každom príspevku jednou vetou, čo bolo overené. Ak napíše zmenu, upraviť ešte pred zverejnením.
+4. Poslať Marekovi krátku správu na vedomie: náhľady, termíny a pri každom príspevku jednou vetou, čo bolo overené. Schválenie nežiadať. Ak napíše zmenu, upraviť ešte pred zverejnením.
 5. Doplniť témy do ZOZNAM_TEM.md a pushnúť.
 
 ## Prístupy (7. 12. 2026)
@@ -170,4 +223,12 @@ Preto týždenná úloha príspevky po povinnej kontrole faktov rovno naplánuje
   znova v novom dizajne. „Pondelok vs. piatok“ a „Toto alebo toto?“ na IG nahradené príspevkami o bielkovinách a pre začiatočníkov.
 - Prístup: Instagram ide spravovať vo vstavanom prehliadači aplikácie Claude (Chrome „Claude test“ Instagram nenačíta).
 - Príbehy (stories) zatiaľ NEPRIDÁVAŤ – Marek ich chce až neskôr (rozhodnutie 5. 12. 2026). Highlighty (Cviky, Strava, Mindset …) až keď bude dosť obsahu. Darčeky za sledovanie (napr. plán zadarmo) až pri 30–50 príspevkoch.
-- Plán nemeniť: 5 príspevkov týždenne, 4 vzdelávacie + 1 ľahší s radou. Január = témy k novoročným predsavzatiam, formát rovnaký.
+- Plán: 5 príspevkov týždenne (4 vzdelávacie + 1 ľahší s radou), kým nebude 50 – 100 príspevkov, potom 3. Január = témy k novoročným predsavzatiam, formát rovnaký.
+- 16. 12. 2026 (Marek: „Určite zmaž zlé príspevky“): z IG zmazaných 6 príspevkov. Obnoviteľné v aplikácii v „Nedávno odstránené“ do ~15. 1. 2027:
+  - Ovsené palacinky: nereálny čas 15 min, 150 g bielok. Nevracať ani neopravovať, nový recept len podľa pravidla o reálnom čase.
+  - Tvarohová miska: sľubovala 3 minúty a radila mrazené ovocie bez prevarenia. Opravená.
+  - Robíš drep takto?: starý názov @marek63111 na každej snímke, „vidím najčastejšie“. Opravený.
+  - Spaľujú brušáky…: starý názov, čiara schovaná pod postavou. Opravený.
+  - Koľko bielkovín: nespisovné „prebraj s lekárom“, jednotky veľkými písmenami. Opravený.
+  - Robíš kľuky takto?: nereálne „každý týždeň o kúsok nižšie“, krížik cez hlavu. Opravený.
+  Opravené verzie sú v 2026-12-v11/, termíny v ZOZNAM_TEM.md. Na IG ostali „Začínaš v gyme?“ a „Jedlo po 18:00“.

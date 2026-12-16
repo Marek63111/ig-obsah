@@ -11,7 +11,7 @@
 1. 3 chyby pri kľukoch (padajú boky, lakte do strán, polovičný pohyb) – kolotoč
 2. Anketa „Toto alebo toto?“ (ráno/večer, voľné váhy/stroje, hudba/podcast, nohy/kardio) – kolotoč, zábava (na IG nahradená, ostala len na TikToku)
 3. Mýtus: po šiestej (18:00) sa nemá jesť
-4. Recept: ovsené palacinky so skyrom (~45 g bielkovín)
+4. Recept: ovsené palacinky so skyrom (~45 g bielkovín) – ZMAZANÉ 16. 12. (nereálnych 15 minút), nevracať
 5. Vianoce: plán vs. realita – zábava
 
 ## Poznámka (5. 12. 2026)
@@ -32,3 +32,23 @@ Zmazané z IG: 3 chyby pri drepe (starý dizajn), 4 typy ľudí v gyme. Nové (2
 4. 16-rozcvicka – Ako sa rozcvičiť (5 – 10 min ľahký pohyb, dynamické cviky, rozcvičovacie série; dlhý strečing nad 60 s na koniec), IG 23. 12., TikTok koncept
 5. 17-vyhovorky – ľahší: Výhovorky, ktoré poznáme (nemám čas, zima a tma, od pondelka, nevidím výsledky) + riešenia, IG 24. 12., TikTok koncept
 Poznámka: TikTok koncept „Toto alebo toto?“ (čistá anketa bez rady) ostáva v konceptoch – podľa pravidiel ho neplánovať.
+
+## 16. 12. 2026 – opravená dávka (2026-12-v11/, TikTok videá tiktok/2026-12-v11/, kontrola/2026-12-v11.md)
+Marek našiel nezmysel v palacinkách. Z IG zmazaných 6 príspevkov, 5 sa vracia opravených, naplánované sú opravené v obrázkoch aj textoch.
+
+| Príspevok | Instagram | TikTok |
+|---|---|---|
+| 10-drep | 16. 12. večer | 17. 12. 19:32 |
+| 03-tvarohova-miska | 17. 12. 10:04 | 19. 12. 19:32 |
+| 02-mytus-brusaky | 17. 12. 19:04 | 20. 12. 9:12 |
+| 13-vypady | 18. 12. 7:21 | 21. 12. 9:03 |
+| 12-ako-zacat | zverejnené 14. 12. (ostáva) | 18. 12. 20:35 |
+| 11-bielkoviny | 19. 12. 10:12 | zverejnené 15. 12. (ostáva) |
+| 05-kluky | 20. 12. 18:34 | koncept |
+| 14-mytus-rysovanie | 21. 12. 20:45 | 22. 12. 7:03 |
+| 15-voda | 22. 12. 19:30 | 25. 12. 20:35 |
+| 16-rozcvicka | 23. 12. 18:49 | 26. 12. 19:32 |
+| 09-vianoce-plan-realita | 24. 12. 10:04 | 23. 12. 18:12 |
+| 17-vyhovorky | 3. 1. 2027 18:34 (pred prvým pondelkom) | 3. 1. 2027 9:12 |
+
+Ďalší beh (pia 18. 12.): nové témy na 25. 12. – 31. 12. Prvý voľný termín je 25. 12. ráno, dať tam niečo sviatočné a ľahké. Výhovorky nechať na 3. 1.

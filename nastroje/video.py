@@ -4,12 +4,13 @@ Použitie: python3 video.py PRIECINOK PREFIX VYSTUP.mp4 [HUDBA]
   napr.   python3 video.py ../2026-12-v2 05-kluky ../tiktok/2026-12-v2/05-kluky.mp4 energia
   HUDBA = energia | chill | drive (súbory v nastroje/hudba, vlastná hudba z hudba.py); bez nej sa vyberie podľa názvu.
 
-- Kolotoč (viac snímok): každá snímka ~3,5 s, plynulé prelínanie, jemné priblíženie.
+- Kolotoč (viac snímok): čas snímky podľa dĺžky textu (PREFIX-znaky.json z gen.py), aby ho bežný človek stihol prečítať
+  (od 16. 12. 2026; predtým mala každá snímka 3,6 s a dlhšie texty sa nedali prečítať). Plynulé prelínanie, jemné priblíženie.
 - Jedna grafika: ~9 s (aby sa dal prečítať celý text), pomalé priblíženie.
-- Hore limetkový ukazovateľ priebehu (koľko snímok ešte ostáva).
+- Hore zlatý ukazovateľ priebehu (koľko snímok ešte ostáva).
 Hudba je vlastná (nastroje/hudba.py), cudziu nepoužívame – TikTok by ju mohol stlmiť.
 """
-import glob, os, subprocess, sys, zlib
+import glob, json, os, subprocess, sys, zlib
 from PIL import Image, ImageDraw
 
 W, H, FPS = 1080, 1920, 30
@@ -20,10 +21,20 @@ FADE = 0.45          # s prelínania medzi snímkami
 ZOOM = 0.035         # o koľko sa snímka priblíži počas zobrazenia
 
 
-def slide_times(n):
+CITANIE = 18          # znakov za sekundu – pohodlné čítanie textu na obrazovke (titulky mávajú 15 – 20)
+
+
+def slide_times(n, znaky=None):
+    """Čas každej snímky. znaky = počet znakov textu na snímkach; bez nich pevný čas."""
     if n == 1:
         return [9.0]
-    return [3.0] + [3.6] * (n - 1)   # titulná snímka kratšia
+    if not znaky or len(znaky) != n:
+        return [3.0] + [6.0] * (n - 1)
+    t = [1.0 + z / CITANIE for z in znaky]
+    t = [min(max(x, 4.0), 15.0) for x in t]
+    t[0] = min(max(1.0 + znaky[0] / CITANIE, 3.0), 5.0)     # obálka: rýchly začiatok
+    t[-1] = min(t[-1], 5.0)                                 # záverečná výzva netreba čítať celú
+    return [round(x, 1) for x in t]
 
 
 def frame(img, t_local, dur):
@@ -43,7 +54,8 @@ def main(folder, prefix, out, hudba=None):
     imgs = [Image.open(f).convert("RGB").resize((1080, 1350)) for f in files]
     if len(imgs) > 1 and "tyzden" in folder:   # starý dizajn: skryť „Potiahni →“ (nový dizajn má na to samostatnú obálku bez šípky)
         ImageDraw.Draw(imgs[0]).rectangle((700, 1195, 1080, 1290), fill=BG)
-    durs = slide_times(len(imgs))
+    jz = os.path.join(folder, f"{prefix}-znaky.json")
+    durs = slide_times(len(imgs), json.load(open(jz)) if os.path.exists(jz) else None)
     starts = [sum(durs[:i]) for i in range(len(durs))]
     total = sum(durs)
     y0 = (H - 1350) // 2
@@ -95,7 +107,7 @@ def main(folder, prefix, out, hudba=None):
         ff.stdin.write(canvas.tobytes())
     ff.stdin.close()
     ff.wait()
-    print(f"{out}: {len(imgs)} snímok, {total:.1f} s, hudba: {hudba}")
+    print(f"{out}: {len(imgs)} snímok, {total:.1f} s {durs}, hudba: {hudba}")
 
 
 if __name__ == "__main__":
