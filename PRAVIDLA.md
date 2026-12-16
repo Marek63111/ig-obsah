@@ -146,6 +146,9 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026). Náhľady dostáva 
    ovplyvňujú hlavne gény, pohlavie a vek (nie „len genetika“).
    Načasovanie jedla: pri rovnakých kalóriách rovnaké chudnutie pri veľkých raňajkách aj večeri (Ruddick-Collins 2022), neskoré jedenie
    však zvyšuje hlad (Vujović 2022) → „rozhoduje hlavne denný príjem a výdaj, čas je druhoradý“ je správne; netvrdiť, že čas nehrá rolu.
+   Doplnené 16. 12.: viac jedla skôr cez deň pri diéte = o 1 – 2 kg viac schudnuté (Liu 2024: −1,75 kg, 4 štúdie, nízka istota; Young 2022: −1,23 kg, 9 štúdií),
+   bez rozdielu Fong 2017 a Ruddick-Collins 2022 → nepísať „telo nepozerá na hodinky“, ale „na čase trochu záleží“. Vynechané jedlo cez deň nemusí viesť k prejedaniu
+   večer (BMJ 2019) → netvrdiť to. Jedenie pri TV mierne zvyšuje príjem (metaanalýzy 2025 a 2026). Chipsy 500 – 550 kcal na 100 g, pivo alebo kola 0,5 l asi 200 kcal.
    Hlad a prejedanie: dôkazy sú zmiešané (hlad len mierne predpovedá, koľko zješ) → písať „ľahšie sa prejedáš“, nie „prejedáš sa viac“.
    Tréning: ACSM (2009, 2026) – každú veľkú svalovú skupinu aspoň 2× týždenne; začiatočník 2 – 3 tréningy celého tela, medzi nimi deň
    voľna. Spánok: dospelí 7 a viac hodín (AASM/SRS 2015). Viditeľné zmeny z tréningu: zvyčajne týždne až mesiace (6 – 12 týždňov).

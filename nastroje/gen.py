@@ -173,11 +173,11 @@ def listok(label, title, rows, title_size=108, outro=""):
     return dict(inner=inner, ghost="")
 
 
-def statement(label, title, text, illus="", illus_h=470, title_size=124, ghost_word="", extra=""):
+def statement(label, title, text, illus="", illus_h=470, title_size=124, ghost_word="", extra="", pred=""):
     ill = f'<div class="illus" style="height:{illus_h}px;margin-top:20px">{illus}</div>' if illus else ""
     inner = f"""<div class="lbl" style="color:var(--gold);margin-top:30px">{label}</div>
-<h2 class="h" style="font-size:{title_size}px;margin-top:10px">{title}</h2>{ill}
-<p class="sub" style="margin-top:26px">{text}</p><div style="flex:1"></div>{extra}"""
+<h2 class="h" style="font-size:{title_size}px;margin-top:10px">{title}</h2>{ill}{pred}
+<p class="sub" style="margin-top:{44 if pred else 26}px">{text}</p><div style="flex:1"></div>{extra}"""
     return dict(inner=inner, ghost="")
 
 
@@ -446,20 +446,34 @@ def P_anketa():
 
 def P_vecera():
     I = K.ikona2
+
+    def karta(velke, text, hl):
+        return (f'<div class="card" style="flex:1;padding:34px 26px 30px;text-align:center;{"border-color:var(--goldline)" if hl else ""}">'
+                f'<div class="h" style="text-transform:none;font-size:104px;color:var({"--gold" if hl else "--ink"})">{velke}</div>'
+                f'<div style="font-size:33px;line-height:1.3;margin-top:18px;color:var(--ink2)">{text}</div></div>')
+
+    cas = ('<div style="display:flex;gap:22px;margin-top:44px">'
+           + karta("1 – 2 kg", "o toľko viac schudli tí, čo pri diéte jedli viac skôr cez deň", True)
+           + karta("≈ 0 kg", "iné štúdie medzi skorším a neskorším jedením rozdiel nenašli", False) + "</div>")
+    zdroj = lambda t: f'<div class="lbl" style="color:var(--ink3);font-size:22px;margin:6px 0 20px;letter-spacing:.06em">{t}</div>'
     return dict(tag="Mýtus alebo fakt?", slides=[
-        cover('Jedlo po 18:00<br><span class="g">sa mení na tuk?</span>', 'Mýtus, kvôli ktorému veľa ľudí večer zbytočne hladuje.',
-              K.hodiny18(), title_size=132, illus_h=470),
-        statement("Odpoveď", 'Telo nepozerá<br><span class="g">na hodinky</span>',
-                  'O chudnutí rozhoduje hlavne to, koľko za celý deň zješ a koľko vydáš. Hodina, kedy si dáš večeru, je až druhoradá.',
-                  K.vahy(), illus_h=430, title_size=130),
-        listok("Kde je skutočný problém", 'Večer ťa<br><span class="g">zradí skôr toto</span>', [
-            (I("tv"), "Ujedanie pri telke", "Jedlo z nudy, nie z hladu."),
-            (I("cips"), "Sladkosti a chipsy", "Pár hrstí a máš kalórie ako za celú večeru."),
-            (I("hodiny"), "Hladovka cez deň", "Večer ťa potom hlad ľahko prevalcuje.")], title_size=112),
+        cover('Jedlo po 18:00<br><span class="g">sa mení na tuk?</span>', 'Čo o neskorej večeri hovoria štúdie.',
+              K.hodiny18(), title_size=132, illus_h=490),
+        statement("Odpoveď", 'Telo takú<br><span class="g">hodinu nemá</span>',
+                  'O chudnutí rozhoduje hlavne to, koľko za celý deň zješ a vypiješ a koľko energie vydáš. O 18:00 sa v tele nič neprepne.',
+                  K.vahy(), illus_h=450, title_size=130),
+        statement("Ale pozor", 'Na čase<br><span class="g">trochu záleží</span>',
+                  'Rozdiel je malý a dôkazy nie sú silné. Pri neskorom jedení však býva počas dňa väčší hlad.',
+                  "", title_size=130, extra=zdroj("Zdroje: Liu 2024, Young 2022 · bez rozdielu: Fong 2017, Ruddick-Collins 2022"), pred=cas),
+        listok("Kde býva problém", 'Večer ťa<br><span class="g">zradí skôr toto</span>', [
+            (I("tv"), "Jedenie pri telke", "Keď nesleduješ, koľko ješ, ľahko zješ viac."),
+            (I("cips"), "Chipsy", "100 g má asi 530 kcal, skoro ako celá večera."),
+            (I("krigel"), "Pivo a sladené nápoje", "Pol litra má asi 200 kcal.")], title_size=112,
+            outro=zdroj("Hodnoty sú orientačné, líšia sa podľa výrobku.")),
         statement("Čo s tým", 'Večer pokojne<br><span class="g">jedz</span>',
-                  'Daj si normálnu porciu s bielkovinami a zeleninou. Ak ti neskoré jedlo zhoršuje spánok, posuň večeru&nbsp;skôr.',
+                  'Daj si normálnu porciu s bielkovinami a zeleninou. Väčšie jedlo zjedz radšej 2 – 3 hodiny pred spaním, aby ti nerušilo spánok.',
                   "", title_size=150,
-                  extra=f'<div class="illus" style="height:250px">{K.ikony_rad(["tanier", "spanok", "hodiny"], 90)}</div><div style="height:60px"></div>'),
+                  extra=f'<div class="illus" style="height:250px">{K.ikony_rad(["tanier", "hodiny", "spanok"], 90)}</div><div style="height:60px"></div>'),
         cta('Pošli to<br><span class="g">tomu, kto</span><br>večer hladuje', [
             ("poslat", "Pošli mu to, nech sa nemusí trápiť"),
             ("ulozit", "Ulož si to na neskôr"),

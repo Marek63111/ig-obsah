@@ -627,8 +627,8 @@ def hodiny18():
         a = math.radians(i * 30)
         o += ln(300 + 140 * math.sin(a), 230 - 140 * math.cos(a), 300 + 156 * math.sin(a), 230 - 156 * math.cos(a), INK3 if i % 3 else INK, 8)
     o += ln(300, 230, 300, 108, INK, 12) + ln(300, 230, 300, 312, GOLD, 18) + ci(300, 230, 16, GOLD)
-    o += tx(300, 470, "18:00", 90, GOLD, 900)
-    return svg("90 40 420 460", o)
+    o += tx(300, 494, "18:00", 90, GOLD, 900)
+    return svg("90 40 420 480", o)
 
 
 def kalendar(vsetko=True, mesiac="DECEMBER", prvy=1, dni=31, den=None):
@@ -743,6 +743,11 @@ def ikona2(nazov, c=GOLD, w=10):
         o += f'<path d="M132,102 Q166,100 160,128 Q154,150 128,148" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round"/>'
         for x in (70, 104):
             o += f'<path d="M{x},62 q-12,-14 0,-26 q10,-12 0,-24" fill="none" stroke="{c}" stroke-width="{w*.8}" stroke-linecap="round"/>'
+    elif nazov == "krigel":                      # pohár s uchom – pivo alebo sladený nápoj
+        o += f'<path d="M40,56 L132,56 L126,176 L46,176 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
+        o += f'<path d="M132,82 L152,82 Q170,82 170,100 L170,126 Q170,146 150,146 L128,146" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round"/>'
+        o += f'<path d="M34,52 Q34,28 58,30 Q70,14 88,26 Q106,14 118,30 Q140,30 138,52 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
+        o += ln(70, 84, 72, 150, c, w * .8) + ln(102, 84, 100, 150, c, w * .8)
     elif nazov == "fazula":
         o += f'<path d="M26,100 Q32,176 100,176 Q168,176 174,100 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
         for (x, y) in ((62, 86), (88, 78), (114, 82), (140, 88), (76, 62), (104, 58), (128, 64), (100, 38)):
@@ -750,18 +755,21 @@ def ikona2(nazov, c=GOLD, w=10):
     return svg("0 0 200 200", o)
 
 
-def vahy():
-    """Rovnováha: príjem (tanier) vs. výdaj (beh)."""
-    o = ln(300, 120, 300, 470, INK, 14) + rr(210, 466, 180, 24, 10, INK)
-    o += f'<g transform="rotate(-6 300 130)">' + ln(80, 130, 520, 130, INK, 14)
-    for x in (110, 490):
-        o += ln(x, 130, x - 60, 250, INK3, 4) + ln(x, 130, x + 60, 250, INK3, 4)
-        o += f'<path d="M{x-80},250 Q{x},300 {x+80},250 Z" fill="{CARD2}" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>'
-    o += '</g>'
-    o += ci(300, 122, 18, GOLD)
-    o += f'<svg x="40" y="140" width="140" height="140" viewBox="0 0 200 200">{ikona2("tanier")[ikona2("tanier").index(">")+1:-6]}</svg>'
-    o += f'<svg x="420" y="100" width="140" height="140" viewBox="0 0 200 200">{ikona2("beh")[ikona2("beh").index(">")+1:-6]}</svg>'
-    o += tx(110, 360, "ZJEŠ", 46, INK, 900) + tx(490, 330, "VYDÁŠ", 46, INK, 900)
+def vahy(sklon=7):
+    """Rovnováha: príjem (tanier) vs. výdaj (beh). sklon > 0 – ťažšia je strana VYDÁŠ (chudnutie), sklon < 0 – ZJEŠ, 0 – rovnováha.
+    Misky visia z ramena zvislo, ikony stoja na miske."""
+    cx, cy, r = 300, 118, 205
+    a = math.radians(sklon)
+    o = ln(cx, cy, cx, 470, INK, 14) + rr(cx - 90, 466, 180, 24, 10, INK)
+    kon = [(cx - r * math.cos(a), cy - r * math.sin(a)), (cx + r * math.cos(a), cy + r * math.sin(a))]
+    o += ln(*kon[0], *kon[1], INK, 14) + ci(cx, cy, 18, GOLD)
+    for (x, y), ik, lbl in zip(kon, ("tanier", "beh"), ("ZJEŠ", "VYDÁŠ")):
+        py = y + 196                                                            # okraj misky
+        o += ln(x, y, x - 76, py, INK3, 4) + ln(x, y, x + 76, py, INK3, 4)
+        inner = ikona2(ik); inner = inner[inner.index(">") + 1:-6]
+        o += f'<svg x="{x-52}" y="{py-106}" width="104" height="104" viewBox="0 0 200 200">{inner}</svg>'
+        o += f'<path d="M{x-92},{py} Q{x},{py+58} {x+92},{py} Z" fill="{CARD2}" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>'
+        o += tx(x, py + 88, lbl, 44, INK, 900)
     return svg("0 60 600 450", o)
 
 

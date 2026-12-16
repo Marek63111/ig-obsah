@@ -38,7 +38,7 @@ Marek našiel nezmysel v palacinkách. Z IG zmazaných 6 príspevkov, 5 sa vraci
 
 | Príspevok | Instagram | TikTok |
 |---|---|---|
-| 10-drep | 16. 12. večer | 17. 12. 19:32 |
+| 10-drep | zverejnené 16. 12. 21:14 | 17. 12. 19:32 |
 | 03-tvarohova-miska | 17. 12. 10:04 | 19. 12. 19:32 |
 | 02-mytus-brusaky | 17. 12. 19:04 | 20. 12. 9:12 |
 | 13-vypady | 18. 12. 7:21 | 21. 12. 9:03 |
@@ -52,3 +52,6 @@ Marek našiel nezmysel v palacinkách. Z IG zmazaných 6 príspevkov, 5 sa vraci
 | 17-vyhovorky | 3. 1. 2027 18:34 (pred prvým pondelkom) | 3. 1. 2027 9:12 |
 
 Ďalší beh (pia 18. 12.): nové témy na 25. 12. – 31. 12. Prvý voľný termín je 25. 12. ráno, dať tam niečo sviatočné a ľahké. Výhovorky nechať na 3. 1.
+
+**Ostáva dokončiť (št 17. 12.):** 07-mytus-vecera – zverejniť novú verziu a starú na IG zmazať, na TikToku starú skryť a novú dať do konceptov.
+11-bielkoviny na TikToku – staré video („bežné odporúčanie 0,8“) skryť, nové (Buffer asset 6b22f35c80c94c2a626e0d3f) dať do konceptov. Kým staré nie sú skryté, koncepty nerobiť.
