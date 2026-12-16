@@ -1,6 +1,23 @@
 # Pravidlá pre príspevky (Instagram trenujsrozumom – do 8. 12. 2026 marek63111, TikTok marek631111)
 
-Najdôležitejšie tri časti: VEĽKÉ PRAVIDLO (fakty) · REÁLNY ČAS A USKUTOČNITEĽNOSŤ · PREVÁDZKA ÚČTU. Pred každým behom prečítať celé.
+Najdôležitejšie štyri časti: BRÁNA PRED NAHRATÍM · VEĽKÉ PRAVIDLO (fakty) · REÁLNY ČAS A USKUTOČNITEĽNOSŤ · PREVÁDZKA ÚČTU.
+Pred každým behom prečítať celé.
+
+## ⛔ BRÁNA PRED NAHRATÍM (16. 12. 2026) – kým nesedí všetkých 8 bodov, nič sa nenahráva ani neplánuje
+Marek, 16. 12.: „Vždy pozeraj čo najviac zdrojov … aby boli naše informácie čo najpresnejšie. Pouč sa aj z dnešných chýb, prečo musíme mazať príspevky.“
+**Prečo sme v ten deň zmazali 6 príspevkov:** (a) overovalo sa len to, čo vyzeralo ako fakt (kalórie, bielkoviny), ale nie čas, náradie, zvyšky, bezpečnosť
+ani obrázok; (b) chyba z prvej verzie sa prenášala ďalej, lebo „to už bolo overené“; (c) text vznikol z pamäti a zdroje sa hľadali až potom;
+(d) kontroloval ten, kto to písal. Nezávislá kontrola našla v už „hotovej“ dávke ďalšie 4 chyby a 8 rizík.
+1. **Najprv zdroje, až potom text.** Témy, čísla aj postup vychádzajú z toho, čo sa našlo, nie z pamäti.
+2. **Každá veta je tvrdenie.** Do kontrola/PRIECINOK.md vypísať KAŽDÚ vetu zo snímok, popisku aj TikToku a ku každej: aspoň 3 nezávislé zdroje (radšej viac),
+   čo hovoria protichodné zdroje, výsledok. Veta bez záznamu nejde von. (Prázdne môžu ostať len výzvy ako „Ulož si to“.)
+3. Za tvrdenie sa ráta aj to, čo vyzerá ako ozdoba: „za 15 minút“, „stačí“, „hneď“, „jednoduché“, „bez varenia“, „najčastejšie“, „každý týždeň“, počet kusov,
+   náradie aj to, čo ukazuje obrázok.
+4. **Prejsť príspevok ako človek, ktorý to robí prvýkrát** a nič nemá pripravené: rozpis v minútach, čo mu chýba, čo mu ostane, kde sa pomýli, čo sa mu môže stať.
+5. **Staršie neznamená overené.** Pri každom opätovnom použití alebo úprave príspevku overiť znova celý, nielen zmenenú vetu.
+6. **Nezávislý agent**, ktorý tvorbu nevidel, hľadá chyby vo faktoch, číslach, časoch, bezpečnosti aj slovenčine. Opraviť všetko a opravené vety overiť znova.
+7. Každú snímku pozrieť v plnej veľkosti, spustiť kontrola_riadkov.py (nálezy: 0), porovnať čísla medzi snímkami, popiskom, TikTokom a alt textami.
+8. Pri akejkoľvek pochybnosti nepublikovať. Radšej o príspevok menej ako jeden, ktorý sa bude mazať.
 
 ## Meno účtu
 - 8. 12. 2026: Instagram premenovaný na @trenujsrozumom (kamarátka: „marek63111“ pôsobil ako nick). TikTok ostáva marek631111 –
@@ -54,6 +71,8 @@ Chyba 11. 12.: príspevok o vode uvádzal len EFSA (2/2,5 l), hoci americké odp
 8. Slovenčina: žiadne doslovné preklady z angličtiny („Sleduj pre ďalšie tipy“ → „Sleduj profil, pribudnú ďalšie tipy“), „tak hlboko, ako“ (nie „kým“),
    „závisí od“ (nie „rozhodujú“ bez „o“). Spisovné tvary (preber/poraď sa, nie „prebraj“; zober, nie „zobraj“; „aby boli viditeľné“, nie „aby boli vidieť“;
    prísudkové prídavné meno „je rovnobežné“). Jednopísmenové predložky (v, k, s, z, o, u, a, i) nesmú ostať na konci riadka – &nbsp;.
+   Z kontroly 16. 12.: „počítaj asi s 10 minútami“ (nie „počítaj asi 10 minút“), „rozcvičiť sa pred tréningom“, „k plochému bruchu pomôžu“ (nie „na ploché brucho
+   pomáhajú“), „pošli to kamošovi“ (nie „pošli kamošovi“), potraviny = suroviny, jedlo = hotový chod, „Sleduj ďalšie mýty“ nedáva zmysel (mýty vyvraciame).
 
 ## ⚠️ REÁLNY ČAS A USKUTOČNITEĽNOSŤ (Marek, 16. 12. 2026) – pri KAŽDOM recepte, postupe aj tréningovej rade
 Chyba 16. 12.: „Ovsené palacinky, hotové za 15 minút“. 150 g bielok znamená oddeliť 4 – 5 vajec, spolu s prípravou to trvá 25 – 40 minút.
@@ -119,7 +138,8 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026). Náhľady dostáva 
    kuracie prsia surové 22,5 g, šošovica uvarená 9 g, chipsy ≈ 536 kcal (28 g ≈ 150 kcal); vajce (≈ 50 g) ≈ 72 kcal a 6,3 g,
    stredný banán (118 g bez šupky) ≈ 105 kcal a 1,3 g. Chyba z 12/2026: miska mala 35 g namiesto ~30 g.
    Bielkoviny pri cvičení (overené 8. 12. 2026): na naberanie svalov aj pri chudnutí ≈ 1,6 – 2,2 g/kg denne (Morton 2018, Schoenfeld a Aragon 2018),
-   rozdelené do 3 – 5 jedál (ISSN: každé 3 – 4 h), rovnaké pre mužov aj ženy (rozdiely podľa pohlavia minimálne); 0,8 g/kg = bežné odporúčanie pre dospelých.
+   rozdelené do 3 – 5 jedál (ISSN: každé 3 – 4 h), rovnaké pre mužov aj ženy (rozdiely podľa pohlavia minimálne). Základ pre dospelých sa líši (overené 16. 12.): EFSA 0,83 g/kg, nové americké odporúčania
+   (január 2026) 1,2 – 1,6 g/kg, DGE pre 65+ 1,0 g/kg → vždy napísať, od koho číslo je, nie „bežné odporúčanie 0,8“.
    Brušáky: netvrdiť, že posilňovanie brucha „zvýrazní tuk“ – nie je to podložené. Platí: svaly na bruchu uvidíš, až keď ubudne tuk.
    Lokálne spaľovanie tuku: metaanalýza 2022 (13 štúdií) bez efektu, ale menšie štúdie (2021, 2023) našli malý lokálny efekt → nepísať
    absolútne „tuk sa neberie z miesta, ktoré cvičíš“, ale „nie LEN z miesta, ktoré cvičíš – ubúda z celého tela“. Kde ubudne najskôr,
@@ -133,10 +153,12 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026). Náhľady dostáva 
    Overené 11. 12. 2026 (s protichodnými zdrojmi, detail v kontrola/2026-12-v10.md):
    - Voda: odporúčania sa LÍŠIA – EFSA 2010: 2,0 l ženy / 2,5 l muži, USA (Národné akadémie 2004): 2,7 l / 3,7 l; obe sú CELKOVÁ voda
      (nápoje + jedlo, z jedla ≈ 20 %) a platia pri miernej teplote a bežnom pohybe. Nikdy neuvádzať len jedno číslo ani „vypi 2 l“.
+     Doplnené 16. 12.: ľudí zaujíma, koľko VYPIŤ, preto vždy dopísať aj to: z nápojov asi 1,6 l (EFSA) až 2,2 l (USA) ženy a 2,0 l (EFSA) až 3,0 l (USA) muži.
      Viac pri pohybe, teple, chorobe (horúčka, hnačka, vracanie); svetložltý moč = dobrý znak; ochorenie srdca, obličiek, pečene → lekár.
      Káva a čaj: zdroje sa nezhodujú (EFSA, NHS, Mayo: rátajú sa; NYP, KCH: nie celkom) → písať len „mlieko, bylinkový čaj“.
-   - Záťaž: svaly rastú podobne pri ťažkej aj ľahkej váhe (zhruba do 30 opakovaní, ≥ ~30 % 1RM), ale pri ľahkej len pri sérii až do vyčerpania
-     (Schoenfeld 2021, Iversen 2021, Lasevicius 2019, Grgic a Schoenfeld 2018); 20 % 1RM nestačí (Lasevicius 2018). Max. sila: podľa väčšiny
+   - Záťaž: svaly rastú podobne pri ťažkej aj ľahkej váhe (zhruba do 30 opakovaní, ≥ ~30 % 1RM), ale pri ľahkej len pri sérii „úplne alebo takmer do vyčerpania“
+     (Schoenfeld 2021, Iversen 2021, Lasevicius 2019, Grgic a Schoenfeld 2018; ACSM 2026: úplné vyčerpanie nie je jednoznačne potrebné, preto nepísať
+     „až do vyčerpania“); 20 % 1RM nestačí (Lasevicius 2018). Max. sila: podľa väčšiny
      štúdií viac s ťažšou váhou (jedna štúdia McMaster 2026 nenašla rozdiel). Začiatočník: 8 – 12 RM (ACSM 2009).
    - Rysovanie = svaly + málo tuku (Healthline, LiveScience, WTOP); tuk ubúda pri kalorickom deficite – menej energie z jedla AJ nápojov,
      ako vydáš (NHS, Harvard, Mayo).
@@ -150,11 +172,15 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026). Náhľady dostáva 
      Sila rastie skôr (2 – 4 týždne), viditeľné zmeny zvyčajne týždne až mesiace (Harvard 8 – 12 týždňov, Cleveland pár mesiacov, Peloton 4 – 12 týždňov).
    Overené 16. 12. 2026 (detail v kontrola/2026-12-v11.md):
    - Kľuky, prechod na nižšiu oporu: keď zvládneš 3 série po 12 čistých opakovaní (NASM 12 – 15, GetFitCraft 3 × 10 – 12, Well+Good 3 × 15). Nepísať termíny.
-   - Ľahšia vs. ťažšia váha v číslach (Schoenfeld a kol. 2017, metaanalýza 21 štúdií, série do vyčerpania): svaly +7,0 % vs. +8,3 % (rozdiel nevýznamný),
-     1RM +28,0 % vs. +35,4 % (významný).
+   - Ľahšia vs. ťažšia váha v číslach (Schoenfeld a kol. 2017, série do vyčerpania, čísla z plného textu): svaly +7,0 % vs. +8,3 % (10 štúdií, rozdiel nevýznamný),
+     1RM +28,0 % vs. +35,3 % (14 štúdií, významný). Do zdroja pod grafom písať počet štúdií, z ktorých je ten graf, nie celkových 21.
    - Rozcvička spolu asi 10 – 20 min (všeobecná 5 – 10 + špecifická 8 – 12 podľa Human Kinetics/EuropeActive; Breaking Muscle 10 – 20).
-   - Moč červený alebo tmavohnedý, ak nie je z jedla či liekov → k lekárovi (Harvard, Brown University Health, UCI Health, Mayo, Cleveland).
-   - Vlašské orechy: 28 g = 14 polovičiek (USDA). Jemný (roztierateľný) polotučný tvaroh 90 – 95 kcal a 10 – 10,2 g bielkovín na 100 g (Milko, Pilos, Madeta).
+   - Moč červený alebo tmavohnedý → čo najskôr k lekárovi, po veľmi ťažkom tréningu HNEĎ (CDC, Cleveland, Ohio State: môže to byť rabdomyolýza).
+     Nedávať podmienku „ak to nie je z jedla či liekov“, čitateľ to nevie posúdiť.
+   - Vlašské orechy: 28 g = 14 polovičiek (USDA). Polotučný roztierateľný tvaroh 90 – 95 kcal a 10 – 10,2 g bielkovín na 100 g (Milko, Pilos, Madeta).
+   - Názvy tvarohu podľa vyhlášky 213/2026 Z. z. (tuk v sušine): polotučný 15 – 38 %, nízkotučný = „jemný“ 5 – 15 %, odtučnený = „mäkký“ pod 5 %. „Jemný“ teda NIE JE
+     „hladký“. Konzistenciu písať slovom „roztierateľný“ alebo „hrudkovitý“ a nikdy „jemný polotučný“.
+   - Drep: pred zostupom nádych a spevniť brucho, pri vstávaní výdych (nie zadržiavať dych). Kľuky s oporou: stôl či lavička musia byť pevné a nehýbať sa.
    Slová „ideálne“, „najlepšie“, „vždy“ len s dôkazom (napr. nie „ideálne po tréningu“ pri bežnom jedle – rozhoduje hlavne denný príjem).
 5. Na koniec si prečítaj celý príspevok ešte raz ako prísny tréner a hľadaj chybu. Pri akejkoľvek pochybnosti radšej jednoduchšia, istá téma.
 V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
@@ -177,12 +203,10 @@ V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 - Hudba je vlastná (`nastroje/hudba.py` → nastroje/hudba/energia|chill|drive.m4a). Humor: drive/energia, technika: energia, mýty a recepty: chill.
 - Instagram zostáva pri obrázkoch (Marekovo rozhodnutie, dec 2026).
 - Od dávky 18. 12. dostáva TikTok tie isté príspevky ako Instagram (rovnaký pomer 4 + 1). Už naplánované humorné videá na TikToku ostali.
-- Stará TikTok „Tvarohová miska“ zo 7. 12. (nesprávnych 35 g) už na TikToku nie je (8. 12. ju TikTok Studio neukazuje).
-  Opravené video tiktok/2026-12-v3/03-tvarohova-miska.mp4 je naplánované na 20. 12.
+- Platné videá sú v tiktok/2026-12-v11/ (termíny v ZOZNAM_TEM.md). Staršie priečinky (v2 – v10) už nepoužívať, sú v nich chyby.
 - 16. 12. 2026 skryté („Len ja“) na TikToku: palacinky, kľuky, drep, Vianoce, Pondelok vs. piatok, 4 typy ľudí (chyby, starý názov účtu alebo čistý humor).
   Verejné ostali „Koľko bielkovín“ a „Jedlo po 18:00“. Zobrazenia všetkých videí sú zatiaľ 0, príčina neznáma.
-- Stará TikTok „Brušáky“ zo 6. 12. (menej presná veta o tuku) je od 8. 12. skrytá („Len ja“). Opravené video
-  tiktok/2026-12-v5/02-mytus-brusaky.mp4 je naplánované na št 10. 12. o 19:41. Skryté videá mazať len na Marekov výslovný pokyn.
+- Skryté videá mazať len na Marekov výslovný pokyn.
 - Súkromie zverejneného videa: TikTok Studio → Príspevky (tiktok.com/tiktokstudio/content), tlačidlo v stĺpci „Súkromie“.
   Chybné zverejnené video najprv skryť („Len ja“ – dá sa vrátiť), nie zmazať.
 
@@ -206,9 +230,7 @@ Preto týždenná úloha príspevky po povinnej kontrole faktov rovno naplánuje
 - Rozšírenie Claude v Chrome má prístup len na vybrané weby (127.0.0.1, www.instagram.com, www.tiktok.com) – ďalší web pridáva Marek.
 - Instagram na webe nemá „Archivovať“ (len v mobilnej aplikácii) – na webe sa dá iba zmazať.
 - TikTok profil: meno „Marek“ (zmena mena možná od 10. 12. 2026), profilovka a bio rovnaké ako na IG (bio max 80 znakov:
-  „Za lepším ja💪 / Cviky • strava • fitness mýty“, od 8. 12. 2026). Starý drep (fotky, starý dizajn) je na TikToku skrytý („Len ja“, 7. 12.)
-  a nahrádza ho video tiktok/2026-12-v3/10-drep.mp4 (naplánované na str 9. 12. o 20:12, mimo bežných časov).
-  Zmazať ho môže Marek sám, Claude len na jeho výslovný pokyn „zmaž ho“.
+  „Za lepším ja💪 / Cviky • strava • fitness mýty“, od 8. 12. 2026).
 
 ## Profil Instagram
 - Meno: „Osobný tréner | Fitness tipy“, kategória Fitness tréner.
