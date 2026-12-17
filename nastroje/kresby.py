@@ -709,8 +709,10 @@ def ikona2(nazov, c=GOLD, w=10):
     elif nazov == "tv":
         o += rr(24, 40, 152, 104, 14, "none", c, w) + ln(70, 176, 130, 176, c, w) + ln(100, 146, 100, 174, c, w)
     elif nazov == "cips":
-        o += f'<path d="M50,30 L150,30 L140,176 L60,176 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
-        o += ln(50, 56, 150, 56, c, w * .7) + ci(100, 112, 24, "none", c, w * .8)
+        # vrecko: zvarený horný a dolný okraj, vypuklé boky, na vrecku lupienok
+        o += f'<path d="M46,26 L154,26 L150,52 Q164,104 150,154 L154,180 L46,180 L50,154 Q36,104 50,52 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
+        o += ln(50, 52, 150, 52, c, w * .7) + ln(50, 154, 150, 154, c, w * .7)
+        o += f'<path d="M70,108 Q78,78 106,82 Q134,86 130,110 Q124,132 98,126 Q80,122 70,108 Z M84,106 Q100,94 116,106" fill="none" stroke="{c}" stroke-width="{w*.8}" stroke-linejoin="round" stroke-linecap="round"/>'
     elif nazov == "hodiny":
         o += ci(100, 104, 70, "none", c, w) + ln(100, 104, 100, 62, c, w) + ln(100, 104, 132, 120, c, w)
     elif nazov == "tanier":

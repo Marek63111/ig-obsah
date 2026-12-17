@@ -1,23 +1,27 @@
 # Pravidlá pre príspevky (Instagram trenujsrozumom – do 8. 12. 2026 marek63111, TikTok marek631111)
 
-Najdôležitejšie štyri časti: BRÁNA PRED NAHRATÍM · VEĽKÉ PRAVIDLO (fakty) · REÁLNY ČAS A USKUTOČNITEĽNOSŤ · PREVÁDZKA ÚČTU.
+Najdôležitejšie časti: BRÁNA PRED ZVEREJNENÍM · VEĽKÉ PRAVIDLO (fakty) · REÁLNY ČAS A USKUTOČNITEĽNOSŤ · PREVÁDZKA ÚČTU · súbor CHYBY.md.
 Pred každým behom prečítať celé.
 
-## ⛔ BRÁNA PRED NAHRATÍM (16. 12. 2026) – kým nesedí všetkých 8 bodov, nič sa nenahráva ani neplánuje
-Marek, 16. 12.: „Vždy pozeraj čo najviac zdrojov … aby boli naše informácie čo najpresnejšie. Pouč sa aj z dnešných chýb, prečo musíme mazať príspevky.“
-**Prečo sme v ten deň zmazali 6 príspevkov:** (a) overovalo sa len to, čo vyzeralo ako fakt (kalórie, bielkoviny), ale nie čas, náradie, zvyšky, bezpečnosť
-ani obrázok; (b) chyba z prvej verzie sa prenášala ďalej, lebo „to už bolo overené“; (c) text vznikol z pamäti a zdroje sa hľadali až potom;
-(d) kontroloval ten, kto to písal. Nezávislá kontrola našla v už „hotovej“ dávke ďalšie 4 chyby a 8 rizík.
+## ⛔ BRÁNA PRED ZVEREJNENÍM (16. 12. 2026, sprísnená 17. 12.) – kým nesedí všetkých 10 bodov, príspevok nejde von
+Marek, 17. 12.: „Pridávať klamlivé alebo nesprávne príspevky a následne ich mazať nám robí naozaj zlé meno … Podľa mňa robíš málo … by si mal overovať viac protirečných zdrojov.“
+**Ponaučenie: chyba sa nesmie dostať von. Keď ju už ľudia videli, zlé je aj zmazať ju, aj nechať ju tam.**
+Prečo prechádzali chyby: (a) overovalo sa len to, čo vyzeralo ako fakt (kalórie), nie čas, náradie, bezpečnosť, obrázok ani nadpis; (b) „to už bolo overené“;
+(c) text vznikol z pamäti a zdroje sa hľadali až potom; (d) kontroloval ten, kto to písal; (e) **málo práce: dávka z 11. 12. mala 5 príspevkov a celá vznikla za 16 minút**;
+(f) vytvorené, opravené a zverejnené v jeden deň.
 1. **Najprv zdroje, až potom text.** Témy, čísla aj postup vychádzajú z toho, čo sa našlo, nie z pamäti.
-2. **Každá veta je tvrdenie.** Do kontrola/PRIECINOK.md vypísať KAŽDÚ vetu zo snímok, popisku aj TikToku a ku každej: aspoň 3 nezávislé zdroje (radšej viac),
-   čo hovoria protichodné zdroje, výsledok. Veta bez záznamu nejde von. (Prázdne môžu ostať len výzvy ako „Ulož si to“.)
-3. Za tvrdenie sa ráta aj to, čo vyzerá ako ozdoba: „za 15 minút“, „stačí“, „hneď“, „jednoduché“, „bez varenia“, „najčastejšie“, „každý týždeň“, počet kusov,
-   náradie aj to, čo ukazuje obrázok.
-4. **Prejsť príspevok ako človek, ktorý to robí prvýkrát** a nič nemá pripravené: rozpis v minútach, čo mu chýba, čo mu ostane, kde sa pomýli, čo sa mu môže stať.
-5. **Staršie neznamená overené.** Pri každom opätovnom použití alebo úprave príspevku overiť znova celý, nielen zmenenú vetu.
-6. **Nezávislý agent**, ktorý tvorbu nevidel, hľadá chyby vo faktoch, číslach, časoch, bezpečnosti aj slovenčine. Opraviť všetko a opravené vety overiť znova.
-7. Každú snímku pozrieť v plnej veľkosti, spustiť kontrola_riadkov.py (nálezy: 0), porovnať čísla medzi snímkami, popiskom, TikTokom a alt textami.
-8. Pri akejkoľvek pochybnosti nepublikovať. Radšej o príspevok menej ako jeden, ktorý sa bude mazať.
+2. **Najprv sa pokús tvrdenie vyvrátiť.** Prvé vyhľadávanie ku každému tvrdeniu hľadá opak („… myth“, „… not necessary“, „… vs“, iná krajina, novšie odporúčanie), až druhé podporu.
+3. **Počet zdrojov sám nestačí, ráta sa nezávislosť.** Desať webov, ktoré opisujú tú istú štúdiu, je JEDEN zdroj. Rátaj pôvodné štúdie, metaanalýzy, stanoviská a úrady.
+   Pri každom tvrdení aspoň 3 nezávislé (radšej viac) a najsilnejší protichodný zapísať menovite. Čo sa zdrojmi overiť nedá (čas, uskutočniteľnosť), treba vyrátať krok za krokom.
+4. **Najmenej 10 vyhľadávaní na príspevok, z toho aspoň 3 hľadajú opak.** Keď to vyšlo rýchlejšie, kontrola nebola dôkladná.
+5. **Každá veta je tvrdenie**, aj nadpis, vedľajšia veta, „stačí“, „hneď“, „najčastejšie“, graf a obrázok. Do kontrola/PRIECINOK.md zapísať KAŽDÚ: zdroje, protichodný zdroj, výsledok.
+   Veta bez záznamu nejde von. **Menej tvrdení = menej chýb:** čo nie je potrebné alebo sa nedá poriadne overiť, vynechať.
+6. **Prejsť celú CHYBY.md** (kniha chýb). Na každú otázku musí byť jasné „áno, sedí“. „Neviem“ znamená, že príspevok nejde von.
+7. **Dve nezávislé kontroly od niekoho, kto to nepísal.** Prvú robí samostatný agent v behu, v ktorom príspevok vznikol. Druhú robí NASLEDUJÚCI beh. Zadanie znie „vyvráť to“, nie „over to“.
+   Agent dostane texty, obrázky a CHYBY.md, nie zdôvodnenie autora (nesmie čítať kontrola/*.md ani PRAVIDLA.md).
+8. **Odstup.** Nič nevyjde v deň, keď to vzniklo alebo sa menilo, ani po malej oprave. Nové príspevky sa v tom istom behu NIKDY neplánujú, ukladajú sa len ako koncepty.
+9. Každú snímku pozrieť v plnej veľkosti, spustiť kontrola_riadkov.py (nálezy: 0), porovnať čísla medzi snímkami, popiskom, TikTokom a alt textami.
+10. Pri akejkoľvek pochybnosti nepublikovať. Radšej o príspevok menej.
 
 ## Meno účtu
 - 8. 12. 2026: Instagram premenovaný na @trenujsrozumom (kamarátka: „marek63111“ pôsobil ako nick). TikTok ostáva marek631111 –
@@ -97,7 +101,8 @@ od neho nežiadať: „Proste musíš vedieť koľko to trvá a počítať aj s 
 - **„Náš IG musí byť čo najdokonalejší a nemáme priestor na chyby.“** Radšej o príspevok menej ako jeden s chybou.
 - **Meno, mesto ani gym na profil a do príspevkov nedávať** (Marek to zatiaľ nechce). Odkaz na tento profil má na svojom osobnom účte, to stačí.
 - **Počet príspevkov:** teraz viac, aspoň 5 týždenne, kým ich na profile nebude 50 – 100. Až potom 3 týždenne.
-- **Chybný zverejnený príspevok na IG čo najskôr zmazať** a dať opravenú verziu. Na TikToku ho skryť („Len ja“) a naplánovať opravené video.
+- **Zverejnený príspevok s chybou:** postup je na konci CHYBY.md. Mazať len to, čo môže uškodiť alebo je vyslovene nepravda. Nepresnosť opraviť v popisku
+  a otvorene priznať („Oprava: …“). Štylistiku a drobnosti v kresbe nechať. Na TikToku namiesto mazania skryť („Len ja“).
 
 Cieľ: rast sledovateľov, neskôr klienti pre osobného trénera. Všetko ZADARMO (nič plateného).
 Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026). Náhľady dostáva len na vedomie, nič neschvaľuje (16. 12. 2026).
@@ -113,8 +118,10 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026). Náhľady dostáva 
 - Žiadne hashtagy s mestom (#zlatemoravce, #nitra ...). **Najviac 5 hashtagov** (limit Instagramu od 12/2025).
 - **5 príspevkov týždenne (po – pi): 4 vzdelávacie + 1 ľahší.** Platí od 7. 12. 2026, potvrdené 16. 12. 2026: viac príspevkov na začiatku,
   3 týždenne až keď ich bude na profile 50 – 100.
-  - Vzdelávacie: technika cvikov (séria „Robíš X takto?“ / chyby a opravy), mýty vs. fakty, strava a recepty s bielkovinami,
-    rady pre začiatočníkov. Orientačný mix týždňa: 2× technika/tréning, 1× mýtus, 1× strava/recept + 1 ľahší.
+  - Vzdelávacie: technika cvikov (séria „Robíš X takto?“ / chyby a opravy), mýty vs. fakty, strava,
+    rady pre začiatočníkov. Orientačný mix týždňa: 2× technika/tréning, 1× mýtus, 1× strava + 1 ľahší.
+  - **Žiadne recepty na varenie a pečenie (17. 12. 2026).** Nikto ich nevyskúša, takže čas ani výsledok sa nedá zaručiť. Povolené sú len jedlá, ktoré sa iba poskladajú
+    z hotových surovín (najviac 5 surovín, bez varenia), alebo prehľady potravín.
   - Ľahší príspevok musí mať aj konkrétnu, užitočnú radu (napr. „Vianoce: plán vs. realita“ + tipy na sviatky).
   - **Žiadne čisté vtipy o ľuďoch v gyme** (typy ľudí, memy bez rady) – na trénerskom profile pôsobia ako humorná stránka
     a neoslovujú budúcich klientov (začiatočníkov). Cieľová skupina: ľudia, ktorí chcú začať alebo sa zlepšiť.
@@ -214,18 +221,18 @@ V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 - Súkromie zverejneného videa: TikTok Studio → Príspevky (tiktok.com/tiktokstudio/content), tlačidlo v stĺpci „Súkromie“.
   Chybné zverejnené video najprv skryť („Len ja“ – dá sa vrátiť), nie zmazať.
 
-## Postup každý týždeň (od 7. 12. 2026 – samostatný chod, Marek kontroluje dodatočne)
-Marek dal na účet voľnú ruku („celý IG je na tebe“) a chce ho nechať bežať aj 10+ dní bez otvárania.
-Preto týždenná úloha príspevky po povinnej kontrole faktov rovno naplánuje a Marekovi pošle náhľady na dodatočnú kontrolu.
-1. Najprv v Bufferi skontrolovať KONCEPTY (status draft) z minulých týždňov, ktoré sa nezmestili – naplánovať ich ako prvé (addToQueue).
-2. Pripraviť 5 nových príspevkov (gen.py), prejsť povinnú kontrolu faktov a pravidlo REÁLNY ČAS A USKUTOČNITEĽNOSŤ, pozrieť každé vykreslenie, nahrať obrázky aj TikTok videá do repozitára
-   a overiť verejné URL.
-3. V Bufferi (organizácia „My organization“ 6b1158f3accf0650ff8b4bc5) ich naplánovať do frontu (addToQueue, schedulingType automatic)
-   pre Instagram (kanál 6b11766d8541f09ecb302dc4, metadata instagram type post, shouldShareToFeed true, obrázky s altText) aj TikTok
-   (kanál 6b117e418541f09ecb309fba, metadata tiktok title, jeden asset typu video s url na .mp4 a thumbnailOffset 1000).
-   Bezplatný Buffer: max 10 naplánovaných na kanál – čo sa nezmestí, uložiť ako koncept (saveToDraft) a naplánovať pri ďalšom behu.
-4. Poslať Marekovi krátku správu na vedomie: náhľady, termíny a pri každom príspevku jednou vetou, čo bolo overené. Schválenie nežiadať. Ak napíše zmenu, upraviť ešte pred zverejnením.
-5. Doplniť témy do ZOZNAM_TEM.md a pushnúť.
+## Postup každý týždeň (od 18. 12. 2026) – samostatný chod, Marek nič nerobí ani neschvaľuje
+Každý príspevok prejde DVOMA behmi: v jednom vznikne a uloží sa ako koncept, v ďalšom ho skontroluje niekto iný a až potom sa naplánuje.
+1. **Druhá kontrola.** Vezmi všetky koncepty a naplánované príspevky na najbližších 9 dní, ktoré v ZOZNAM_TEM.md nemajú „2. kontrola OK“. Samostatný agent ich skúsi vyvrátiť
+   (BRÁNA body 2 – 7). Čo treba, oprav. Zmenený príspevok môže vyjsť najskôr na druhý deň. Čo sa nedá doriešiť, vyraď. Výsledok zapíš do ZOZNAM_TEM.md.
+2. **Naplánovanie.** Do fronty daj len príspevky s „2. kontrola OK“ (Instagram aj TikTok), najviac jeden denne na kanál, na najbližších 9 dní. Pozri, či sa téma hodí na daný deň.
+   Bezplatný Buffer: max 10 naplánovaných na kanál.
+3. **Nová dávka na ďalší týždeň.** Najviac 5 nových príspevkov (gen.py), celá BRÁNA vrátane prvej nezávislej kontroly. Ak sa niektorý nedá poriadne overiť, nech ich je menej.
+   Obrázky a TikTok videá pushni, over verejné URL, nahraj do Buffera cez upload_asset a ulož VÝHRADNE AKO KONCEPTY (saveToDraft true). V tomto behu ich neplánuj.
+4. Buffer: organizácia 6b1158f3accf0650ff8b4bc5; Instagram kanál 6b11766d8541f09ecb302dc4 (metadata instagram type post, shouldShareToFeed true, obrázky podľa id s altText);
+   TikTok kanál 6b117e418541f09ecb309fba (metadata tiktok title, jedno video podľa id, thumbnailOffset 1000). Koncept sa naplánuje cez edit_post: mode customScheduled, dueAt, saveToDraft false.
+5. Doplň ZOZNAM_TEM.md (termíny, stav kontrol), kontrola/PRIECINOK.md a prípadne CHYBY.md, pushni.
+6. Marekovi krátka správa na vedomie: čo a kedy vyjde, čo druhá kontrola zmenila. Schválenie ani nič iné od neho nežiadať.
 
 ## Prístupy (7. 12. 2026)
 - Buffer (mcerveny.projects@gmail.com) – plánovanie IG aj TikTok, funguje aj pri vypnutom notebooku.
@@ -249,7 +256,7 @@ Preto týždenná úloha príspevky po povinnej kontrole faktov rovno naplánuje
   znova v novom dizajne. „Pondelok vs. piatok“ a „Toto alebo toto?“ na IG nahradené príspevkami o bielkovinách a pre začiatočníkov.
 - Prístup: Instagram ide spravovať vo vstavanom prehliadači aplikácie Claude (Chrome „Claude test“ Instagram nenačíta).
 - Príbehy (stories) zatiaľ NEPRIDÁVAŤ – Marek ich chce až neskôr (rozhodnutie 5. 12. 2026). Highlighty (Cviky, Strava, Mindset …) až keď bude dosť obsahu. Darčeky za sledovanie (napr. plán zadarmo) až pri 30–50 príspevkoch.
-- Plán: 5 príspevkov týždenne (4 vzdelávacie + 1 ľahší s radou), kým nebude 50 – 100 príspevkov, potom 3. Január = témy k novoročným predsavzatiam, formát rovnaký.
+- Plán: okolo 5 príspevkov týždenne (4 vzdelávacie + 1 ľahší s radou), kým ich nebude 50 – 100, potom 3. Presnosť má vždy prednosť pred počtom. Január = témy k novoročným predsavzatiam, formát rovnaký.
 - 16. 12. 2026 (Marek: „Určite zmaž zlé príspevky“): z IG zmazaných 7 príspevkov. Obnoviteľné v aplikácii v „Nedávno odstránené“ do ~15. 1. 2027:
   - Ovsené palacinky: nereálny čas 15 min, 150 g bielok. Nevracať ani neopravovať, nový recept len podľa pravidla o reálnom čase.
   - Tvarohová miska: sľubovala 3 minúty a radila mrazené ovocie bez prevarenia. Opravená.
