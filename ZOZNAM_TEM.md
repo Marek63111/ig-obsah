@@ -56,7 +56,7 @@ Marek našiel nezmysel v palacinkách. Z IG zmazaných 6 príspevkov, 5 sa vraci
 | 07-mytus-vecera | koncept 6b23a35039c237793f9d4b45 (plán 28. 12. večer) | koncept 6b23a3d739c237793f9d722b | čaká: overiť zmenenú snímku 3 |
 | 17-vyhovorky | 3. 1. 2027 18:34 (pred prvým pondelkom) | 3. 1. 2027 9:12 | 2. kontrola OK |
 
-**Beh 18. 12.:** (1) overiť zmenené snímky s „čaká“ – sú to len drobné úpravy podľa návrhov kontrolóra, netreba prerábať celé príspevky; keď sedia, prepísať na „2. kontrola OK“;
+**Beh 18. 12.:** (0) overiť v Bufferi, že TikTok 10-drep 17. 12. o 19:32 naozaj vyšiel; (1) overiť zmenené snímky s „čaká“ – sú to len drobné úpravy podľa návrhov kontrolóra, netreba prerábať celé príspevky; keď sedia, prepísať na „2. kontrola OK“;
 (2) Instagram má 10 naplánovaných, takže nič nové sa naplánovať nedá; na TikToku je po zverejnení drepu 1 voľné miesto → 05-kluky na 24. 12. 9:12 (ak prešla kontrola);
 (3) pripraviť nové príspevky na 29. 12. – 2. 1. (aj niečo na začiatok januára) a uložiť ich ako koncepty.
 **Beh 25. 12.:** naplánovať koncepty (07 na 28. 12. 20:45, nové na 29. 12. – 2. 1.), TikTok 11 a 07.

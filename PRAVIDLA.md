@@ -237,6 +237,7 @@ Každý príspevok prejde DVOMA behmi: v jednom vznikne a uloží sa ako koncept
    TikTok kanál 6b117e418541f09ecb309fba (metadata tiktok title, jedno video podľa id, thumbnailOffset 1000). Koncept sa naplánuje cez edit_post: mode customScheduled, dueAt, saveToDraft false.
 5. Doplň ZOZNAM_TEM.md (termíny, stav kontrol), kontrola/PRIECINOK.md a prípadne CHYBY.md, pushni.
 6. Marekovi krátka správa na vedomie: čo a kedy vyjde, čo druhá kontrola zmenila. Schválenie ani nič iné od neho nežiadať.
+   Priložiť PDF prehľad nasledujúcich príspevkov (`nastroje/prehlad.py`, plán v kontrola/PRIECINOK-plan.tsv) cez SendUserFile, Marek ho chcel 17. 12. 2026.
 
 ## Prístupy (7. 12. 2026)
 - Buffer (mcerveny.projects@gmail.com) – plánovanie IG aj TikTok, funguje aj pri vypnutom notebooku.
