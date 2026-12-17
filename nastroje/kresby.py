@@ -914,8 +914,8 @@ def tanier_bielkoviny():
     """Tanier zhora: kuracie mäso, vajcia, tvaroh; príbor po stranách."""
     o = ci(300, 300, 228, CARD2, INK, 8) + ci(300, 300, 170, "none", INK3, 4)
     o += (f'<path d="M168,258 C186,196 286,182 322,232 C350,272 324,336 262,346 C198,356 150,318 168,258 Z" fill="{ORECH}"/>')
-    for i in range(3):
-        o += ln(206 + i * 36, 222, 236 + i * 36, 330, "#8a5f34", 9)
+    for x1, y1, x2, y2 in ((204, 228, 228, 322), (240, 216, 266, 326), (278, 220, 298, 306)):   # ryhy od grilu končia vnútri mäsa
+        o += ln(x1, y1, x2, y2, "#8a5f34", 9)
     for (x, y) in ((392, 226), (440, 304)):
         o += f'<ellipse cx="{x}" cy="{y}" rx="46" ry="35" fill="{INK}"/>' + ci(x, y, 18, GOLD)
     o += (f'<path d="M262,442 C258,402 300,384 326,398 C352,382 396,398 392,436 C380,452 280,456 262,442 Z" fill="#f7f1e3"/>')
