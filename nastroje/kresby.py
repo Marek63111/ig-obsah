@@ -1064,7 +1064,7 @@ def vypad_predu(koleno_dnu=False, color=INK, tricko=GOLD, guide=True, mood="smil
     hipf, ankf = (262, 384), (220, fy - 30)
     kn = (268, 440) if koleno_dnu else (214, 438)
     o += ln(*hipf, *kn, color, 40) + ln(*kn, *ankf, color, 34)
-    o += f'<g transform="rotate(-10 {ankf[0]} {fy - 10})">{rr(ankf[0] - 32, fy - 22, 64, 24, 12, shoe)}</g>'
+    o += rr(ankf[0] - 40, fy - 20, 68, 24, 12, shoe)      # topánka celou plochou na zemi
     if guide and not koleno_dnu:                      # koleno v smere špičky
         o += ln(kn[0] - 2, kn[1] - 44, ankf[0] - 10, fy - 2, GOLD, 7, "2 14")
     if koleno_dnu and guide:                          # šípka dovnútra pri kolene
