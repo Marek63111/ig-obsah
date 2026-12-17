@@ -36,6 +36,8 @@ Ako sa používa:
 | 25 | Kalendár so zvýrazneným 7. januárom pri texte „Začni dnes“ (vychádza 3. 1.) | dátum v obrázku nikto neporovnal s dňom zverejnenia | Sedí každý dátum a deň v obrázku s textom aj s dňom, keď príspevok vyjde? |
 | 26 | 470 kcal rátaných z chudšieho tvarohu, než aký bol v recepte | vzala sa etiketa podobného výrobku | Rátal som aspoň s 3 výrobkami, ktoré presne zodpovedajú názvu v recepte? |
 | 27 | „Nehladuj pred večerou, ľahšie sa preješ“ – rovnaká príčina ako chyba 14, len inými slovami | stará chyba sa hľadala podľa slov, nie podľa zmyslu | Nevraciame sa inými slovami k tvrdeniu, ktoré sme už raz vyradili? |
+| 28 | Po presune dvoch príspevkov sa ďalší sám posunul z 21. 12. na ten istý deň o 10:04 (17. 12., zachytené včas) | príspevky v Bufferi boli v rade (addToQueue), nie s pevným časom | Majú všetky príspevky pevný čas a vypísal som celý rad po poslednej zmene? |
+| 29 | Pri grafe či čísle stál zdroj, ktorý hovorí o niečom trochu inom (BMJ Medicine 2026, Vujović 2022) | zdroj sa pridal podľa témy | Hovorí uvedený zdroj presne o tej vete, pri ktorej stojí (kto, ako dlho, čo porovnával)? |
 
 ## Keď sa chyba aj tak dostane von
 1. **Môže niekomu uškodiť alebo je to vyslovene nepravda:** hneď zmazať (na TikToku skryť). Opravená verzia najskôr na druhý deň a po druhej kontrole, v popisku jednou vetou priznať, čo sa zmenilo.

@@ -228,6 +228,9 @@ Každý príspevok prejde DVOMA behmi: v jednom vznikne a uloží sa ako koncept
    (BRÁNA body 2 – 7). Čo treba, oprav. Zmenený príspevok môže vyjsť najskôr na druhý deň. Čo sa nedá doriešiť, vyraď. Výsledok zapíš do ZOZNAM_TEM.md.
 2. **Naplánovanie.** Do fronty daj len príspevky s „2. kontrola OK“ (Instagram aj TikTok), najviac jeden denne na kanál, na najbližších 9 dní. Pozri, či sa téma hodí na daný deň.
    Bezplatný Buffer: max 10 naplánovaných na kanál.
+   ⚠️ **Vždy pevný čas: mode customScheduled + dueAt. NIKDY addToQueue ani shareNext.** Príspevky z radu (addToQueue) sa po každej zmene iného príspevku SAMY posunú skôr.
+   17. 12. 2026 by takto vyšlo práve opravované rysovanie ešte v ten istý deň o 10:04, zachytené 11 minút predtým.
+   Po KAŽDEJ zmene v Bufferi vypísať celý rad (list_posts, oba kanály) a spustiť `nastroje/over_rad.py` (nálezy: 0).
 3. **Nová dávka na ďalší týždeň.** Najviac 5 nových príspevkov (gen.py), celá BRÁNA vrátane prvej nezávislej kontroly. Ak sa niektorý nedá poriadne overiť, nech ich je menej.
    Obrázky a TikTok videá pushni, over verejné URL, nahraj do Buffera cez upload_asset a ulož VÝHRADNE AKO KONCEPTY (saveToDraft true). V tomto behu ich neplánuj.
 4. Buffer: organizácia 6b1158f3accf0650ff8b4bc5; Instagram kanál 6b11766d8541f09ecb302dc4 (metadata instagram type post, shouldShareToFeed true, obrázky podľa id s altText);

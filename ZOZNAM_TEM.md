@@ -36,23 +36,28 @@ Poznámka: TikTok koncept „Toto alebo toto?“ (čistá anketa bez rady) ostá
 ## 16. 12. 2026 – opravená dávka (2026-12-v11/, TikTok videá tiktok/2026-12-v11/, kontrola/2026-12-v11.md)
 Marek našiel nezmysel v palacinkách. Z IG zmazaných 6 príspevkov, 5 sa vracia opravených, naplánované sú opravené v obrázkoch aj textoch.
 
-| Príspevok | Instagram | TikTok |
-|---|---|---|
-| 10-drep | zverejnené 16. 12. 21:14 | 17. 12. 19:32 |
-| 03-tvarohova-miska | 17. 12. 10:04 | 19. 12. 19:32 |
-| 02-mytus-brusaky | 17. 12. 19:04 | 20. 12. 9:12 |
-| 13-vypady | 18. 12. 7:21 | 21. 12. 9:03 |
-| 12-ako-zacat | zverejnené 14. 12. (ostáva) | 18. 12. 20:35 |
-| 11-bielkoviny | 19. 12. 10:12 | zverejnené 15. 12. (ostáva) |
-| 05-kluky | 20. 12. 18:34 | koncept |
-| 14-mytus-rysovanie | 21. 12. 20:45 | 22. 12. 7:03 |
-| 15-voda | 22. 12. 19:30 | 25. 12. 20:35 |
-| 16-rozcvicka | 23. 12. 18:49 | 26. 12. 19:32 |
-| 09-vianoce-plan-realita | 24. 12. 10:04 | 23. 12. 18:12 |
-| 17-vyhovorky | 3. 1. 2027 18:34 (pred prvým pondelkom) | 3. 1. 2027 9:12 |
+(Termíny z tejto dávky nahradila tabuľka nižšie.)
 
-Ďalší beh (pia 18. 12.): nové témy na 25. 12. – 31. 12. Prvý voľný termín je 25. 12. ráno, dať tam niečo sviatočné a ľahké. Výhovorky nechať na 3. 1.
+## 17. 12. 2026 – PLATNÝ PLÁN (po druhej a tretej kontrole, všetko v Bufferi s pevným časom)
 
-**Ostáva dokončiť (št 17. 12.):** 07-mytus-vecera – nová verzia (gen.py, popisky v kontrola/2026-12-v11-popisky.py): pozrieť snímky, nezávislá kontrola, zverejniť na IG,
-spraviť TikTok video a dať ho do konceptov. Stará verzia je od 16. 12. na IG zmazaná a na TikToku skrytá, počítač teda netreba.
-TikTok koncepty v Bufferi čakajúce na voľné miesto: 05-kluky, 11-bielkoviny (staré video o bielkovinách je skryté). „Toto alebo toto?“ neplánovať.
+| Príspevok | Instagram | TikTok | Kontrola |
+|---|---|---|---|
+| 10-drep | zverejnené 16. 12. 21:14 | 17. 12. 19:32 | 2. kontrola OK |
+| 02-mytus-brusaky | 18. 12. 19:04 | 20. 12. 9:12 | 2. kontrola OK |
+| 12-ako-zacat | zverejnené 14. 12. (v popisku doplnený spánok do 18 rokov) | 18. 12. 20:35 | 2. kontrola OK |
+| 03-tvarohova-miska | 19. 12. 10:12 | 19. 12. 19:32 | 2. kontrola OK |
+| 05-kluky | 20. 12. 18:34 | koncept 6b22f35c37b0bb60c26b6fe7 | čaká: overiť zmenenú snímku 3 |
+| 14-mytus-rysovanie | 21. 12. 20:45 | 22. 12. 7:03 | čaká: overiť zmenené snímky 2 a 4 |
+| 15-voda | 22. 12. 19:30 | 25. 12. 20:35 | čaká: overiť zmenenú snímku 4 |
+| 16-rozcvicka | 23. 12. 18:49 | 26. 12. 19:32 | čaká: overiť zmenenú snímku 4 |
+| 09-vianoce-plan-realita | 24. 12. 10:04 | 23. 12. 18:12 | 2. kontrola OK |
+| 11-bielkoviny | 26. 12. 10:12 | koncept 6b22f6e18a10d733170926b3 | 2. kontrola OK |
+| 13-vypady | 27. 12. 18:34 | 21. 12. 9:03 | čaká: overiť zmenenú snímku 3 |
+| 07-mytus-vecera | koncept 6b23a35039c237793f9d4b45 (plán 28. 12. večer) | koncept 6b23a3d739c237793f9d722b | čaká: overiť zmenenú snímku 3 |
+| 17-vyhovorky | 3. 1. 2027 18:34 (pred prvým pondelkom) | 3. 1. 2027 9:12 | 2. kontrola OK |
+
+**Beh 18. 12.:** (1) overiť zmenené snímky s „čaká“ – sú to len drobné úpravy podľa návrhov kontrolóra, netreba prerábať celé príspevky; keď sedia, prepísať na „2. kontrola OK“;
+(2) Instagram má 10 naplánovaných, takže nič nové sa naplánovať nedá; na TikToku je po zverejnení drepu 1 voľné miesto → 05-kluky na 24. 12. 9:12 (ak prešla kontrola);
+(3) pripraviť nové príspevky na 29. 12. – 2. 1. (aj niečo na začiatok januára) a uložiť ich ako koncepty.
+**Beh 25. 12.:** naplánovať koncepty (07 na 28. 12. 20:45, nové na 29. 12. – 2. 1.), TikTok 11 a 07.
+Voľné dni na Instagrame: 25. 12. a 28. 12. – 2. 1. „Toto alebo toto?“ (6b120297a1170022f5a142c8) neplánovať.
