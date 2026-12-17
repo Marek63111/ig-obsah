@@ -36,6 +36,8 @@ def main(names):
                     for l in riadky[:-1]:
                         if re.search(r"(^|\s)(v|s|k|z|o|u|a|i|na|do|za|po|od|zo|so|ku)$", l, re.I):
                             print("PREDLOŽKA", name, i, repr(l)); nalezy += 1
+                        if re.search(r"\d\S*\s*–$", l):
+                            print("ROZSAH", name, i, repr(l)); nalezy += 1
                     if len(riadky[-1].split()) == 1 and len(" ".join(riadky).split()) > 4:
                         print("SIROTA", name, i, riadky[-2:]); nalezy += 1
         b.close()

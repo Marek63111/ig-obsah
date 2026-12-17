@@ -78,6 +78,7 @@ def typografia(h):
     for cast in re.split(r"(<[^>]+>)", h):
         if not cast.startswith("<"):
             cast = re.sub(r"(\d) – (?=\d)", r"\1&nbsp;–&nbsp;", cast)      # rozsah 2 – 3 sa nerozdelí
+            cast = cast.replace("&nbsp;–&nbsp;", "&nbsp;–&#8288;&nbsp;")   # po pomlčke sa riadok zalomí aj pri pevnej medzere, preto spojka slov
             cast = cast.replace(" – ", "&nbsp;– ")                         # pomlčka nezačína riadok
             cast = _PREDL.sub(lambda m: m.group(1) + "&nbsp;", cast)
             cast = _JEDN.sub(lambda m: m.group(1) + "&nbsp;", cast)
@@ -158,17 +159,17 @@ def compare_side(label, title, zle, dobre, fix, zle_txt="Zle", dobre_txt="Správ
     return dict(inner=inner, ghost="")
 
 
-def listok(label, title, rows, title_size=108, outro=""):
+def listok(label, title, rows, title_size=108, outro="", pad=26, gap=20):
     rws = ""
     for i, (ico, head, txt) in enumerate(rows, 1):
-        rws += f"""<div class="card row" style="padding:26px 30px;gap:30px">
+        rws += f"""<div class="card row" style="padding:{pad}px 30px;gap:30px">
 <div style="width:96px;height:96px;flex:none;border-radius:24px;background:var(--goldsoft);border:2px solid var(--goldline);display:flex;align-items:center;justify-content:center">
 {(ico if ico.startswith('<svg') else K.ikona(ico)).replace('<svg ', '<svg width="60" height="60" ', 1)}</div>
 <div><div style="font-size:41px;font-weight:750;line-height:1.15">{head}</div>
 <div style="font-size:32px;color:var(--ink2);line-height:1.3;margin-top:6px">{txt}</div></div></div>"""
     inner = f"""<div class="lbl" style="color:var(--gold);margin-top:30px">{label}</div>
 <h2 class="h" style="font-size:{title_size}px;margin-top:10px">{title}</h2>
-<div style="flex:1"></div><div style="display:flex;flex-direction:column;gap:20px">{rws}</div>
+<div style="flex:1"></div><div style="display:flex;flex-direction:column;gap:{gap}px">{rws}</div>
 <div style="flex:1"></div>{outro}"""
     return dict(inner=inner, ghost="")
 
@@ -345,12 +346,12 @@ def P_brusaky():
                   K.telo_tuk2(), illus_h=500, title_size=100),
         listok("Čo naozaj funguje", 'K plochému bruchu<br><span class="g">pomôžu 4 veci</span>', [
             ("tanier", "Mierny kalorický deficit", "Zjedz o niečo menej, ako spáliš. Bez hladovky."),
-            ("vajce", "Bielkoviny v každom jedle", "Pomáhajú udržať svaly a zasýtia na dlhšie."),
+            ("vajce", "Bielkoviny v každom jedle", "Pomáhajú udržať svaly a zvyčajne lepšie zasýtia."),
             ("cinka", "Silový tréning celého tela", "Pomôže ti udržať svaly, kým chudneš."),
             ("kroky", "Viac krokov počas dňa", "Každá prechádzka sa počíta.")], title_size=108),
         statement("Takže brušáky vyhodiť?", 'Nie, majú<br><span class="g">zmysel</span>',
-                  'Posilňujú stred tela, ktorý ti pomáha pri držaní tela aj pri ťažších cvikoch. Len od nich nečakaj ploché brucho. Svaly na bruchu uvidíš, až keď ubudne tuk&nbsp;– a o tom rozhoduje najmä strava a celkový pohyb.',
-                  K.plank_bok(), illus_h=280, title_size=134,
+                  'Posilňujú stred tela, ktorý drží trup pevný. Ploché brucho však od nich nečakaj. Svaly na bruchu uvidíš, až keď ubudne tuk, a o tom rozhoduje najmä strava a celkový pohyb.',
+                  K.plank_bok(), illus_h=270, title_size=134,
                   extra='<div class="fix" style="margin-bottom:22px"><b>Tip:</b> brucho posilňuj 2 – 3× týždenne (napr. plank, brušáky). Tuk znižuj deficitom a pohybom.</div>'),
         cta('Pošli to<br><span class="g">kamošovi,</span> ktorý<br>chce ploché&nbsp;brucho', [
             ("poslat", "Pošli to tomu, kto robí brušáky každý deň"),
@@ -361,23 +362,25 @@ def P_brusaky():
 
 
 def P_kluky():
-    zle_boky = K.kluk2(sag=62, color=K.DIM, guide=True)
+    zle_boky = K.kluk2(sag=62, color=K.DIM, guide="nad")
     dobre_boky = K.kluk2(sag=0, guide="nad")
     zle_rozsah, dobre_rozsah = K.rozsah_kluku(False), K.rozsah_kluku(True)
     steny = K.kluky_stupne()
-    titul = K.svg("30 0 760 350", K.kluk(sag=62, color=K.INK, guide=True) + K.badge_x(330, 110, 48))
+    titul = K.svg("30 0 760 350", K.kluk(sag=62, color=K.INK, guide="nad") + K.badge_x(300, 92, 48))
     return dict(tag="Technika", slides=[
         cover('Robíš kľuky<br><span class="g">takto?</span>', '3 časté chyby – a ako ich opraviť.',
               titul, title_size=176, illus_h=430),
         compare("Chyba 1", "Padajú boky", zle_boky, dobre_boky,
-                '<b>Oprava:</b> spevni brucho aj zadok. Telo drž rovno ako dosku od hlavy po päty.'),
+                '<b>Oprava:</b> spevni brucho aj zadok. Telo drž rovno ako dosku od hlavy po päty.',
+                note="Pohľad zboku", ill_h=236),
         compare_side("Chyba 2", "Lakte do strán", K.lakte_zhora2(False), K.lakte_zhora2(True),
-                     '<b>Oprava:</b> dlane polož o kúsok širšie ako ramená a lakte drž asi 45° od tela. Ramená tak budú v bezpečnejšej polohe.',
+                     '<b>Oprava:</b> dlane polož asi na šírku ramien alebo o kúsok širšie. Lakte drž približne 45° od tela, ramená tak menej zaťažíš.',
                      note="Pohľad zhora", ill_h=480),
         compare("Chyba 3", "Polovičný pohyb", zle_rozsah, dobre_rozsah,
-                '<b>Oprava:</b> choď hrudníkom takmer k zemi. Radšej menej opakovaní, ale celých.'),
+                '<b>Oprava:</b> choď hrudníkom takmer k zemi. Radšej menej opakovaní, ale celých.',
+                note="Pohľad zboku", ill_h=236),
         statement("Nezvládaš celé kľuky?", 'Začni vyššie<br>a <span class="g">postupne klesaj</span>',
-                  'Keď zvládneš 3 série po 12 pekných opakovaní, zvoľ o kúsok nižšiu pevnú oporu. Takto sa postupne dostaneš až na&nbsp;zem. Každému to trvá inak dlho.',
+                  'Keď zvládneš napríklad 3 série po 12 pekných opakovaní, zvoľ o kúsok nižšiu pevnú oporu. Tak sa postupne priblížiš ku kľuku na zemi. Každému to trvá inak dlho.',
                   steny, illus_h=500, title_size=110),
         cta('Ulož si to<br><span class="g">na tréning</span>', [
             ("ulozit", "Ulož si to, nech to máš po ruke"),
@@ -393,7 +396,7 @@ def P_miska():
     # Mrazené lesné ovocie NEODPORÚČAŤ bez prevarenia (FSAI: 1 min variť kvôli hepatitíde A a norovírusom).
     return dict(tag="Recept · bez varenia", slides=[
         recipe_cover('Tvarohová<br><span class="g">miska</span>',
-                     [("≈ 30 g", "bielkovín", True), ("≈ 470", "kcal", False), ("≈ 10 min", "aj s prípravou", False)], K.miska(), title_size=170),
+                     [("≈ 30 g", "bielkovín", True), ("≈ 490", "kcal", False), ("≈ 10 min", "aj s prípravou", False)], K.miska(), title_size=170),
         ingredients("Čo potrebuješ", 'Stačí <span class="g">5 surovín</span>', [
             ("250 g", "polotučný tvaroh, roztierateľný"), ("1 ks", "stredný banán"), ("1 hrsť", "čučoriedky alebo iné čerstvé ovocie"),
             ("15 g", "vlašské orechy (asi 7 polovičiek)"), ("štipka", "škorica")]),
@@ -402,7 +405,7 @@ def P_miska():
             "Ovocie umy, banán ošúp a nakrájaj. Všetko daj na tvaroh.",
             "Orechy nalám rukou, nasyp navrch a posyp škoricou. Dobrú&nbsp;chuť!"],
             note="<b>Čas:</b> počítaj asi s&nbsp;10&nbsp;minútami vrátane vybratia surovín a&nbsp;krájania."),
-        values("Výživové hodnoty", 'Celá miska<br><span class="g">približne</span>', [("30 g", "bielkovín"), ("470", "kcal")],
+        values("Výživové hodnoty", 'Celá miska<br><span class="g">približne</span>', [("30 g", "bielkovín"), ("490", "kcal")],
                note="Hodnoty sú orientačné, závisia od konkrétnych surovín.",
                tip="<b>Chceš menej kalórií?</b> Daj odtučnený tvaroh a&nbsp;polovicu banánu.", illus=K.miska()),
         cta('Ulož si<br><span class="g">recept</span>', [
@@ -453,29 +456,29 @@ def P_vecera():
                 f'<div style="font-size:33px;line-height:1.3;margin-top:18px;color:var(--ink2)">{text}</div></div>')
 
     cas = ('<div style="display:flex;gap:22px;margin-top:44px">'
-           + karta("1 – 2 kg", "o toľko viac schudli tí, čo pri diéte jedli viac skôr cez deň", True)
-           + karta("≈ 0 kg", "iné štúdie medzi skorším a neskorším jedením rozdiel nenašli", False) + "</div>")
+           + karta("1 – 2 kg", "o toľko viac schudli za 5&nbsp;–&nbsp;16&nbsp;týždňov diéty ľudia s&nbsp;nadváhou, ktorí jedli viac v&nbsp;prvej časti dňa", True)
+           + karta("≈ 0 kg", "rozdiel, keď 30&nbsp;ľudí skúsilo 4&nbsp;týždne veľké raňajky a&nbsp;4&nbsp;týždne veľkú večeru", False) + "</div>")
     zdroj = lambda t: f'<div class="lbl" style="color:var(--ink3);font-size:22px;margin:6px 0 20px;letter-spacing:.06em">{t}</div>'
     return dict(tag="Mýtus alebo fakt?", slides=[
-        cover('Jedlo po 18:00<br><span class="g">sa mení na tuk?</span>', 'Čo o neskorej večeri hovoria štúdie.',
+        cover('Jedlo po 18:00<br><span class="g">sa mení na tuk?</span>', 'Čo o jedení večer hovoria štúdie.',
               K.hodiny18(), title_size=132, illus_h=490),
-        statement("Odpoveď", 'Telo takú<br><span class="g">hodinu nemá</span>',
-                  'O chudnutí rozhoduje hlavne to, koľko za celý deň zješ a vypiješ a koľko energie vydáš. O 18:00 sa v tele nič neprepne.',
+        statement("Odpoveď", 'Nie, o šiestej sa<br><span class="g">nič neprepne</span>',
+                  'O chudnutí rozhoduje hlavne to, koľko za celý deň zješ a vypiješ a koľko energie vydáš.',
                   K.vahy(), illus_h=450, title_size=130),
         statement("Ale pozor", 'Na čase<br><span class="g">trochu záleží</span>',
-                  'Rozdiel je malý a dôkazy nie sú silné. Pri neskorom jedení však býva počas dňa väčší hlad.',
-                  "", title_size=130, extra=zdroj("Zdroje: Liu 2024, Young 2022 · bez rozdielu: Fong 2017, Ruddick-Collins 2022"), pred=cas),
+                  'Rozdiel je malý a väčšina štúdií bola krátka. Keď raňajky odbiješ a veľa zješ večer, býva počas dňa väčší hlad.',
+                  "", title_size=130, extra=zdroj("Zdroje: Young 2022, Liu 2024, BMJ Medicine 2026<br>Bez rozdielu: Ruddick-Collins 2022 · Hlad: Vujović 2022"), pred=cas),
         listok("Kde býva problém", 'Večer ťa<br><span class="g">zradí skôr toto</span>', [
             (I("tv"), "Jedenie pri telke", "Keď nesleduješ, koľko ješ, ľahko zješ viac."),
-            (I("cips"), "Chipsy", "100 g má asi 530 kcal, skoro ako celá večera."),
+            (I("cips"), "Čipsy", "100 g má asi 530 kcal, skoro ako celá večera."),
             (I("krigel"), "Pivo a sladené nápoje", "Pol litra má asi 200 kcal.")], title_size=112,
             outro=zdroj("Hodnoty sú orientačné, líšia sa podľa výrobku.")),
         statement("Čo s tým", 'Večer pokojne<br><span class="g">jedz</span>',
-                  'Daj si normálnu porciu s bielkovinami a zeleninou. Väčšie jedlo zjedz radšej 2 – 3 hodiny pred spaním, aby ti nerušilo spánok.',
+                  'Daj si normálnu porciu s bielkovinami a zeleninou. Väčšie jedlo zjedz radšej aspoň 2 – 3 hodiny pred spaním, aby ti nerušilo spánok.',
                   "", title_size=150,
-                  extra=f'<div class="illus" style="height:250px">{K.ikony_rad(["tanier", "hodiny", "spanok"], 90)}</div><div style="height:60px"></div>'),
-        cta('Pošli to<br><span class="g">tomu, kto</span><br>večer hladuje', [
-            ("poslat", "Pošli mu to, nech sa nemusí trápiť"),
+                  extra=f'<div class="illus" style="height:250px">{K.vecera_spanok()}</div><div style="height:60px"></div>'),
+        cta('Pošli to<br><span class="g">tomu, kto</span><br>po šiestej neje', [
+            ("poslat", "Pošli mu to, nech vie, ako to naozaj je"),
             ("ulozit", "Ulož si to na neskôr"),
             ("sledovat", "Sleduj profil, vyvrátime ďalšie mýty")], title_size=140),
     ])
@@ -495,9 +498,9 @@ def P_vianoce():
         statement("Realita", 'Koláče<br><span class="g">na raňajky</span>',
                   'A jediné kardio? Od gauča po chladničku a&nbsp;späť.', K.realita(), illus_h=500, title_size=150),
         listok("Bez výčitiek", 'Ako prežiť sviatky<br><span class="g">v pohode</span>', [
-            (I("tanier"), "Nehladuj pred večerou", "Keď si sadneš k stolu veľmi hladný, ľahšie sa preješ."),
+            (I("tanier"), "Nemusíš hladovať do večere", "S veľkým hladom zješ pri stole zvyčajne viac."),
             (I("prechadzka"), "Choď na prechádzku", "Aj krátka vianočná prechádzka sa počíta."),
-            (I("darcek"), "Užívaj si", "Pár dní sviatkov ti výsledky nezničí. Rozhoduje celý&nbsp;rok.")], title_size=104),
+            (I("darcek"), "Užívaj si", "Pár dní sviatkov ti výsledky nezničí. Dôležité je, čo robíš po nich.")], title_size=104),
         cta('Pošli to<br><span class="g">kamošovi,</span> ktorý<br>už plánuje&nbsp;tréning<br>na Vianoce', [
             ("poslat", "Pošli mu to, nech vie, čo ho čaká 😅"),
             ("ulozit", "Ulož si tipy na sviatky"),
@@ -536,7 +539,7 @@ def P_drep():
 def P_bielkoviny():
     I = K.ikona2
     return dict(tag="Strava", slides=[
-        cover('Koľko bielkovín<br><span class="g">potrebuješ?</span>', 'Jednoduchý výpočet pre každého, kto cvičí.',
+        cover('Koľko bielkovín<br><span class="g">potrebuješ?</span>', 'Jednoduchý výpočet pre toho, kto cvičí a chce&nbsp;svaly.',
               K.tanier_bielkoviny(), title_size=140, illus_h=500),
         statement("Ak cvičíš a chceš svaly", 'Približne<br><span class="g">1,6 – 2,2 <span style="text-transform:none">g na kg</span></span>',
                   'telesnej hmotnosti denne – pri naberaní svalov aj pri chudnutí, pre mužov aj ženy. Základ pre dospelých je podľa EFSA 0,83 g na kg, nové americké odporúčanie z roku 2026 je 1,2 – 1,6 g.',
@@ -553,7 +556,7 @@ def P_bielkoviny():
                   K.ikony_rad(["slnko", "tanier", "mesiac"], 70), illus_h=340, title_size=134,
                   extra='<div class="fix" style="margin-bottom:22px"><b>Nemusí to sedieť na gram.</b> Dôležitejšie je, koľko bielkovín zješ za celý deň.</div>'),
         listok("Kde ich nájdeš", 'Bielkoviny<br><span class="g">v bežnom jedle</span>', [
-            (I("maso"), "Kuracie prsia, 100 g", "približne 23 g (surové mäso)"),
+            (I("kura"), "Kuracie prsia, 100 g", "približne 23 g (surové mäso)"),
             (I("tvaroh"), "Polotučný tvaroh, 250 g", "približne 25 g (roztierateľný)"),
             (I("vajcia"), "Vajcia, 2 kusy", "približne 13 g"),
             (I("fazula"), "Uvarená šošovica, 200 g", "približne 18 g")], title_size=104,
@@ -571,23 +574,23 @@ def P_zaciatok():
         cover('Začínaš<br><span class="g">v gyme?</span>', '5 rád pre začiatočníkov.',
               K.zaciatocnik(), title_size=176, illus_h=540),
         tip("1", "Rada 1", 'Stačia 2 – 3<br><span class="g">tréningy týždenne</span>',
-            'Precvič vždy celé telo. Medzi tréningami si nechaj aspoň deň voľna, nech sa svaly zregenerujú.', K.tyzden(),
+            'Na každom precvič celé telo. Medzi tréningami si nechaj aspoň deň voľna na regeneráciu.', K.tyzden(),
             illus_h=420, title_size=104),
         tip("2", "Rada 2", 'Najprv technika,<br><span class="g">potom váha</span>',
-            'Začni s ľahkou váhou a nauč sa pohyb. Pomôže ti zrkadlo alebo vlastné video z&nbsp;mobilu.', K.drep_bok(), illus_h=520),
+            'Začni s ľahkou váhou a nauč sa pohyb. Nech ti ho ukáže tréner, pomôže aj zrkadlo alebo vlastné video z&nbsp;mobilu.', K.drep_bok(), illus_h=520),
         tip("3", "Rada 3", 'Pridávaj<br><span class="g">postupne</span>',
             'Keď zvládneš všetky série s dobrou technikou, pridaj trochu váhy alebo opakovanie. Tak budeš robiť pokroky.',
             K.graf_progres(), illus_h=500),
         tip("4", "Rada 4", 'Spánok a strava<br><span class="g">sú súčasťou tréningu</span>',
-            'Spi aspoň 7 hodín a v každom jedle si daj bielkoviny.', K.ikony_rad(["spanok", "tanier"], 120),
+            'Spi aspoň 7 hodín, do 18 rokov aspoň 8. V&nbsp;každom jedle si daj bielkoviny.', K.ikony_rad(["spanok", "tanier"], 120),
             illus_h=440, title_size=94),
         tip("5", "Rada 5", 'Buď<br><span class="g">trpezlivý</span>',
             'Viditeľné zmeny chcú čas – týždne až mesiace. Rozhoduje pravidelnosť, nie dokonalý plán.', K.rastlinky(),
             illus_h=520),
-        cta('Ulož si to<br><span class="g">na začiatok</span>', [
+        cta('Ulož si to<br><span class="g">na prvý tréning</span>', [
             ("ulozit", "Ulož si to, nech na nič nezabudneš"),
             ("poslat", "Pošli to kamošovi, ktorý chce začať cvičiť"),
-            ("sledovat", "Sleduj profil, pribudnú ďalšie rady")],
+            ("sledovat", "Sleduj profil, pribudnú ďalšie rady")], title_size=132,
             extra=f'<div class="illus" style="height:300px">{K.zaciatocnik()}</div>'),
     ])
 
@@ -621,7 +624,7 @@ def P_vypady():
                      '<b>Oprava:</b> koleno prednej nohy drž v smere špičky. Nenechaj ho padať dovnútra, ani keď sa odrážaš&nbsp;hore.',
                      note="Pohľad spredu", ill_h=470),
         compare_side("Chyba 2", "Príliš krátky krok", K.vypad_bok("kratky", K.DIM), K.vypad_bok(),
-                     '<b>Oprava:</b> urob väčší krok a celé chodidlo prednej nohy nechaj na zemi. Dole by malo byť predné stehno približne rovnobežné so&nbsp;zemou.',
+                     '<b>Oprava:</b> urob dlhší krok, ale nie prehnane, a celé chodidlo prednej nohy nechaj na zemi. Klesni tak, aby bolo predné stehno približne rovnobežné so zemou. Ak to ešte nejde, choď menej&nbsp;hlboko.',
                      note="Pohľad zboku", ill_h=440),
         compare_side("Chyba 3", "Nohy na jednej&nbsp;čiare", K.stopy(False), K.stopy(True),
                      '<b>Oprava:</b> chodidlá drž na šírku bokov, akoby si stál na dvoch koľajniciach. Budeš&nbsp;stabilnejší.',
@@ -639,10 +642,10 @@ def P_vypady():
     ])
 
 
-def zdroj_zataz(n):
-    """Zdroj pod grafom. Svaly: 10 štúdií, maximálna sila (1RM): 14 štúdií z tej istej metaanalýzy."""
-    return ('<div class="lbl" style="color:var(--ink3);font-size:23px;letter-spacing:.05em;margin:0 0 22px">'
-            f'Metaanalýza ({n} štúdií), Schoenfeld a kol., 2017. Série do vyčerpania.</div>')
+def zdroj_zataz(n, kto=""):
+    """Zdroj pod grafom. Svaly: 10 štúdií, maximálna sila (1RM): 14 štúdií z tej istej metaanalýzy (tréning najmenej 6 týždňov)."""
+    return ('<div class="lbl" style="color:var(--ink3);font-size:23px;letter-spacing:.05em;margin:12px 0 20px;line-height:1.4">'
+            f'Priemer po najmenej 6 týždňoch{kto}. Série do vyčerpania.<br>Metaanalýza ({n} štúdií), Schoenfeld a kol., 2017.</div>')
 
 
 def P_rysovanie():
@@ -658,8 +661,8 @@ def P_rysovanie():
                   K.telo_tuk2(), illus_h=420, title_size=134),
         statement("Kde je rozdiel", 'Na silu<br><span class="g">ťažšie váhy</span>',
                   'Silu zvyšuje aj ľahšia váha, najviac však podľa väčšiny štúdií ťažšia.',
-                  K.sila_graf(), illus_h=280, title_size=130,
-                  extra=zdroj_zataz(14) + '<div class="fix" style="margin-bottom:22px"><b>Tip na výber váhy:</b> zvoľ takú, s ktorou zvládneš približne 8&nbsp;–&nbsp;12 opakovaní s&nbsp;dobrou technikou. Posledné opakovania nech sú naozaj ťažké.</div>'),
+                  K.sila_graf(), illus_h=280, title_size=118,
+                  extra=zdroj_zataz(14, ", väčšinou netrénovaní ľudia") + '<div class="fix" style="margin-bottom:22px"><b>Tip na výber váhy:</b> začni s takou, s ktorou zvládneš približne 8&nbsp;–&nbsp;12 náročných opakovaní s&nbsp;dobrou technikou. Na čo najväčšiu silu neskôr pridaj aj ťažšie série, najviac po 8&nbsp;opakovaní.</div>'),
         cta('Pošli to<br><span class="g">kamošovi,</span> ktorý<br>cvičí „na&nbsp;rysovanie“', [
             ("poslat", "Pošli mu to, nech vie, čo naozaj funguje"),
             ("ulozit", "Ulož si tip na výber váhy"),
@@ -678,19 +681,20 @@ def P_voda():
                 [("EFSA<br><span style='font-size:28px;color:var(--ink2);font-weight:500'>Európa</span>", "2,0", "2,5", True),
                  ("USA<br><span style='font-size:28px;color:var(--ink2);font-weight:500'>Národné akadémie</span>", "2,7", "3,7", False)],
                 unit="litre za deň",
-                note="Zhruba pätinu vody prijmeš z&nbsp;jedla (ovocie, zelenina, polievky). <b>Vypiť treba asi 1,6 – 2,2 l (ženy) a 2 – 3 l (muži).</b> Platí pre bežný deň bez veľkej námahy a&nbsp;horúčav.",
-                foot="Zdroje: EFSA 2010 · Národné akadémie USA 2004", title_size=134),
+                note="Zhruba pätinu vody prijmeš z&nbsp;jedla. <b>Z nápojov to vychádza asi na 1,6 – 2,2 l (ženy) a 2 – 3 l (muži).</b> Nemecká spoločnosť pre výživu odporúča asi 1,5 l nápojov. Platí pre bežný deň bez veľkej námahy a&nbsp;horúčav.",
+                foot="Zdroje: EFSA 2010 · Národné akadémie USA 2004 · DGE", title_size=134),
         listok("Jedno číslo pre všetkých neexistuje", 'Viac potrebuješ,<br><span class="g">keď</span>', [
             (I("beh"), "Cvičíš a potíš sa", "Pi pred tréningom, počas neho aj po ňom."),
             (I("slnko"), "Je teplo", "V teple sa potíš viac, aj keď necvičíš."),
-            (I("teplomer"), "Si chorý", "Pri horúčke, hnačke či vracaní telo stráca viac vody.")], title_size=112,
-            outro='<div class="fix" style="margin-bottom:22px;font-size:32px;padding:24px 32px"><b>Pozor:</b> ak máš ochorenie srdca, obličiek alebo pečene, poraď sa s&nbsp;lekárom, koľko tekutín piť.</div>'),
+            (I("teplomer"), "Si chorý", "Pri horúčke, hnačke či vracaní telo stráca viac vody."),
+            (I("babatko"), "Si tehotná alebo dojčíš", "V tehotenstve o 0,3 l, pri dojčení asi o 0,7 l (EFSA).")], title_size=100, pad=18, gap=14,
+            outro='<div class="fix" style="margin-bottom:22px;font-size:31px;padding:22px 30px"><b>Pozor:</b> nepi nasilu, priveľa vody naraz môže byť nebezpečné. Ak máš ochorenie srdca, obličiek alebo pečene, poraď sa s&nbsp;lekárom, koľko tekutín piť.</div>'),
         statement("Ako to spoznáš", 'Pozri sa<br><span class="g">na farbu moču</span>',
-                  'Svetložltý moč je dobrý znak. Tmavý moč často znamená, že piješ málo. Farbu môžu zmeniť aj niektoré vitamíny alebo&nbsp;lieky.',
+                  'Svetložltý moč je dobrý znak. Tmavý moč často znamená, že piješ málo. Farbu môžu zmeniť aj vitamíny, lieky alebo jedlo, napríklad&nbsp;cvikla.',
                   K.moc_skala(), illus_h=300, title_size=134,
                   extra='<div class="fix" style="margin-bottom:22px;font-size:34px"><b>Pozor:</b> s červeným alebo tmavohnedým močom choď čo najskôr k lekárovi. Ak sa objaví po veľmi ťažkom tréningu, choď hneď.</div>'),
         listok("Ako piť viac bez námahy", '3 jednoduché<br><span class="g">triky</span>', [
-            (K.svg("0 0 200 200", K.flasa(100, 192, .48, K.VODA, .7)), "Fľaša stále po ruke", "Na stole, v taške aj v aute."),
+            (K.svg("0 0 200 200", K.flasa(100, 192, .48, K.VODA, .7)), "Fľašu maj vždy pri sebe", "Na stole, v taške aj v aute."),
             (I("tanier"), "Pohár vody ku každému jedlu", "Pri 3 jedlách sú to 3 poháre bez rozmýšľania."),
             (I("hrncek"), "Nemusí to byť len voda", "Rátajú sa aj iné nápoje, napríklad mlieko alebo bylinkový čaj.")], title_size=112),
         cta('Ulož si to<br><span class="g">na neskôr</span>', [
@@ -713,9 +717,9 @@ def P_rozcvicka():
             'Krúženie rukami, drepy a výpady bez záťaže. Z&nbsp;každého urob pár opakovaní.',
             K.svg("0 0 200 200", I3("kruzenie")[I3("kruzenie").index(">") + 1:-6]), illus_h=420),
         tip("3", "Krok 3", 'Rozcvičovacie série<br><span class="g">s ľahšou váhou</span>',
-            'Prvý cvik začni 1 – 2 sériami po pár opakovaní s&nbsp;ľahšou váhou, napríklad s&nbsp;polovicou tej, s ktorou budeš cvičiť. Potom prejdi na svoju tréningovú&nbsp;váhu.',
+            'Prvý cvik začni 1 – 2 ľahšími sériami po pár opakovaní: prvú asi s&nbsp;polovicou tréningovej váhy, druhú o&nbsp;niečo ťažšiu. Potom prejdi na svoju tréningovú&nbsp;váhu.',
             K.sery_rozcvicka(), illus_h=370, title_size=104,
-            extra='<div class="fix" style="margin-bottom:22px"><b>Málo času?</b> Aspoň tento krok nevynechaj.</div>'),
+            extra='<div class="fix" style="margin-bottom:22px"><b>Málo času?</b> Skráť kroky 1 a 2, tento nevynechaj.</div>'),
         statement("A čo strečing?", 'Dlhé naťahovanie<br><span class="g">nechaj na koniec</span>',
                   'Statické naťahovanie dlhšie ako asi 60 sekúnd na jeden sval môže krátko po ňom znížiť silu o pár percent. Kratšie naťahovanie výkon takmer&nbsp;neovplyvní.',
                   K.svg("0 0 440 200", I3("stopky")[I3("stopky").index(">") + 1:-6] +
@@ -733,7 +737,7 @@ def P_vyhovorky():
     return dict(tag="S humorom", slides=[
         cover('Výhovorky,<br><span class="g">ktoré poznáme</span>', 'Všetci sme ich už použili 😅 A čo s nimi spraviť.',
               K.vyhovorky_titul(), title_size=140, illus_h=580),
-        vyhovorka("Výhovorka 1", "Nemám čas.", 'Stačí aj<br><span class="g">kratší tréning</span>',
+        vyhovorka("Výhovorka 1", "Nemám čas.", 'Pomôže aj<br><span class="g">kratší tréning</span>',
                   'Aj 30-minútový tréning 2&nbsp;–&nbsp;3× týždenne je dobrý začiatok. Precvič celé telo základnými cvikmi.',
                   K.tyzden(), illus_h=280),
         vyhovorka("Výhovorka 2", "Je zima a tma.", 'Cvič<br><span class="g">doma</span>',
@@ -741,9 +745,9 @@ def P_vyhovorky():
                   K.domov(), illus_h=320),
         vyhovorka("Výhovorka 3", "Začnem od pondelka.", 'Začni<br><span class="g">dnes</span>',
                   'Stačí krátka prechádzka alebo pár drepov. Aj trochu pohybu je lepšie ako&nbsp;nič.',
-                  K.kalendar(False, "JANUÁR", 4, 31, den=7), illus_h=380),
+                  K.kalendar_dnes(), illus_h=380),
         vyhovorka("Výhovorka 4", "Nevidím výsledky.", 'Daj tomu<br><span class="g">čas</span>',
-                  'Sila rastie skôr, na viditeľné zmeny treba zvyčajne týždne až mesiace. Sleduj, či pridávaš váhu alebo opakovania&nbsp;– to je tvoj pokrok.',
+                  'Sila rastie skôr, na viditeľné zmeny treba zvyčajne týždne až mesiace. Sleduj, či dvíhaš ťažšie alebo zvládneš viac opakovaní&nbsp;– aj to je&nbsp;pokrok.',
                   K.graf_progres(), illus_h=320),
         cta('Pošli to<br><span class="g">kamošovi,</span> ktorý<br>začína od&nbsp;pondelka', [
             ("poslat", "Pošli mu to, nech nečaká na pondelok 😄"),

@@ -31,7 +31,7 @@ def slide_times(n, znaky=None):
     if not znaky or len(znaky) != n:
         return [3.0] + [6.0] * (n - 1)
     t = [1.0 + z / CITANIE for z in znaky]
-    t = [min(max(x, 4.0), 15.0) for x in t]
+    t = [min(max(x, 4.0), 21.0) for x in t]
     t[0] = min(max(1.0 + znaky[0] / CITANIE, 3.0), 5.0)     # obálka: rýchly začiatok
     t[-1] = min(t[-1], 5.0)                                 # záverečná výzva netreba čítať celú
     return [round(x, 1) for x in t]
