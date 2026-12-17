@@ -12,6 +12,7 @@ Prečo prechádzali chyby: (a) overovalo sa len to, čo vyzeralo ako fakt (kaló
 1. **Najprv zdroje, až potom text.** Témy, čísla aj postup vychádzajú z toho, čo sa našlo, nie z pamäti.
 2. **Najprv sa pokús tvrdenie vyvrátiť.** Prvé vyhľadávanie ku každému tvrdeniu hľadá opak („… myth“, „… not necessary“, „… vs“, iná krajina, novšie odporúčanie), až druhé podporu.
 3. **Počet zdrojov sám nestačí, ráta sa nezávislosť.** Desať webov, ktoré opisujú tú istú štúdiu, je JEDEN zdroj. Rátaj pôvodné štúdie, metaanalýzy, stanoviská a úrady.
+   Marek, 17. 12.: „hľadaj rozdielne zdroje a nie tie isté“ – **čo najviac nezávislých zdrojov a vždy aj také, ktoré tvrdeniu alebo sebe navzájom protirečia.** Dva súhrny často obsahujú tie isté pokusy, porovnaj ich zoznamy.
    Pri každom tvrdení aspoň 3 nezávislé (radšej viac) a najsilnejší protichodný zapísať menovite. Čo sa zdrojmi overiť nedá (čas, uskutočniteľnosť), treba vyrátať krok za krokom.
 4. **Najmenej 10 vyhľadávaní na príspevok, z toho aspoň 3 hľadajú opak.** Keď to vyšlo rýchlejšie, kontrola nebola dôkladná.
 5. **Každá veta je tvrdenie**, aj nadpis, vedľajšia veta, „stačí“, „hneď“, „najčastejšie“, graf a obrázok. Do kontrola/PRIECINOK.md zapísať KAŽDÚ: zdroje, protichodný zdroj, výsledok.

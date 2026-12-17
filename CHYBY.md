@@ -29,6 +29,13 @@ Ako sa používa:
 | 18 | Videá s 3,6 s na snímku | čas sa nerátal podľa textu | Dá sa každá snímka v pokoji prečítať? |
 | 19 | Opravené a v ten istý večer zverejnené (16. 12.) | ponáhľanie | Prešiel od poslednej zmeny aspoň jeden deň a druhá kontrola? |
 | 20 | 7 príspevkov zmazaných naraz (16. 12.), hoci nevyhnutné boli 2 | každá chyba sa brala rovnako | Môže to uškodiť alebo je to nepravda? Ak nie, nemazať, opraviť v popisku. |
+| 21 | „≈ 0 kg“ so zdrojom, ktorý v skutočnosti vyšiel na −0,89 kg (nepreukázané) | čítal sa len súhrn, nie výsledky | Otvoril som výsledky zdroja a sedí presne to číslo, ktoré k nemu píšeme? |
+| 22 | „Iné štúdie“ boli tie isté štúdie v inom súhrne | dva súhrny sa rátali ako dva zdroje | Nie sú v oboch súhrnoch tie isté pokusy? Porovnal som ich zoznamy? |
+| 23 | „Spi aspoň 7 hodín“ (do 18 rokov treba 8 – 10), voda bez zmienky o tehotných | rada sa písala len pre zdravého dospelého | Pre koho to neplatí? Deti a tínedžeri, tehotné a dojčiace, chorí, starší? |
+| 24 | „Pi viac“ bez varovania, že sa to dá prehnať | hľadal sa len dolný limit | Dá sa rada prehnať? Je tam aj horná hranica alebo upozornenie? |
+| 25 | Kalendár so zvýrazneným 7. januárom pri texte „Začni dnes“ (vychádza 3. 1.) | dátum v obrázku nikto neporovnal s dňom zverejnenia | Sedí každý dátum a deň v obrázku s textom aj s dňom, keď príspevok vyjde? |
+| 26 | 470 kcal rátaných z chudšieho tvarohu, než aký bol v recepte | vzala sa etiketa podobného výrobku | Rátal som aspoň s 3 výrobkami, ktoré presne zodpovedajú názvu v recepte? |
+| 27 | „Nehladuj pred večerou, ľahšie sa preješ“ – rovnaká príčina ako chyba 14, len inými slovami | stará chyba sa hľadala podľa slov, nie podľa zmyslu | Nevraciame sa inými slovami k tvrdeniu, ktoré sme už raz vyradili? |
 
 ## Keď sa chyba aj tak dostane von
 1. **Môže niekomu uškodiť alebo je to vyslovene nepravda:** hneď zmazať (na TikToku skryť). Opravená verzia najskôr na druhý deň a po druhej kontrole, v popisku jednou vetou priznať, čo sa zmenilo.
