@@ -767,18 +767,22 @@ def ikona2(nazov, c=GOLD, w=10):
         o += f'<path d="M26,100 Q32,176 100,176 Q168,176 174,100 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
         for (x, y) in ((62, 86), (88, 78), (114, 82), (140, 88), (76, 62), (104, 58), (128, 64), (100, 38)):
             o += f'<ellipse cx="{x}" cy="{y}" rx="13" ry="9" fill="{c}"/>'
+    elif nazov == "plamen":                      # energia, ktorú telo spáli (nielen pri cvičení)
+        o += (f'<path d="M100,18 C108,58 150,80 152,126 C154,162 128,184 100,184 C72,184 46,162 48,126 C50,98 66,84 72,60 '
+              f'C84,78 90,92 92,108 C104,86 106,54 100,18 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>')
+        o += f'<path d="M100,118 C112,136 122,148 120,162 C118,174 110,180 100,180 C90,180 82,174 80,162 C80,148 92,140 100,118 Z" fill="{c}"/>'
     return svg("0 0 200 200", o)
 
 
 def vahy(sklon=7):
-    """Rovnováha: príjem (tanier) vs. výdaj (beh). sklon > 0 – ťažšia je strana VYDÁŠ (chudnutie), sklon < 0 – ZJEŠ, 0 – rovnováha.
+    """Rovnováha: príjem (tanier) vs. výdaj (plameň – celý výdaj, nielen cvičenie; 18. 12.). sklon > 0 – ťažšia je strana VYDÁŠ (chudnutie), sklon < 0 – ZJEŠ, 0 – rovnováha.
     Misky visia z ramena zvislo, ikony stoja na miske."""
     cx, cy, r = 300, 118, 205
     a = math.radians(sklon)
     o = ln(cx, cy, cx, 470, INK, 14) + rr(cx - 90, 466, 180, 24, 10, INK)
     kon = [(cx - r * math.cos(a), cy - r * math.sin(a)), (cx + r * math.cos(a), cy + r * math.sin(a))]
     o += ln(*kon[0], *kon[1], INK, 14) + ci(cx, cy, 18, GOLD)
-    for (x, y), ik, lbl in zip(kon, ("tanier", "beh"), ("ZJEŠ", "VYDÁŠ")):
+    for (x, y), ik, lbl in zip(kon, ("tanier", "plamen"), ("ZJEŠ", "VYDÁŠ")):
         py = y + 196                                                            # okraj misky
         o += ln(x, y, x - 76, py, INK3, 4) + ln(x, y, x + 76, py, INK3, 4)
         inner = ikona2(ik); inner = inner[inner.index(">") + 1:-6]
@@ -1210,8 +1214,8 @@ def moc_skala():
     o = ""
     for i, c in enumerate(cols):
         o += rr(20 + i * 168, 40, 150, 150, 26, c)
-    o += pl([(60, 230), (20 + 2 * 168 + 150 - 40, 230)], GOLD, 7)
-    o += tx(20 + (2 * 168 + 150) / 2, 290, "V PORIADKU", 36, GOLD, 900)
+    o += pl([(20 + 168 + 30, 230), (20 + 2 * 168 + 150 - 30, 230)], GOLD, 7)    # len 2. a 3. štvorec: úplne číry moč môže znamenať aj priveľa vody (18. 12.)
+    o += tx(20 + 168 + (168 + 150) / 2, 290, "V PORIADKU", 36, GOLD, 900)
     o += pl([(20 + 3 * 168 + 40, 230), (20 + 4 * 168 + 110, 230)], INK2, 7)
     o += tx(20 + 3 * 168 + 159, 290, "PI VIAC", 36, INK2, 900)
     return svg("0 20 880 290", o)
