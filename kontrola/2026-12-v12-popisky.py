@@ -6,7 +6,7 @@ IG = {
 "19-mytus-svalovica": """Bez svalovice to nebol dobrý tréning? 💪 Mýtus. Svalovica spoľahlivo neukazuje, či svaly rastú. Keď cvik opakuješ, slabne, a svaly pritom môžu rásť ďalej. Pokrok v sile sleduj podľa opakovaní a záťaže. Ak je bolesť oveľa silnejšia, ako by si čakal, máš tmavý moč alebo veľkú slabosť, choď hneď k lekárovi alebo na pohotovosť. Ulož si to a pošli to kamošovi, ktorý bez svalovice nie je spokojný.
 
 #mytus #svalovica #posilnovanie #trening #fitness""",
-"20-novy-zvyk": """Nový zvyk za 21 dní? 🌱 V štúdiách to väčšinou trvalo dlhšie, často aj mesiace, a každému inak. Jeden vynechaný deň nevadí, dôležité je pokračovať. V príspevku sú 3 tipy, ako si zvyk uľahčiť. Ulož si to a pošli to kamošovi s novoročným predsavzatím.
+"20-novy-zvyk": """Nový zvyk za 21 dní? 🌱 V štúdiách to väčšinou trvalo dlhšie, často aj mesiace, a každému inak. Podľa štúdie jeden vynechaný deň nevadí, dôležité je pokračovať. V príspevku sú 3 tipy, ako si zvyk uľahčiť. Ulož si to a pošli to kamošovi s novoročným predsavzatím.
 
 #predsavzatie #zvyky #motivacia #cvicenie #fitness""",
 }

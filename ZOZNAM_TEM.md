@@ -57,9 +57,9 @@ Marek našiel nezmysel v palacinkách. Z IG zmazaných 6 príspevkov, 5 sa vraci
 | 17-vyhovorky | 3. 1. 2027 18:34 | 3. 1. 2027 9:12 | 2. kontrola OK |
 | 14-mytus-rysovanie | koncept 6b1b3fa21f13833596bbd1f3 | koncept 6b1b3fa2fb84a69829f3e5f9 | VYRADENÉ 18. 12.: čísla Schoenfeld 2017 (7/8 %, 28/35 %) nevedel overiť nezávislý kontrolór (plný text nejde otvoriť). Treba otvoriť výsledky inak, alebo grafy nahradiť tvrdeniami z abstraktu. Texty už opravené. |
 | 07-mytus-vecera | koncept 6b23a35039c237793f9d4b45 | koncept 6b23a3d739c237793f9d722b | čaká: 3. kontrola (18. 12. zmenené snímky 2 – 5 a popisky) |
-| 18-mytus-kroky (nové) | koncept | koncept | 1. kontrola OK po opravách 18. 12., čaká: 2. kontrola |
-| 19-mytus-svalovica (nové) | koncept | koncept | 1. kontrola OK po opravách 18. 12., čaká: 2. kontrola |
-| 20-novy-zvyk (nové, ľahší) | koncept | koncept | 1. kontrola OK po opravách 18. 12., čaká: 2. kontrola; hodí sa na 1. – 2. 1. |
+| 18-mytus-kroky (nové) | koncept 6b247f734487d8c9690f402d | koncept 6b247f73fe56bf747cd95fc3 | 1. kontrola OK po opravách 18. 12., čaká: 2. kontrola |
+| 19-mytus-svalovica (nové) | koncept 6b247f73c0c7ba1de1673dfb | koncept 6b247f749ad967ec1edec8ac | 1. kontrola OK po opravách 18. 12., čaká: 2. kontrola |
+| 20-novy-zvyk (nové, ľahší) | koncept 6b247f74fe56bf747cd95fc5 | koncept 6b247f749ad967ec1edec8ae | 1. kontrola OK po opravách 18. 12., čaká: 2. kontrola; hodí sa na 1. – 2. 1. |
 
 Rad v Bufferi: Instagram 9/10, TikTok 10/10 (limit bezplatného plánu).
 Voľné dni na Instagrame: 25. 12., 27. 12. – 2. 1. Na TikToku sa nové dá plánovať až po zverejnení niektorého z naplánovaných.
