@@ -10,7 +10,9 @@ import datetime, json, runpy, sys, zoneinfo
 
 def nacitaj(cesta):
     j = json.loads(open(cesta, encoding="utf-8").read())
-    if isinstance(j, list):                       # odpoveď MCP nástroja: [{type: text, text: "..."}]
+    if isinstance(j, list) and "edges" in j[0]:  # odpoveď uložená do súboru: [dáta, rateLimit]
+        j = j[0]
+    elif isinstance(j, list):                     # odpoveď MCP nástroja: [{type: text, text: "..."}]
         j = json.loads(j[0]["text"])
     return [e["node"] for e in j["edges"]]
 

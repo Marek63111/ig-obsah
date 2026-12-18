@@ -15,6 +15,7 @@ Prečo prechádzali chyby: (a) overovalo sa len to, čo vyzeralo ako fakt (kaló
    Marek, 17. 12.: „hľadaj rozdielne zdroje a nie tie isté“ – **čo najviac nezávislých zdrojov a vždy aj také, ktoré tvrdeniu alebo sebe navzájom protirečia.** Dva súhrny často obsahujú tie isté pokusy, porovnaj ich zoznamy.
    Pri každom tvrdení aspoň 3 nezávislé (radšej viac) a najsilnejší protichodný zapísať menovite. Čo sa zdrojmi overiť nedá (čas, uskutočniteľnosť), treba vyrátať krok za krokom.
 4. **Najmenej 10 vyhľadávaní na príspevok, z toho aspoň 3 hľadajú opak.** Keď to vyšlo rýchlejšie, kontrola nebola dôkladná.
+   WebSearch v tomto prostredí vracia len názvy a adresy, obsah treba načítať (web-fetch). Pri limite 100 volaní na beh vychádza na 3 – 4 nové príspevky (18. 12.: 3).
 5. **Každá veta je tvrdenie**, aj nadpis, vedľajšia veta, „stačí“, „hneď“, „najčastejšie“, graf a obrázok. Do kontrola/PRIECINOK.md zapísať KAŽDÚ: zdroje, protichodný zdroj, výsledok.
    Veta bez záznamu nejde von. **Menej tvrdení = menej chýb:** čo nie je potrebné alebo sa nedá poriadne overiť, vynechať.
 6. **Prejsť celú CHYBY.md** (kniha chýb). Na každú otázku musí byť jasné „áno, sedí“. „Neviem“ znamená, že príspevok nejde von.
@@ -214,7 +215,7 @@ V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.
 - Hudba je vlastná (`nastroje/hudba.py` → nastroje/hudba/energia|chill|drive.m4a). Humor: drive/energia, technika: energia, mýty a recepty: chill.
 - Instagram zostáva pri obrázkoch (Marekovo rozhodnutie, dec 2026).
 - Od dávky 18. 12. dostáva TikTok tie isté príspevky ako Instagram (rovnaký pomer 4 + 1). Už naplánované humorné videá na TikToku ostali.
-- Platné videá sú v tiktok/2026-12-v11/ (termíny v ZOZNAM_TEM.md). Staršie priečinky (v2 – v10) už nepoužívať, sú v nich chyby.
+- Platné videá sú v tiktok/2026-12-v11/ a tiktok/2026-12-v12/ (termíny v ZOZNAM_TEM.md). Staršie priečinky (v2 – v10) už nepoužívať, sú v nich chyby.
 - 16. 12. 2026 skryté („Len ja“) na TikToku: palacinky, kľuky, drep, Vianoce, Pondelok vs. piatok, 4 typy ľudí (chyby, starý názov účtu alebo čistý humor).
   V ten istý večer skryté aj „Koľko bielkovín“ (bežné odporúčanie 0,8) a „Jedlo po 18:00“ (telo nepozerá na hodinky). Verejné teda nie je nič až do 17. 12. 19:32.
   Zobrazenia všetkých videí boli 0, príčina neznáma.

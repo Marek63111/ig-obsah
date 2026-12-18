@@ -767,6 +767,19 @@ def ikona2(nazov, c=GOLD, w=10):
         o += f'<path d="M26,100 Q32,176 100,176 Q168,176 174,100 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
         for (x, y) in ((62, 86), (88, 78), (114, 82), (140, 88), (76, 62), (104, 58), (128, 64), (100, 38)):
             o += f'<ellipse cx="{x}" cy="{y}" rx="13" ry="9" fill="{c}"/>'
+    elif nazov == "schody":                      # schodisko z boku a šípka hore
+        o += pl([(24, 176), (24, 140), (64, 140), (64, 104), (104, 104), (104, 68), (144, 68), (144, 32), (180, 32)], c, w)
+        o += ln(24, 176, 180, 176, c, w * .7)
+    elif nazov == "mobil":                       # mobil s počítadlom krokov (stopa a riadky)
+        o += rr(56, 18, 88, 164, 18, "none", c, w) + ln(88, 158, 112, 158, c, w * .8)
+        o += f'<path d="M92,58 C84,58 82,72 84,86 C86,98 92,106 100,106 C108,106 112,98 112,86 C112,70 106,58 100,58 Z" fill="{c}"/>'
+        o += ln(78, 126, 122, 126, c, w * .8)
+    elif nazov == "kalendar":                    # list kalendára s krúžkami a mriežkou dní
+        o += rr(28, 40, 144, 136, 16, "none", c, w) + ln(28, 80, 172, 80, c, w)
+        o += ln(64, 22, 64, 54, c, w) + ln(136, 22, 136, 54, c, w)
+        for x in (62, 100, 138):
+            for y in (110, 146):
+                o += ci(x, y, 8, c)
     elif nazov == "plamen":                      # energia, ktorú telo spáli (nielen pri cvičení)
         o += (f'<path d="M100,18 C108,58 150,80 152,126 C154,162 128,184 100,184 C72,184 46,162 48,126 C50,98 66,84 72,60 '
               f'C84,78 90,92 92,108 C104,86 106,54 100,18 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>')
@@ -1304,3 +1317,21 @@ def domov():
 def svaly_graf():
     """Nárast svalov: ľahšia 7 %, ťažšia 8 % (rozdiel nevýznamný) – metaanalýza 21 štúdií, Schoenfeld a kol. 2017."""
     return svg("0 0 912 280", _pruhy("NÁRAST SVALOV", 7, 8, 8))
+
+
+# ---------------------------------------------------------------- nové príspevky 18. 12. 2026
+def kroky_titul():
+    """Stopy idúce šikmo hore – chôdza (pravá, ľavá, …), posledná zlatá."""
+    o = ""
+    pts = [(150, 520, "L"), (250, 470, "P"), (330, 380, "L"), (430, 330, "P"), (510, 240, "L"), (610, 190, "P")]
+    for i, (x, y, s) in enumerate(pts):
+        o += f'<g transform="rotate(38 {x} {y})">' + _stopa(x, y, GOLD if i == len(pts) - 1 else INK2, .55, s) + '</g>'
+    return svg("70 100 640 500", o)
+
+
+def svalovica_titul():
+    """Zatnutý biceps a zlaté čiarky bolesti nad bicepsom – „svalovica“."""
+    o = ruka_sval(INK)
+    for x1, y1, x2, y2 in ((150, 160, 118, 128), (200, 148, 192, 100), (250, 160, 268, 116)):
+        o += ln(x1, y1, x2, y2, GOLD, 12)
+    return svg("40 50 370 300", o)

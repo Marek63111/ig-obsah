@@ -756,6 +756,99 @@ def P_vyhovorky():
             extra=f'<div class="illus" style="height:320px">{K.vyhovorky_titul()}</div>'),
     ])
 
+
+# ---------------------------------------------------------------- nová dávka 18. 12. 2026 (koncepty, zdroje v kontrola/2026-12-v12.md)
+def zdroj_txt(t):
+    return f'<div class="lbl" style="color:var(--ink3);font-size:22px;margin:6px 0 20px;letter-spacing:.06em;line-height:1.4">{t}</div>'
+
+
+def karty(items, velke=96):
+    """Dve karty vedľa seba: veľké číslo a krátky popis, items = [(číslo, text, zvýrazniť)]."""
+    out = '<div style="display:flex;gap:22px;margin-top:40px">'
+    for v, t, hl in items:
+        out += (f'<div class="card" style="flex:1;padding:32px 24px 28px;text-align:center;{"border-color:var(--goldline)" if hl else ""}">'
+                f'<div class="h" style="text-transform:none;font-size:{velke}px;color:var({"--gold" if hl else "--ink"})">{v}</div>'
+                f'<div style="font-size:32px;line-height:1.3;margin-top:16px;color:var(--ink2)">{t}</div></div>')
+    return out + "</div>"
+
+
+def P_kroky():
+    I = K.ikona2
+    return dict(tag="Mýtus alebo fakt?", slides=[
+        cover('Treba<br><span class="g">10 000 krokov?</span>', 'Čo o krokoch zistili veľké štúdie.',
+              K.kroky_titul(), title_size=150, illus_h=520),
+        statement("Odpoveď", 'Pomáha<br><span class="g">aj menej</span>',
+                  'S počtom krokov riziko úmrtia klesalo približne do týchto hraníc. Ďalšie kroky ho už výrazne neznižovali.',
+                  "", title_size=140,
+                  pred=karty([("6 – 8 tisíc", "krokov denne u&nbsp;ľudí od 60&nbsp;rokov", True),
+                              ("8 – 10 tisíc", "krokov denne u&nbsp;mladších ako 60&nbsp;rokov", False)], velke=84),
+                  extra=zdroj_txt("Metaanalýza 15 skupín ľudí (47 471 dospelých),<br>Paluch a kol., 2022")),
+        statement("Ale pozor", 'Štúdie sa<br><span class="g">nezhodujú</span>',
+                  'Iná analýza (17 štúdií, 226 889 ľudí) hornú hranicu nenašla: čím viac krokov, tým nižšie riziko, hoci údajov pri veľmi vysokých počtoch bolo málo. Navyše ide o&nbsp;pozorovania: ukazujú súvislosť, nie istý dôkaz, že všetko spôsobili kroky.',
+                  K.svg("0 0 200 200", K.ikona2("prechadzka")[K.ikona2("prechadzka").index(">") + 1:-6]), illus_h=300, title_size=140,
+                  extra=zdroj_txt("Banach a kol., 2023<br>Analýzy sa čiastočne opierajú o tie isté skupiny ľudí.")),
+        listok("Čo s tým", 'Pridávaj<br><span class="g">postupne</span>', [
+            (I("mobil"), "Zisti, koľko chodíš teraz", "Pár bežných dní si pozri krokomer v mobile alebo hodinkách."),
+            (I("prechadzka"), "Krátka prechádzka po jedle", "Napríklad po obede alebo po večeri."),
+            (I("schody"), "Schody namiesto výťahu", "Alebo časť cesty pešo.")], title_size=112,
+            outro='<div class="fix" style="margin-bottom:22px"><b>Dobrá správa:</b> aj pár tisíc krokov navyše súvisí s&nbsp;nižším rizikom úmrtia, hoci na 10&nbsp;000 nedosiahneš.</div>'),
+        cta('Ulož si to<br><span class="g">na neskôr</span>', [
+            ("ulozit", "Ulož si to, nech to máš po ruke"),
+            ("poslat", "Pošli to kamošovi, ktorý naháňa 10 000 krokov"),
+            ("sledovat", "Sleduj profil, vyvrátime ďalšie mýty")]),
+    ])
+
+
+def P_svalovica():
+    return dict(tag="Mýtus alebo fakt?", slides=[
+        cover('Bez svalovice<br><span class="g">to nebolo ono?</span>', 'Je svalovica znak dobrého tréningu?',
+              K.svalovica_titul(), title_size=132, illus_h=500),
+        statement("Odpoveď", 'Svalovica<br><span class="g">nie je meradlo</span>',
+                  'Neukazuje spoľahlivo, či bol tréning dobrý, ani či svaly rastú. Najviac sa ozve po novom alebo nezvyklom&nbsp;cviku.',
+                  K.svg("0 0 200 200", K.ikona2("cinka")[K.ikona2("cinka").index(">") + 1:-6]), illus_h=330, title_size=134,
+                  extra=zdroj_txt("Zdroje: Schoenfeld a Contreras 2013, Damas a kol. 2016<br>Poškodenie svalu: Nosaka a kol. 2002")),
+        statement("Keď cvičíš pravidelne", 'Bolí to<br><span class="g">menej</span>',
+                  'Keď ten istý cvik opakuješ, svalovica slabne. Svaly pritom môžu rásť ďalej. Mierna svalovica je v&nbsp;poriadku, silná nie je cieľ.',
+                  K.svg("40 50 370 300", K.ruka_sval(K.INK)), illus_h=330, title_size=150),
+        statement("Ako teda poznáš pokrok?", 'Sleduj<br><span class="g">čísla</span>',
+                  'Zapisuj si záťaž (koľko kíl dvíhaš) a počet opakovaní. Keď s dobrou technikou zvládneš viac opakovaní alebo väčšiu záťaž, tvoja sila ide hore.',
+                  K.graf_progres(), illus_h=360, title_size=150),
+        statement("Pozor", 'Kedy<br><span class="g">k lekárovi</span>',
+                  'Svalovica býva nepríjemná, ale znesiteľná. Iné je, keď je bolesť oveľa silnejšia, ako by si čakal.',
+                  "", title_size=150,
+                  extra='<div class="fix" style="margin-bottom:22px;font-size:36px"><b>Choď hneď k lekárovi alebo na pohotovosť,</b> ak je bolesť svalov oveľa silnejšia, ako by si čakal, máš tmavý moč (farby čaju alebo koly) alebo veľkú slabosť.</div>'),
+        cta('Ulož si to<br><span class="g">na tréning</span>', [
+            ("ulozit", "Ulož si to, nech to máš po ruke"),
+            ("poslat", "Pošli to kamošovi, ktorý bez svalovice nie je spokojný"),
+            ("sledovat", "Sleduj profil, vyvrátime ďalšie mýty")]),
+    ])
+
+
+def P_zvyk():
+    I = K.ikona2
+    return dict(tag="Nový rok", slides=[
+        cover('Nový zvyk<br><span class="g">za 21 dní?</span>', 'Predsavzatia a čo o zvykoch hovoria štúdie.',
+              K.rastlinky(), title_size=150, illus_h=470),
+        statement("Realita", 'Väčšinou to<br><span class="g">trvá dlhšie</span>',
+                  'Iné štúdie sa líšia: pri chodení do posilňovne od asi 6&nbsp;týždňov (pri cvičení aspoň 4× týždenne) po 4 – 7 mesiacov.',
+                  "", title_size=134,
+                  pred=karty([("66 dní", "stred (medián) v&nbsp;štúdii, kde si ľudia budovali nový každodenný zvyk", True),
+                              ("18 – 254", "dní: rozpätie medzi ľuďmi (štúdia trvala 84 dní, dlhšie časy sú odhad)", False)], velke=84),
+                  extra=zdroj_txt("Lally a kol. 2010 · Kaushal a Rhodes 2015 · Buyalskaya a kol. 2023")),
+        statement("Vynechal si deň?", 'Nevadí,<br><span class="g">pokračuj</span>',
+                  'V štúdii Lally a kol. jeden vynechaný deň budovanie zvyku výrazne nenarušil. Dlhšia pauza je horšia: u väčšiny ľudí platilo, že čím dlhšie nechodili do posilňovne, tým menšia bola šanca, že prídu ďalší&nbsp;deň.',
+                  K.tyzden(dni=(0, 1, 3, 4, 5, 6)), illus_h=300, title_size=140,
+                  extra=zdroj_txt("Lally a kol. 2010 · Buyalskaya a kol. 2023")),
+        listok("Ako na to", 'Zvyk si<br><span class="g">uľahči</span>', [
+            (I("hodiny"), "Rovnaký čas alebo po niečom známom", "Napríklad vždy po práci alebo po raňajkách. Pravidelnosť pomáha."),
+            (I("cinka"), "Začni jednoducho", "Radšej kratší tréning, ktorý naozaj zvládneš."),
+            (I("kalendar"), "Počítaj s mesiacmi", "Keď to po 3 týždňoch ešte nejde samo, je to normálne.")], title_size=112),
+        cta('Ulož si to<br><span class="g">na neskôr</span>', [
+            ("ulozit", "Ulož si to na dni, keď sa ti nechce"),
+            ("poslat", "Pošli to kamošovi s novoročným predsavzatím"),
+            ("sledovat", "Sleduj profil, pribudnú tipy, ako začať")]),
+    ])
+
 POSTS = {
     "01-typy-ludi": P_typy,
     "02-mytus-brusaky": P_brusaky,
@@ -773,6 +866,9 @@ POSTS = {
     "15-voda": P_voda,
     "16-rozcvicka": P_rozcvicka,
     "17-vyhovorky": P_vyhovorky,
+    "18-mytus-kroky": P_kroky,
+    "19-mytus-svalovica": P_svalovica,
+    "20-novy-zvyk": P_zvyk,
 }
 
 

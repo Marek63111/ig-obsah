@@ -38,6 +38,11 @@ Ako sa používa:
 | 27 | „Nehladuj pred večerou, ľahšie sa preješ“ – rovnaká príčina ako chyba 14, len inými slovami | stará chyba sa hľadala podľa slov, nie podľa zmyslu | Nevraciame sa inými slovami k tvrdeniu, ktoré sme už raz vyradili? |
 | 28 | Po presune dvoch príspevkov sa ďalší sám posunul z 21. 12. na ten istý deň o 10:04 (17. 12., zachytené včas) | príspevky v Bufferi boli v rade (addToQueue), nie s pevným časom | Majú všetky príspevky pevný čas a vypísal som celý rad po poslednej zmene? |
 | 29 | Pri grafe či čísle stál zdroj, ktorý hovorí o niečom trochu inom (BMJ Medicine 2026, Vujović 2022) | zdroj sa pridal podľa témy | Hovorí uvedený zdroj presne o tej vete, pri ktorej stojí (kto, ako dlho, čo porovnával)? |
+| 30 | Pri kľukoch „zle“ ležali stehná na zemi, vyzeralo to ako iný cvik (18. 12., zachytené pred zverejnením) | kreslila sa „prehnaná“ chyba | Spoznal by cvik na obrázku aj niekto, kto nečíta text? Nie je chyba prehnaná do iného pohybu? |
+| 31 | Čísla z plného textu štúdie overil len autor, kontrolór sa k nim nedostal (14 rysovanie, 18. 12.) | plný text je za captcha | Vie niekto iný otvoriť presne ten zdroj čísel? Ak nie, príspevok čaká alebo čísla vyhodiť. |
+| 32 | „Bez svalovice to nebol dobrý tréning? Nie.“ – odpoveď na zápornú otázku sa dá čítať opačne (18. 12., návrh) | otázka a odpoveď sa písali zvlášť | Nedá sa odpoveď „Nie“ čítať ako súhlas s mýtom? |
+| 33 | „18 – 254 dní“ ako nameraný „rozdiel“, hoci štúdia trvala 84 dní a čísla platia pre polovicu ľudí (18. 12., návrh) | čítal sa len abstrakt | Je číslo namerané, alebo dopočítaný odhad? Platí pre všetkých účastníkov, alebo len pre časť? |
+| 34 | „Choď hneď k lekárovi“ v príspevku na sviatky; „váha“ pre začiatočníka = aj telesná hmotnosť (18. 12., návrh) | písalo sa pre bežný pracovný deň a pre skúseného | Vie čitateľ presne, čo urobiť aj v noci či cez sviatky? Nemá slovo dva významy? |
 
 ## Keď sa chyba aj tak dostane von
 1. **Môže niekomu uškodiť alebo je to vyslovene nepravda:** hneď zmazať (na TikToku skryť). Opravená verzia najskôr na druhý deň a po druhej kontrole, v popisku jednou vetou priznať, čo sa zmenilo.
