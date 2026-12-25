@@ -767,6 +767,18 @@ def ikona2(nazov, c=GOLD, w=10):
         o += f'<path d="M26,100 Q32,176 100,176 Q168,176 174,100 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
         for (x, y) in ((62, 86), (88, 78), (114, 82), (140, 88), (76, 62), (104, 58), (128, 64), (100, 38)):
             o += f'<ellipse cx="{x}" cy="{y}" rx="13" ry="9" fill="{c}"/>'
+    elif nazov == "klas":                        # klas obilia (obilniny, vločky, celozrnné pečivo)
+        o += ln(100, 186, 100, 40, c, w * .8)
+        for i, y in enumerate((52, 80, 108, 136)):
+            for k in (-1, 1):
+                o += (f'<ellipse cx="{100 + k * 22}" cy="{y}" rx="13" ry="22" fill="{c}" '
+                      f'transform="rotate({k * 28} {100 + k * 22} {y})"/>')
+        o += f'<ellipse cx="100" cy="30" rx="11" ry="20" fill="{c}"/>'
+    elif nazov == "jablko":                      # jablko so stopkou a lístkom (ovocie a zelenina)
+        o += (f'<path d="M100,62 C74,40 30,52 32,102 C34,150 66,182 88,180 C96,179 100,174 100,174 '
+              f'C100,174 104,179 112,180 C134,182 166,150 168,102 C170,52 126,40 100,62 Z" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>')
+        o += f'<path d="M100,62 Q98,40 108,22" fill="none" stroke="{c}" stroke-width="{w*.8}" stroke-linecap="round"/>'
+        o += f'<path d="M110,36 Q134,14 156,26 Q138,48 110,36 Z" fill="{c}"/>'
     elif nazov == "schody":                      # schodisko z boku a šípka hore
         o += pl([(24, 176), (24, 140), (64, 140), (64, 104), (104, 104), (104, 68), (144, 68), (144, 32), (180, 32)], c, w)
         o += ln(24, 176, 180, 176, c, w * .7)
@@ -815,12 +827,13 @@ def kalendar_dnes():
     return svg("40 30 520 520", o)
 
 
-def vecera_spanok():
-    """Tanier → 2 – 3 h → spánok (odstup väčšieho jedla od spánku)."""
+def vecera_spanok(label="2 – 3 h"):
+    """Tanier → odstup → spánok (odstup väčšieho jedla od spánku). Od 25. 12. bez čísla (label=None)."""
     vloz = lambda n, x: f'<svg x="{x}" y="0" width="200" height="200" viewBox="0 0 200 200">{ikona2(n)[ikona2(n).index(">") + 1:-6]}</svg>'
     o = vloz("tanier", 0) + vloz("spanok", 640)
     o += ln(250, 112, 560, 112, GOLD, 8, "2 22") + pl([(566, 88), (594, 112), (566, 136)], GOLD, 10)
-    o += tx(418, 74, "2 – 3 h", 62, INK, 900)
+    if label:
+        o += tx(418, 74, label, 62, INK, 900)
     return svg("0 0 860 200", o)
 
 
@@ -1335,3 +1348,19 @@ def svalovica_titul():
     for x1, y1, x2, y2 in ((150, 160, 118, 128), (200, 148, 192, 100), (250, 160, 268, 116)):
         o += ln(x1, y1, x2, y2, GOLD, 12)
     return svg("40 50 370 300", o)
+
+
+# ---------------------------------------------------------------- nové príspevky 25. 12. 2026
+def vlaknina_titul():
+    """Klas, jablko a miska fazule vedľa seba – zdroje vlákniny."""
+    vloz = lambda n, x, c: f'<svg x="{x}" y="0" width="240" height="240" viewBox="0 0 200 200">{ikona2(n, c)[ikona2(n, c).index(">") + 1:-6]}</svg>'
+    return svg("0 -10 800 260", vloz("klas", 0, INK2) + vloz("jablko", 280, GOLD) + vloz("fazula", 560, INK2))
+
+
+def pauza_titul():
+    """Darček (sviatky) → šípka → jednoručka (späť do tréningu)."""
+    d = ikona2("darcek", INK2)
+    o = f'<svg x="0" y="20" width="220" height="220" viewBox="0 0 200 200">{d[d.index(">") + 1:-6]}</svg>'
+    o += ln(250, 130, 430, 130, GOLD, 8, "2 22") + pl([(436, 106), (464, 130), (436, 154)], GOLD, 10)
+    o += cinka_bok(640, 130, 1.1, GOLD)
+    return svg("0 0 800 260", o)

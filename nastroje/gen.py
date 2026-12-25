@@ -456,7 +456,7 @@ def P_vecera():
                 f'<div style="font-size:33px;line-height:1.3;margin-top:18px;color:var(--ink2)">{text}</div></div>')
 
     cas = ('<div style="display:flex;gap:22px;margin-top:44px">'
-           + karta("1 – 2 kg", "o toľko viac schudli za 5&nbsp;–&nbsp;16&nbsp;týždňov diéty tí, ktorí jedli viac v&nbsp;prvej časti dňa (väčšinou ženy s&nbsp;nadváhou)", True)
+           + karta("1 – 2 kg", "o toľko viac schudli za 5&nbsp;–&nbsp;16&nbsp;týždňov diéty tí, ktorí jedli viac v&nbsp;prvej časti dňa (väčšinou ženy s&nbsp;nadváhou alebo obezitou)", True)
            + karta("≈ 0 kg", "rozdiel, keď 30&nbsp;ľudí skúsilo 4&nbsp;týždne veľké raňajky a&nbsp;4&nbsp;týždne veľkú večeru", False) + "</div>")
     zdroj = lambda t: f'<div class="lbl" style="color:var(--ink3);font-size:22px;margin:6px 0 20px;letter-spacing:.06em">{t}</div>'
     return dict(tag="Mýtus alebo fakt?", slides=[
@@ -465,18 +465,18 @@ def P_vecera():
         statement("Odpoveď", 'Nie, 18:00 nie je<br><span class="g">žiadna hranica</span>',
                   'O chudnutí rozhoduje hlavne to, koľko za celý deň zješ a vypiješ a koľko energie vydáš.',
                   K.vahy(), illus_h=450, title_size=130),
-        statement("Ale pozor", 'Na čase<br><span class="g">trochu záleží</span>',
-                  'Rozdiel je malý, štúdií je málo a boli krátke. Pri malých raňajkách a veľkej večeri býva počas dňa väčší hlad.',
-                  "", title_size=130, extra=zdroj("Zdroje: Young 2022, Liu 2024 (z veľkej časti tie isté štúdie)<br>Bez rozdielu a hlad: Ruddick-Collins 2022"), pred=cas),
+        statement("Ale pozor", 'Na čase možno<br><span class="g">trochu záleží</span>',
+                  'Rozdiel je malý a neistý, štúdií je málo a boli krátke.',
+                  "", title_size=124, extra=zdroj("Zdroje: Young 2022, Liu 2024 (z veľkej časti tie isté štúdie)<br>Bez rozdielu: Ruddick-Collins 2022"), pred=cas),
         listok("Kde býva problém", 'Večer sa kalórie<br><span class="g">často skrývajú tu</span>', [
             (I("tv"), "Jedenie pri telke", "Keď nesleduješ, koľko ješ, ľahko zješ viac."),
             (I("cips"), "Čipsy", "100 g má asi 530 kcal."),
             (I("krigel"), "Pivo a sladené nápoje", "Pol litra má asi 200 kcal.")], title_size=112,
             outro=zdroj("Hodnoty sú orientačné, líšia sa podľa výrobku.")),
         statement("Čo s tým", 'Večer pokojne<br><span class="g">jedz</span>',
-                  'Daj si normálnu porciu s bielkovinami a zeleninou. Väčšie jedlo zjedz radšej aspoň 2&nbsp;–&nbsp;3&nbsp;hodiny pred spaním.',
+                  'Daj si normálnu porciu s bielkovinami a zeleninou. Ak ťa v noci páli záha, väčšie jedlo si nedávaj tesne pred spaním.',
                   "", title_size=150,
-                  extra=f'<div class="illus" style="height:250px">{K.vecera_spanok()}</div><div style="height:60px"></div>'),
+                  extra=f'<div class="illus" style="height:250px">{K.vecera_spanok(None)}</div><div style="height:60px"></div>'),
         cta('Pošli to<br><span class="g">tomu, kto</span><br>po šiestej neje', [
             ("poslat", "Pošli mu to, nech vie, ako to naozaj je"),
             ("ulozit", "Ulož si to na neskôr"),
@@ -791,7 +791,7 @@ def P_kroky():
             (I("mobil"), "Zisti, koľko chodíš teraz", "Pár bežných dní si pozri krokomer v mobile alebo hodinkách."),
             (I("prechadzka"), "Krátka prechádzka po jedle", "Napríklad po obede alebo po večeri."),
             (I("schody"), "Schody namiesto výťahu", "Alebo časť cesty pešo.")], title_size=112,
-            outro='<div class="fix" style="margin-bottom:22px"><b>Dobrá správa:</b> aj pár tisíc krokov navyše súvisí s&nbsp;nižším rizikom úmrtia, hoci na 10&nbsp;000 nedosiahneš.</div>'),
+            outro='<div class="fix" style="margin-bottom:22px"><b>Dobrá správa:</b> ak chodíš málo, aj pár tisíc krokov navyše súvisí s&nbsp;nižším rizikom úmrtia, hoci na 10&nbsp;000 nedosiahneš.</div>'),
         cta('Ulož si to<br><span class="g">na neskôr</span>', [
             ("ulozit", "Ulož si to, nech to máš po ruke"),
             ("poslat", "Pošli to kamošovi, ktorý naháňa 10 000 krokov"),
@@ -806,9 +806,9 @@ def P_svalovica():
         statement("Odpoveď", 'Svalovica<br><span class="g">nie je meradlo</span>',
                   'Neukazuje spoľahlivo, či bol tréning dobrý, ani či svaly rastú. Najviac sa ozve po novom alebo nezvyklom&nbsp;cviku.',
                   K.svg("0 0 200 200", K.ikona2("cinka")[K.ikona2("cinka").index(">") + 1:-6]), illus_h=330, title_size=134,
-                  extra=zdroj_txt("Zdroje: Schoenfeld a Contreras 2013, Damas a kol. 2016<br>Poškodenie svalu: Nosaka a kol. 2002")),
+                  extra=zdroj_txt("Zdroje: Schoenfeld a Contreras 2013, Damas a kol. 2016")),
         statement("Keď cvičíš pravidelne", 'Bolí to<br><span class="g">menej</span>',
-                  'Keď ten istý cvik opakuješ, svalovica slabne. Svaly pritom môžu rásť ďalej. Mierna svalovica je v&nbsp;poriadku, silná nie je cieľ.',
+                  'Keď ten istý cvik opakuješ, svalovica ustupuje. Svaly pritom môžu rásť ďalej. Mierna svalovica je v&nbsp;poriadku, silná nie je cieľ.',
                   K.svg("40 50 370 300", K.ruka_sval(K.INK)), illus_h=330, title_size=150),
         statement("Ako teda poznáš pokrok?", 'Sleduj<br><span class="g">čísla</span>',
                   'Zapisuj si záťaž (koľko kíl dvíhaš) a počet opakovaní. Keď s dobrou technikou zvládneš viac opakovaní alebo väčšiu záťaž, tvoja sila ide hore.',
@@ -816,7 +816,7 @@ def P_svalovica():
         statement("Pozor", 'Kedy<br><span class="g">k lekárovi</span>',
                   'Svalovica býva nepríjemná, ale znesiteľná. Iné je, keď je bolesť oveľa silnejšia, ako by si čakal.',
                   "", title_size=150,
-                  extra='<div class="fix" style="margin-bottom:22px;font-size:36px"><b>Choď hneď k lekárovi alebo na pohotovosť,</b> ak je bolesť svalov oveľa silnejšia, ako by si čakal, máš tmavý moč (farby čaju alebo koly) alebo veľkú slabosť.</div>'),
+                  extra='<div class="fix" style="margin-bottom:22px;font-size:36px"><b>Hneď vyhľadaj lekársku pomoc</b> (v&nbsp;noci a cez sviatky pohotovosť), ak je bolesť svalov oveľa silnejšia, ako by si čakal, máš tmavý moč (farby čaju alebo koly) alebo veľkú slabosť.</div>'),
         cta('Ulož si to<br><span class="g">na tréning</span>', [
             ("ulozit", "Ulož si to, nech to máš po ruke"),
             ("poslat", "Pošli to kamošovi, ktorý bez svalovice nie je spokojný"),
@@ -830,13 +830,13 @@ def P_zvyk():
         cover('Nový zvyk<br><span class="g">za 21 dní?</span>', 'Predsavzatia a čo o zvykoch hovoria štúdie.',
               K.rastlinky(), title_size=150, illus_h=470),
         statement("Realita", 'Väčšinou to<br><span class="g">trvá dlhšie</span>',
-                  'Iné štúdie sa líšia: pri chodení do posilňovne od asi 6&nbsp;týždňov (pri cvičení aspoň 4× týždenne) po 4 – 7 mesiacov.',
+                  'Vo veľkej štúdii z posilňovní (vyše 30 tisíc ľudí) trvalo, kým sa z cvičenia stal zvyk, v strede (medián) asi 4 – 7 mesiacov.',
                   "", title_size=134,
-                  pred=karty([("66 dní", "stred (medián) v&nbsp;štúdii, kde si ľudia budovali nový každodenný zvyk", True),
-                              ("18 – 254", "dní: rozpätie medzi ľuďmi (štúdia trvala 84 dní, dlhšie časy sú odhad)", False)], velke=84),
-                  extra=zdroj_txt("Lally a kol. 2010 · Kaushal a Rhodes 2015 · Buyalskaya a kol. 2023")),
+                  pred=karty([("66 dní", "stred (medián) pri novom každodennom zvyku u&nbsp;39 z&nbsp;82 ľudí, u&nbsp;ktorých sa to dalo vypočítať", True),
+                              ("18 – 254", "dní: rozpätie medzi týmito ľuďmi (štúdia trvala 84 dní, dlhšie časy sú odhad)", False)], velke=84),
+                  extra=zdroj_txt("Lally a kol. 2010 · Buyalskaya a kol. 2023")),
         statement("Vynechal si deň?", 'Nevadí,<br><span class="g">pokračuj</span>',
-                  'V štúdii Lally a kol. jeden vynechaný deň budovanie zvyku výrazne nenarušil. Dlhšia pauza je horšia: u väčšiny ľudí platilo, že čím dlhšie nechodili do posilňovne, tým menšia bola šanca, že prídu ďalší&nbsp;deň.',
+                  'V štúdii Lally a kol. jeden vynechaný deň budovanie zvyku výrazne nenarušil. Vo veľkej štúdii z posilňovní však u 3 zo 4 ľudí platilo, že čím dlhšie nechodili, tým menšia bola šanca, že prídu ďalší&nbsp;deň.',
                   K.tyzden(dni=(0, 1, 3, 4, 5, 6)), illus_h=300, title_size=140,
                   extra=zdroj_txt("Lally a kol. 2010 · Buyalskaya a kol. 2023")),
         listok("Ako na to", 'Zvyk si<br><span class="g">uľahči</span>', [
@@ -846,7 +846,57 @@ def P_zvyk():
         cta('Ulož si to<br><span class="g">na neskôr</span>', [
             ("ulozit", "Ulož si to na dni, keď sa ti nechce"),
             ("poslat", "Pošli to kamošovi s novoročným predsavzatím"),
-            ("sledovat", "Sleduj profil, pribudnú tipy, ako začať")]),
+            ("sledovat", "Sleduj profil, pribudnú ďalšie tipy")]),
+    ])
+
+
+def P_vlaknina():
+    I = K.ikona2
+    return dict(tag="Strava", slides=[
+        cover('Koľko vlákniny<br><span class="g">denne?</span>', 'Odporúčania, kde ju nájdeš a&nbsp;ako ju pridávať.',
+              K.vlaknina_titul(), title_size=140, illus_h=420),
+        statement("Pre dospelých", 'Odporúčania<br><span class="g">sa líšia</span>',
+                  'Podľa prieskumov ľudia vo väčšine európskych krajín, v&nbsp;Británii aj v&nbsp;USA zjedia v&nbsp;priemere menej, ako sa odporúča.',
+                  "", title_size=134,
+                  pred=karty([("25 g", "denne podľa Svetovej zdravotníckej organizácie (WHO) aj európskeho úradu EFSA", True),
+                              ("30 g", "denne podľa odporúčania vo Veľkej Británii", False)], velke=84),
+                  extra=zdroj_txt("WHO 2023 · EFSA 2010 · British Nutrition Foundation<br>Príjem: Stephen a kol. 2017, BNF, UCLA Health")),
+        listok("Kde ju nájdeš", 'Daj si<br><span class="g">viac z&nbsp;tohto</span>', [
+            (I("fazula"), "Strukoviny", "Šošovica, fazuľa."),
+            (I("klas"), "Obilniny", "Ovsené vločky, celozrnný chlieb."),
+            (I("jablko"), "Zelenina a ovocie", "Napríklad mrkva, hruška, maliny.")], title_size=112),
+        statement("Pozor", 'Pridávaj<br><span class="g">postupne</span>',
+                  'Ak ješ vlákniny málo, pridávaj ju postupne počas niekoľkých dní až týždňov a&nbsp;pi dosť tekutín. Pri náhlej veľkej zmene sa môžeš nafukovať.',
+                  "", title_size=150,
+                  extra='<div class="fix" style="margin-bottom:22px">Máš ochorenie čriev? Poraď sa s&nbsp;lekárom, koľko vlákniny je pre teba vhodné.</div>'),
+        cta('Ulož si to<br><span class="g">na nákup</span>', [
+            ("ulozit", "Ulož si to, nech to máš pri nákupe"),
+            ("poslat", "Pošli to kamošovi, ktorý má v jedálničku málo vlákniny"),
+            ("sledovat", "Sleduj profil, pribudnú ďalšie tipy")]),
+    ])
+
+
+def P_pauza():
+    return dict(tag="Po sviatkoch", slides=[
+        cover('Späť do gymu<br><span class="g">po sviatkoch</span>', 'Čo zistili štúdie o&nbsp;krátkej pauze a&nbsp;ako sa vrátiť.',
+              K.pauza_titul(), title_size=132, illus_h=400),
+        statement("Dobrá správa", 'Krátku pauzu<br><span class="g">sila zväčša vydrží</span>',
+                  'V štúdiách sa sila pri pauze do 3&nbsp;–&nbsp;4 týždňov väčšinou udržala. V jednej štúdii 15 mladých mužov, ktorí predtým 6&nbsp;týždňov cvičili, po 3&nbsp;týždňoch pauzy silu ani svaly merateľne nestratili.',
+                  "", title_size=112,
+                  extra='<div class="fix" style="margin-bottom:22px">Platí pre zdravých ľudí. Ak si bol cez sviatky chorý alebo zranený, poraď sa s&nbsp;lekárom, kedy a&nbsp;ako začať.</div>'
+                        + zdroj_txt("Mujika a Padilla 2001 · McMaster a kol. 2013 (hráči rugby a am. futbalu)<br>Ogasawara a kol. 2011")),
+        statement("Ale", 'Nečakaj<br><span class="g">príliš dlho</span>',
+                  'Po 3&nbsp;–&nbsp;4 týždňoch pauzy začne sila klesať rýchlejšie. V štúdii s doteraz netrénovanými dospelými sila aj svaly počas pauzy 10&nbsp;týždňov ubudli, ale po návrate sa rýchlo vrátili. Vo veľkej štúdii z posilňovní u 3 zo 4 ľudí platilo, že čím dlhšie nechodili, tým menšia bola šanca, že prídu ďalší&nbsp;deň.',
+                  "", title_size=140,
+                  extra=zdroj_txt("McMaster a kol. 2013 · Halonen a kol. 2024 · Buyalskaya a kol. 2023")),
+        statement("Ako na to", 'Nedobiehaj,<br><span class="g">pokračuj</span>',
+                  'Zameškané tréningy nemusíš dobiehať navyše. Vráť sa k bežnému plánu. Začiatočníkovi stačia 2&nbsp;–&nbsp;3 tréningy celého tela týždenne s&nbsp;dňom voľna medzi nimi.',
+                  K.tyzden(dni=(0, 2, 4)), illus_h=300, title_size=140,
+                  extra=zdroj_txt("Odporúčanie ACSM pre začiatočníkov (2009, 2026)")),
+        cta('Ulož si to<br><span class="g">na neskôr</span>', [
+            ("ulozit", "Ulož si to na ďalšiu pauzu"),
+            ("poslat", "Pošli to kamošovi, ktorý po sviatkoch odkladá tréning"),
+            ("sledovat", "Sleduj profil, pribudnú ďalšie tipy")]),
     ])
 
 POSTS = {
@@ -869,6 +919,8 @@ POSTS = {
     "18-mytus-kroky": P_kroky,
     "19-mytus-svalovica": P_svalovica,
     "20-novy-zvyk": P_zvyk,
+    "21-vlaknina": P_vlaknina,
+    "22-po-sviatkoch": P_pauza,
 }
 
 
