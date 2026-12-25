@@ -44,6 +44,11 @@ Ako sa používa:
 | 33 | „18 – 254 dní“ ako nameraný „rozdiel“, hoci štúdia trvala 84 dní a čísla platia pre polovicu ľudí (18. 12., návrh) | čítal sa len abstrakt | Je číslo namerané, alebo dopočítaný odhad? Platí pre všetkých účastníkov, alebo len pre časť? |
 | 34 | „Choď hneď k lekárovi“ v príspevku na sviatky; „váha“ pre začiatočníka = aj telesná hmotnosť (18. 12., návrh) | písalo sa pre bežný pracovný deň a pre skúseného | Vie čitateľ presne, čo urobiť aj v noci či cez sviatky? Nemá slovo dva významy? |
 
+| 35 | Rozsah „25 – 30 g vlákniny“ v popisku, hoci americké odporúčanie (14 g na 1 000 kcal) dáva pri vyššom príjme viac (25. 12., návrh) | zhrnutie sa písalo z hlavy, nie zo snímky | Vyplýva každé zhrnuté číslo z čísel, ktoré v príspevku stoja? |
+| 36 | Číslo „USA 14 g na 1 000 kcal“ so zdrojom Mayo Clinic, hoci nové americké odporúčania (2026) ho už neuvádzajú (25. 12., návrh) | citoval sa sprostredkovateľ, nie pôvodný dokument | Je zdroj pôvodný dokument a je to jeho platná verzia? |
+| 37 | Nadpis „Krátka pauza výsledky nezmaže“, hoci štúdie merali len silu (25. 12., návrh) | nadpis zovšeobecnil, čo sa meralo | Hovorí nadpis o tom istom, čo štúdie naozaj merali (sila vs. svaly vs. kondícia)? |
+| 38 | Hodnoty vlákniny v potravinách sa medzi tabuľkami líšia až dvojnásobne (rôzne metódy merania) (25. 12., zachytené pri tvorbe) | – | Zhodujú sa čísla z rôznych databáz? Ak nie, číslo neuvádzať. |
+
 ## Keď sa chyba aj tak dostane von
 1. **Môže niekomu uškodiť alebo je to vyslovene nepravda:** hneď zmazať (na TikToku skryť). Opravená verzia najskôr na druhý deň a po druhej kontrole, v popisku jednou vetou priznať, čo sa zmenilo.
 2. **Nepresnosť, ktorá neškodí:** príspevok nechať, opraviť popisok a dopísať „Oprava: …“. Obrázok sa po zverejnení vymeniť nedá.

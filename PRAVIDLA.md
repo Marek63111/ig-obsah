@@ -193,6 +193,11 @@ Marek nechal na dizajne a obsahu voľnú ruku (5. 12. 2026). Náhľady dostáva 
    - Názvy tvarohu podľa vyhlášky 213/2026 Z. z. (tuk v sušine): polotučný 15 – 38 %, nízkotučný = „jemný“ 5 – 15 %, odtučnený = „mäkký“ pod 5 %. „Jemný“ teda NIE JE
      „hladký“. Konzistenciu písať slovom „roztierateľný“ alebo „hrudkovitý“ a nikdy „jemný polotučný“.
    - Drep: pred zostupom nádych a spevniť brucho, pri vstávaní výdych (nie zadržiavať dych). Kľuky s oporou: stôl či lavička musia byť pevné a nehýbať sa.
+   Overené 25. 12. 2026 (detail v kontrola/2026-12-v13.md):
+   - Vláknina, dospelí: WHO 2023 25 g, EFSA 2010 25 g (pre normálnu činnosť čriev), UK 30 g. Americké „14 g na 1 000 kcal“ nepoužívať (nové US odporúčania 2026 ho neuvádzajú).
+     Obsah vlákniny v potravinách sa medzi databázami (BNF vs. Mayo/USDA) líši až 2× podľa metódy → čísla k potravinám neuvádzať. Pridávať postupne, piť, pri ochorení čriev lekár (MedlinePlus).
+   - Pauza v tréningu: sila sa zvyčajne udrží do 3 – 4 týždňov (Mujika a Padilla 2001, McMaster 2013 – len hráči rugby a am. futbalu, Ogasawara 2011 – 15 netrénovaných mužov), potom klesá rýchlejšie;
+     po 10 týždňoch pauzy ubudli sila aj svaly, ale rýchlo sa vrátili (Halonen 2024, netrénovaní). Starší potrebujú viac tréningu na udržanie svalov (Bickel 2011). Písať „sila“, nie „výsledky“.
    Slová „ideálne“, „najlepšie“, „vždy“ len s dôkazom (napr. nie „ideálne po tréningu“ pri bežnom jedle – rozhoduje hlavne denný príjem).
 5. Na koniec si prečítaj celý príspevok ešte raz ako prísny tréner a hľadaj chybu. Pri akejkoľvek pochybnosti radšej jednoduchšia, istá téma.
 V správe Marekovi pri každom príspevku jednou vetou uveď, čo si overil.

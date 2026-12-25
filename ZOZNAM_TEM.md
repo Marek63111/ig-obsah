@@ -56,13 +56,32 @@ Marek našiel nezmysel v palacinkách. Z IG zmazaných 6 príspevkov, 5 sa vraci
 | 09-vianoce-plan-realita | 24. 12. 10:04 | 23. 12. 18:12 | 2. kontrola OK |
 | 17-vyhovorky | 3. 1. 2027 18:34 | 3. 1. 2027 9:12 | 2. kontrola OK |
 | 14-mytus-rysovanie | koncept 6b1b3fa21f13833596bbd1f3 | koncept 6b1b3fa2fb84a69829f3e5f9 | VYRADENÉ 18. 12.: čísla Schoenfeld 2017 (7/8 %, 28/35 %) nevedel overiť nezávislý kontrolór (plný text nejde otvoriť). Treba otvoriť výsledky inak, alebo grafy nahradiť tvrdeniami z abstraktu. Texty už opravené. |
-| 07-mytus-vecera | koncept 6b23a35039c237793f9d4b45 | koncept 6b23a3d739c237793f9d722b | čaká: 3. kontrola (18. 12. zmenené snímky 2 – 5 a popisky) |
-| 18-mytus-kroky (nové) | koncept 6b247f734487d8c9690f402d | koncept 6b247f73fe56bf747cd95fc3 | 1. kontrola OK po opravách 18. 12., čaká: 2. kontrola |
-| 19-mytus-svalovica (nové) | koncept 6b247f73c0c7ba1de1673dfb | koncept 6b247f749ad967ec1edec8ac | 1. kontrola OK po opravách 18. 12., čaká: 2. kontrola |
-| 20-novy-zvyk (nové, ľahší) | koncept 6b247f74fe56bf747cd95fc5 | koncept 6b247f749ad967ec1edec8ae | 1. kontrola OK po opravách 18. 12., čaká: 2. kontrola; hodí sa na 1. – 2. 1. |
+| 07-mytus-vecera | (pozri tabuľku 25. 12.) | | |
+| 18 – 20 | (pozri tabuľku 25. 12.) | | |
 
 Rad v Bufferi: Instagram 9/10, TikTok 10/10 (limit bezplatného plánu).
 Voľné dni na Instagrame: 25. 12., 27. 12. – 2. 1. Na TikToku sa nové dá plánovať až po zverejnení niektorého z naplánovaných.
 **Ďalší beh (25. 12.):** 2. kontrola 18, 19, 20 a 3. kontrola 07; čo prejde, naplánovať: návrh IG 27. 12. 07-vecera (alebo 14, ak sa overí), 29. 12. 18-kroky, 30. 12. 19-svalovica, 2. 1. 20-zvyk (1. 1. radšej nič). TikTok podľa voľných miest.
 Tento týždeň vznikli len 3 nové príspevky (limit webu), nová dávka by mala doplniť techniku cvikov (napr. plank, mŕtvy ťah) a stravu.
+„Toto alebo toto?“ (6b120297a1170022f5a142c8) neplánovať.
+
+## 25. 12. 2026 – PLATNÝ PLÁN (pevné časy, over_rad.py nálezy 0; detail kontrola/2026-12-v13.md, súbory 2026-12-v13/ a tiktok/2026-12-v13/)
+
+| Príspevok | Instagram | TikTok | Kontrola |
+|---|---|---|---|
+| 15-voda | zverejnené 22. 12. | 25. 12. 20:35 | 2. kontrola OK |
+| 11-bielkoviny | 26. 12. 10:12 | zverejnené 22. 12. | 2. kontrola OK |
+| 16-rozcvicka | zverejnené 23. 12. | 26. 12. 19:32 | 2. kontrola OK |
+| 07-mytus-vecera | 27. 12. 19:04 (6b23a35039c237793f9d4b45) | 27. 12. 20:35 (6b23a3d739c237793f9d722b) | 2. kontrola OK (opravené 25. 12.: snímky 3, 5, popisky) |
+| 18-mytus-kroky | 29. 12. 18:34 (6b247f734487d8c9690f402d) | 29. 12. 19:32 (6b247f73fe56bf747cd95fc3) | 2. kontrola OK (opravené 25. 12.: snímka 4, popisky) |
+| 19-mytus-svalovica | 30. 12. 19:12 (6b247f73c0c7ba1de1673dfb) | 30. 12. 18:12 (6b247f749ad967ec1edec8ac) | 2. kontrola OK (opravené 25. 12.: snímky 2, 3, 5, popisok) |
+| 20-novy-zvyk | 2. 1. 2027 10:12 (6b247f74fe56bf747cd95fc5) | 2. 1. 2027 9:12 (6b247f749ad967ec1edec8ae) | 2. kontrola OK (opravené 25. 12.: snímky 2, 3, 5) |
+| 17-vyhovorky | 3. 1. 2027 18:34 | 3. 1. 2027 9:12 | 2. kontrola OK |
+| 21-vlaknina (nové, strava) | koncept 6b2dbc3c6a8dfd2bf7918ff8 | koncept 6b2dbc513b7750b7ea598c8a | 1. kontrola OK po opravách 25. 12., čaká: 2. kontrola |
+| 22-po-sviatkoch (nové, ľahší) | koncept 6b2dbc512b0a8710749d5607 | koncept 6b2dbc511444d0e1aa16abeb | 1. kontrola OK po opravách 25. 12., čaká: 2. kontrola; vydať 7. alebo 8. 1. (6. 1. je sviatok, nie skôr) |
+| 14-mytus-rysovanie | koncept | koncept | stále VYRADENÉ (čísla Schoenfeld 2017 nikto nezávislý neotvoril) |
+
+Rad v Bufferi: Instagram 6/10, TikTok 7/10. Voľné dni IG: 28. 12., 31. 12., 1. 1. (radšej nič), od 4. 1.; TikTok: 28. 12., 31. 12., od 4. 1.
+**Ďalší beh:** 2. kontrola 21 a 22 (aj zdroje, ktoré kontrolór neotvoril: BNF, Stephen 2017, UCLA, Mujika 2001), čo prejde, naplánovať od 4. 1. (22 až 7. alebo 8. 1.).
+Nová dávka nech doplní techniku cvikov: plank (zdroje v kontrola/2026-12-v13.md, chýba nezávislá autorita), mŕtvy ťah; a január (predsavzatia).
 „Toto alebo toto?“ (6b120297a1170022f5a142c8) neplánovať.
