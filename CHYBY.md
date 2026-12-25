@@ -43,7 +43,6 @@ Ako sa používa:
 | 32 | „Bez svalovice to nebol dobrý tréning? Nie.“ – odpoveď na zápornú otázku sa dá čítať opačne (18. 12., návrh) | otázka a odpoveď sa písali zvlášť | Nedá sa odpoveď „Nie“ čítať ako súhlas s mýtom? |
 | 33 | „18 – 254 dní“ ako nameraný „rozdiel“, hoci štúdia trvala 84 dní a čísla platia pre polovicu ľudí (18. 12., návrh) | čítal sa len abstrakt | Je číslo namerané, alebo dopočítaný odhad? Platí pre všetkých účastníkov, alebo len pre časť? |
 | 34 | „Choď hneď k lekárovi“ v príspevku na sviatky; „váha“ pre začiatočníka = aj telesná hmotnosť (18. 12., návrh) | písalo sa pre bežný pracovný deň a pre skúseného | Vie čitateľ presne, čo urobiť aj v noci či cez sviatky? Nemá slovo dva významy? |
-
 | 35 | Rozsah „25 – 30 g vlákniny“ v popisku, hoci americké odporúčanie (14 g na 1 000 kcal) dáva pri vyššom príjme viac (25. 12., návrh) | zhrnutie sa písalo z hlavy, nie zo snímky | Vyplýva každé zhrnuté číslo z čísel, ktoré v príspevku stoja? |
 | 36 | Číslo „USA 14 g na 1 000 kcal“ so zdrojom Mayo Clinic, hoci nové americké odporúčania (2026) ho už neuvádzajú (25. 12., návrh) | citoval sa sprostredkovateľ, nie pôvodný dokument | Je zdroj pôvodný dokument a je to jeho platná verzia? |
 | 37 | Nadpis „Krátka pauza výsledky nezmaže“, hoci štúdie merali len silu (25. 12., návrh) | nadpis zovšeobecnil, čo sa meralo | Hovorí nadpis o tom istom, čo štúdie naozaj merali (sila vs. svaly vs. kondícia)? |
